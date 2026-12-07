@@ -1,5 +1,6 @@
 {
-  "catalogue_summary.json": "34019ddc731ca2f4a4bb349b79da365b81b111447a7a6ef8b00f93f61e7b4177",
+  "catalogue_summary.json": "c304ba2eafc4b1cb086cbba0fc69d040fdec039548f67c58270855dbc5d4a597",
+  "classification.json": "ab502642620f5f5ed6b55f4a9a00490f20652e967251841f3530f504159d8cdc",
   "collision_model/.mesh_cache/7fd0f420954743ca1e0b4f57d3516d48194119e53c979e11a353e32d98fa727b/collision_000.obj": "36587858e241eb2a31694ebf5c39f449c08c419af9945c74bcde1ca639f43d7d",
   "collision_model/.mesh_cache/7fd0f420954743ca1e0b4f57d3516d48194119e53c979e11a353e32d98fa727b/collision_001.obj": "e495993f1efe991d483405afdcbd200c92917d1d89ff362d5eb083e2b2c05e36",
   "collision_model/.mesh_cache/7fd0f420954743ca1e0b4f57d3516d48194119e53c979e11a353e32d98fa727b/collision_002.obj": "6efe762465c7515adbca0b549a6af72178b9d48e28194f94e4f8ec0797721bcb",
@@ -375,9 +376,9 @@
   "collision_model/.mesh_cache/7fd0f420954743ca1e0b4f57d3516d48194119e53c979e11a353e32d98fa727b/visual.obj": "3914b5729bf8f789c8ec7c5ccd72bf134e353d2aea4e44fe7d86ad8606faf5bc",
   "config.json": "6a5ae2cf92f33cb6b8c86110b9672cbd06bfa7250503a6ee1e7dc110622bc789",
   "Connector.stl": "0a4bba6c00c079bf0a87cfde5c9eafcb5d69de9ecb8f4e3e0eb0c9a579122f84",
-  "frequencies.csv": "92d3976996a82173d9d96b0cd9802949bc356e158b7a0707296b68cf831688d1",
-  "group_memberships.csv": "8757a37d9cd8368f16069e3140809f4f2737f64bb718ce19cfa4fdf168fe3c97",
-  "grouping_evidence.json": "579fdb8173d7062a90b099cc064a30cae834febf2c68d60ce8dc36dd38fdae78",
+  "frequencies.csv": "f722bccbd568b6be0c97079d9291f411100c5faed2d44802d031d49ed7740d8a",
+  "group_memberships.csv": "d8e99b8deaf85e603cd38ad549317dc7f05a305636142876dd04bb82c9a7d032",
+  "grouping_evidence.json": "1d151ac49b922e5b31a3cc4317deae65e195cdb5420375dab2cbdd93842b78d2",
   "images/Connector_0001.png": "9c6da8b78663e57a737a52c866690ea637a719a91c2309b679827e73eb940d84",
   "images/Connector_0002.png": "6adfe4204aee63217978047820270be85c18a16c3ada41b54571f962827455ff",
   "images/Connector_0003.png": "ee411a7bcfa46b15660633043e0ef2b291e04885d31e82183bcfaa162a90ba82",
@@ -434,10 +435,12 @@
   "native_summary.json": "a2b3dba7aab4908ab1e126d9c2bb7e3736b94036200aded629da98186d345878",
   "native_trials.csv": "ea4b107d00d85189f73a1ffd2ab77908a3b94cda20aaad4ee6abccc7c350d19b",
   "native_trials.jsonl": "463ef3fea7fec2e2888b1d541ed4a35d8a68ac7ec954eb945bf961bbed40effa",
-  "poses.json": "e5404772766b369320948ff3b624a199704b8cde2f11f22adf069e8fb0bc72f4",
-  "poses.yaml": "057e2ab169df792cecc0b927df1108cf9cb9553635b903f81239f736d57b2f6f",
-  "README.md": "9d5dc31bcb62942441e49bf4f601c326e4af42bc4d001487a233ba2c670bf842",
+  "pose_crosswalk.csv": "c53b29f3b1b2891de55103a646716c476d0371baf3526500dbc50358df4abf0f",
+  "poses.json": "267d57976c92e7c51a4e3008900c5d863675d946d8b8071ed3724272cc2e0e60",
+  "poses.yaml": "a4345d302884bdef397a1119ef614cdd6dd52f7131d03c266e821ba55d9df150",
+  "previous_detailed_poses.json": "e5404772766b369320948ff3b624a199704b8cde2f11f22adf069e8fb0bc72f4",
+  "README.md": "8bd2f2b33648e1703287f23b30f5584d9c32a14c84b8c266a65a3fe67eed1a7b",
   "source_poses.json": "51f7123f3410412a76c6f72dd43f4cc6ed044b375c3965d2ab52737ad0f036ea",
-  "trials.csv": "15403fbcdac41bfd6f94c79bb750accdc2e4b0d11acf7cc6ec95eae2ddb19320",
-  "trials.jsonl": "6f23e2233ab4979ac6bbb5dfee25edf683e66b73bfe9283df27ce961db79a640"
+  "trials.csv": "100093eac747ad034c783ac4e74a79e4ff45bd2c8efe1f7ed8e680b2e69d27c4",
+  "trials.jsonl": "c8111e12c85726bda9d4ce3f741d4029741abdb4bcfa461bed1bce966eab3927"
 }

@@ -2107,13 +2107,15 @@
       "catalogue": "IndustrialComponents/Connector/poses.json",
       "trials": 100,
       "settled": 86,
-      "poses": 51,
-      "groups": 51,
+      "poses": 2,
+      "groups": 2,
       "belt_mode": "running",
       "belt_speed_mm_s": 100,
       "belt_speed_variation_mm_s": 3,
       "source_stl_sha256": "0a4bba6c00c079bf0a87cfde5c9eafcb5d69de9ecb8f4e3e0eb0c9a579122f84",
-      "native_trial_sha256": "463ef3fea7fec2e2888b1d541ed4a35d8a68ac7ec954eb945bf961bbed40effa"
+      "native_trial_sha256": "463ef3fea7fec2e2888b1d541ed4a35d8a68ac7ec954eb945bf961bbed40effa",
+      "source_orientation_classes": 51,
+      "pose_record_kind": "large_feature_validation_support_family"
     },
     {
       "workpiece": "MetalBracket",
