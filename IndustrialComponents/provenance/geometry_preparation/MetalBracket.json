@@ -1,0 +1,129 @@
+{
+  "passed": true,
+  "mesh_sha256": "191db349c665bfc13793aa90a5ba017a601b58752d0f488e2501a911072ab061",
+  "preparation_helper_sha256": "02d65eb4ea4b98dcbe1bbbc46647dbd7b82b4070045d463debbde427c17e53bb",
+  "preparation_helper_file": "prepare_industrial_geometry_remaining.py",
+  "verification_helper_sha256": "8dc4762975f64bd9fe3735db8b29c9e27faf7ef8d2d79c3b1c4efff8cccecb0b",
+  "source_dimensions_mm": [
+    40.9,
+    50.7,
+    14.4
+  ],
+  "source_volume_mm3": 5174.585502651068,
+  "closed_source_components": 1,
+  "source_centered_aabb_m": [
+    [
+      -0.02045,
+      -0.025349999999999994,
+      -0.004898870242469132
+    ],
+    [
+      0.02045,
+      0.025350000000000008,
+      0.009501129757530868
+    ]
+  ],
+  "collision_union_aabb_m": [
+    [
+      -0.02045,
+      -0.02535,
+      -0.00489887
+    ],
+    [
+      0.02045,
+      0.02535,
+      0.00950113
+    ]
+  ],
+  "collision_aabb_max_abs_error_mm": 2.4246913244568846e-07,
+  "collision_aabb_error_by_coordinate_mm": [
+    [
+      0.0,
+      -6.938893903907228e-15,
+      2.4246913244568846e-07
+    ],
+    [
+      0.0,
+      -6.938893903907228e-15,
+      2.424691315783267e-07
+    ]
+  ],
+  "runtime_audit_file": "MetalBracket_mujoco_collision_audit.json",
+  "runtime_audit_sha256": "183a5b97574a309ee57eb85c37177afd7c1e4dd00ac19021a209688a551c851e",
+  "serialized_face_anomaly_count": 0,
+  "mass_kg": 0.005950773328048728,
+  "center_mass_source_mm": [
+    7.030473851920867e-16,
+    -7.967870365510316e-15,
+    4.898870242469132
+  ],
+  "inertia_com_kg_m2": [
+    [
+      2.259391902318955e-06,
+      5.355104804038999e-23,
+      4.336604413949742e-23
+    ],
+    [
+      5.355104804038999e-23,
+      1.0004835533183168e-06,
+      -3.7508268054873415e-22
+    ],
+    [
+      4.336604413949742e-23,
+      -3.7508268054873415e-22,
+      2.9148173925142744e-06
+    ]
+  ],
+  "quality": {
+    "coacd_threshold_mm": 0.5,
+    "collision_bounds_max_abs_error_mm": 6.616115563393143e-07,
+    "collision_part_count": 13,
+    "collision_summed_part_volume_mm3": 5188.553021728817,
+    "collision_summed_volume_relative_error": 0.0026992537026575307,
+    "component_preparation": [
+      {
+        "collision_parts": 13,
+        "collision_summed_volume_mm3": 5188.553021728817,
+        "collision_summed_volume_relative_error": 0.0026992537026575307,
+        "component": 0,
+        "convexity_gap_fraction": 0.8258858401866941,
+        "method": "coacd",
+        "source_volume_mm3": 5174.585502651068,
+        "triangles": 1244
+      }
+    ],
+    "helper_sha256": "02d65eb4ea4b98dcbe1bbbc46647dbd7b82b4070045d463debbde427c17e53bb",
+    "method": "componentwise_native_coacd",
+    "note": "Part volumes are summed; overlapping convex parts are not unioned.",
+    "original_mass_and_inertia_preserved": true,
+    "original_stl_unchanged": true,
+    "preparation": "closed connected components decomposed independently; all collision meshes remain one rigid body",
+    "source_convexity_volume_gap_fraction": 0.8258858401866939,
+    "source_hull_volume_mm3": 29719.49844974997,
+    "source_volume_mm3": 5174.585502651068
+  },
+  "collision_files_sha256": {
+    "collision_000.obj": "c70175c90ee1505622dc42c10d220de5d45cacffb9eb6c8ca3ff2d50eb00c1c9",
+    "collision_001.obj": "927ea0506534d0f3ba4873a712f8f91854001cfea40d951bd100d0a2178dd72b",
+    "collision_002.obj": "1dea195c39912d4cdd3d35a4ca6ed7a39df4ef73d756666914a15e76f9b251ee",
+    "collision_003.obj": "1f9174eb5597ee2cdea5ef115b3acd19a5bc76fc1c6e3e202b7ca2b0e08ee5ec",
+    "collision_004.obj": "39729b4b9ab54cc702f4ca08044ee9c0acc56622b1a74996fee77fa2a85670b4",
+    "collision_005.obj": "c7899266cca3dfe119edddbeabb782d2a26fa655b7f6f83a53723d1016d49440",
+    "collision_006.obj": "be9e0ae8f81f86c2040d2ee1851ccdcd2d7dc119837a9e1f0e9097d37a7b8e8c",
+    "collision_007.obj": "d307070d33bc3e7613af5f00685f1d55833fd50b5cd0f12873dda35a627ba84f",
+    "collision_008.obj": "b50fdb2e8364c4e258e32ea7d7f3bcfd352a780c8cb12fb720eef3d7122ef618",
+    "collision_009.obj": "3548ca1db756f2a01fe9b03d053efb7f62249d0fe566c4fb3f455636775fd533",
+    "collision_010.obj": "afc1686af387d994b2bf12dc480ca4fed2935b0186de324f9a9dd0e94ca71905",
+    "collision_011.obj": "cd510b050bb7ae62dafa3f94181fded0f9b0a1693a78bfb231f9ebfc03784fc1",
+    "collision_012.obj": "60571c16c1d7698aaf1e6b480f89f67e50bad7f8910ff0d15956908c91150554"
+  },
+  "checks": [
+    "original STL byte hash unchanged",
+    "exact source-derived mass, COM and inertia",
+    "all source components remain one rigid body",
+    "same 0.5 mm CoACD target and native near-convex rule",
+    "union collision AABB preserves original COM-centred positions within 0.5 mm",
+    "every effective MuJoCo collision vertex hull is closed and has positive volume",
+    "serialized OBJ face anomalies are recorded separately without repairing assets"
+  ]
+}

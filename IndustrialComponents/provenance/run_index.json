@@ -1,0 +1,93 @@
+{
+  "started_utc": "2026-12-07T10:20:36.892598+00:00",
+  "parts": {
+    "Connector": {
+      "source_sha256": "0a4bba6c00c079bf0a87cfde5c9eafcb5d69de9ecb8f4e3e0eb0c9a579122f84",
+      "status": "complete",
+      "completed": 100,
+      "archived_partial_runs": [
+        "C:\\Users\\Shieff\\Documents\\Codex\\2026-11-06\\cou\\outputs\\industrial-components-20261207\\runs\\Connector\\run_20261207T102036_983956Z_42"
+      ],
+      "geometry_preparation_note": "Initial native multi-solid CoACD access violation before any recorded drop; componentwise preparation retains original assembly mass/inertia.",
+      "native_run_dir": "C:\\Users\\Shieff\\Documents\\Codex\\2026-11-06\\cou\\outputs\\industrial-components-20261207\\runs\\Connector\\run_20261207T104903_606240Z_42",
+      "trials": 100,
+      "settled": 86,
+      "status_counts": {
+        "settled": 86,
+        "unsettled": 14
+      },
+      "poses": 51,
+      "groups": 51,
+      "catalogue_dir": "C:\\Users\\Shieff\\Documents\\Codex\\2026-11-06\\cou\\outputs\\industrial-components-20261207\\catalogues\\Connector",
+      "native_trial_sha256": "463ef3fea7fec2e2888b1d541ed4a35d8a68ac7ec954eb945bf961bbed40effa"
+    },
+    "MetalBracket": {
+      "source_sha256": "191db349c665bfc13793aa90a5ba017a601b58752d0f488e2501a911072ab061",
+      "status": "complete",
+      "completed": 100,
+      "native_run_dir": "C:\\Users\\Shieff\\Documents\\Codex\\2026-11-06\\cou\\outputs\\industrial-components-20261207\\runs\\MetalBracket\\run_20261207T103143_141465Z_42",
+      "trials": 100,
+      "settled": 100,
+      "status_counts": {
+        "settled": 100
+      },
+      "poses": 9,
+      "groups": 9,
+      "catalogue_dir": "C:\\Users\\Shieff\\Documents\\Codex\\2026-11-06\\cou\\outputs\\industrial-components-20261207\\catalogues\\MetalBracket",
+      "native_trial_sha256": "0609fd7c01d9f8ae6d25a9e97950646dd9e9e31e02243a03b70f16a2e5ff20f6"
+    },
+    "WagoConnector": {
+      "source_sha256": "4485c0ef2e0625771d8401ebbceae2f01cb48a1bdb9ed9937f0277b3de1f812a",
+      "status": "complete",
+      "completed": 100,
+      "native_run_dir": "C:\\Users\\Shieff\\Documents\\Codex\\2026-11-06\\cou\\outputs\\industrial-components-20261207\\runs\\WagoConnector\\run_20261207T103222_555444Z_42",
+      "trials": 100,
+      "settled": 100,
+      "status_counts": {
+        "settled": 100
+      },
+      "poses": 16,
+      "groups": 16,
+      "catalogue_dir": "C:\\Users\\Shieff\\Documents\\Codex\\2026-11-06\\cou\\outputs\\industrial-components-20261207\\catalogues\\WagoConnector",
+      "native_trial_sha256": "48c0d236fe747706541be21cbad7208761283dd7409095aead5291eebe92732f"
+    }
+  },
+  "provenance": {
+    "simulator_commit": "e890ae90998c17bac7e3a67b6dfaf2deea8047b9",
+    "source_repo": "https://github.com/match-BiBaZu/BiBaZu_PoseFindingDropSim",
+    "profile_sha256": "366c859377e3cc6f30c5ea5b22ccf38a15970075f4e3c604228f663989ddf380",
+    "wrapper_sha256": "be611ed5842f11be69d289520ac44b1381190722a083405aa045a06c756fd2c4",
+    "engine_files_sha256": {
+      "__init__.py": "a91c20959db035828f44ac796e6285e1fbf3967dc885be7a38ba00700c213b47",
+      "__main__.py": "2736a2fb09df56dba4a7d37e30b59c115afbd00f576cd9fcf15a2034109c2a4c",
+      "batch.py": "cf121211fed999b208209f96eb5ebd81f245902cd7a87b5e0b20786e4539fcbb",
+      "belt.py": "80ccd111778ed2e138cb46554f042fc3445847af26cff0f7df63702f11f84a7d",
+      "benchmark.py": "d1adb8fd689a2805250e714cc9121feb05b200a3a4226c70525c282d205a8264",
+      "catalog.py": "b67760337eb503ad30c991a473f0f9f2e44febf9697f5a746aea5e0790b9e608",
+      "catalog_batch.py": "431972cd28e46caf64f66cbc41fa10164416f9581acc780a30b4c72dc836f5ae",
+      "catalog_export.py": "72b2c8c26bb019b406480b4ee98d106d8bda69e7d6bdcf66894372d2a7f2c479",
+      "cli.py": "31d98a30c20ae208e96a66b73c9b4902467ab1c0c28ad684956e4d2089b30cf3",
+      "config.py": "52185e52650440bce79fca987aa2478cd601def2c6814703336f7b7b6ee50c19",
+      "contact_families.py": "8dbc73ec59831d84321a585d6f6c55bdadeaa79b60ae3a7767d4d644ccb23a61",
+      "geometry.py": "1e1db33aff4e918accf60d31ac11e86873b1aa689669a2369755cfedb97829a3",
+      "grouped_rebuild.py": "46ab1a1d8835dec6c323cc6fb0a6f4b4c8b819c9c93e3598fe2967b14c125654",
+      "grouped_run.py": "42bb8d537b358be96aa07fa89f40193d0a1d59811674f0bc44025f04fd5818cd",
+      "grouping.py": "a85d3a4b9b05b390b2e811ff961d81d01ab60568387160d88ed3d05687fd83b0",
+      "gui.py": "3abe8acc771c90ccbd9e37d9ae70e9228f3727b33593557dbdfdcbcb81a5e6cf",
+      "observed.py": "5d3913b2e00e8e4aeaed0b89f401b86f4306fc5fd123c1731dcbe09b6f30cc72",
+      "parallel.py": "15148928d00fb8c1948de8da140c805ece7ddac3a96668fb8f07106f714cf3a4",
+      "physical_allocation.py": "e68ff5c3ecc064a6d0a9864b7baa4b8e705e1b38d93a76b5501148d49d8324f0",
+      "physics.py": "d7af8d040b3b6cd6a97d232094f5cb7b20aff9887e483fa63407e1b82e9450ec",
+      "pose_image.py": "44db09a9f312ece2fd1ec04d4cc13c7f11d793c69fa4b6f772906f24b2e1a419",
+      "pose_matching.py": "148565c16bac921df0277bc1c4903cb740a7b4c85f297397dbbd8c4b3af9f866",
+      "release.py": "295fa79d3c70bbbc06014a0661d0137c5c20b1011e9d936f5aa20091535b151f",
+      "rolling_basins.py": "d799c6e7c03d5572d7815e8e8b35324d6d6cda1f094728e97a469b3d3b932c3f",
+      "roughness.py": "d843b3da28608f1f75be740176bd15fbe4cb4eb31b88128c45317f07c95f97c5",
+      "runner.py": "4ed231347e8160284cc71df4ff968eb6b4f8078c75005b8ae1e337223b8a7ef6",
+      "settings.py": "65a130269f25e4e450304d4e5d7bb74295e37cb785dc5d4ab61cd280abb09f08"
+    }
+  },
+  "status": "complete",
+  "completed_utc": "2026-12-07T10:53:23.713539+00:00",
+  "completed_trials": 300
+}

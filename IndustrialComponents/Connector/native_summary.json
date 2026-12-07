@@ -1,0 +1,2025 @@
+{
+  "belt_mode": "running",
+  "belt_stop_observation": {
+    "enabled": false,
+    "observed_trials": 0,
+    "settled_transport_then_unsettled": 0,
+    "status_counts": {},
+    "unsettled_transport_then_settled": 0
+  },
+  "cancelled": false,
+  "completed_trials": 100,
+  "compute_stability": false,
+  "disturbance_trials": 0,
+  "friction_cone": "elliptic",
+  "group_ordering": null,
+  "group_poses": false,
+  "grouping_barrier_mm": 0.5,
+  "grouping_max_angle_deg": 60.0,
+  "grouping_minimum_frequency_percent": 1.0,
+  "grouping_model": null,
+  "interpretation": "Fractions are conditional on the configured release and virtual 0.5 m chute; friction values are uncalibrated assumptions.",
+  "observed_groups": 0,
+  "pose_frequencies": [
+    {
+      "category": "unassigned",
+      "ci_high": 0.22137188210963837,
+      "ci_low": 0.08526343659939134,
+      "count": 14,
+      "group_id": null,
+      "pose_id": "unsettled",
+      "probability": 0.14
+    },
+    {
+      "category": "pose",
+      "ci_high": 0.054486196178705315,
+      "ci_low": 0.0017674320641406505,
+      "count": 1,
+      "group_id": null,
+      "match_status": "unmatched",
+      "pose_id": "trial_000",
+      "probability": 0.01,
+      "reference_pose_id": null,
+      "representative_pos_chute_mm": [
+        467.7689222912842,
+        8.631046881930526,
+        8.657526608603412
+      ],
+      "representative_quat_xyzw": [
+        -0.3636490087075742,
+        0.6143502202083078,
+        0.3436346466740866,
+        -0.610121655902475
+      ],
+      "representative_source": "observed"
+    },
+    {
+      "category": "pose",
+      "ci_high": 0.054486196178705315,
+      "ci_low": 0.0017674320641406505,
+      "count": 1,
+      "group_id": null,
+      "match_status": "unmatched",
+      "pose_id": "trial_001",
+      "probability": 0.01,
+      "reference_pose_id": null,
+      "representative_pos_chute_mm": [
+        468.0821613633373,
+        8.630635692676568,
+        8.625033732504829
+      ],
+      "representative_quat_xyzw": [
+        -0.5389184166157055,
+        0.46942638082508986,
+        -0.5371530397989018,
+        0.4479647587173327
+      ],
+      "representative_source": "observed"
+    },
+    {
+      "category": "pose",
+      "ci_high": 0.054486196178705315,
+      "ci_low": 0.0017674320641406505,
+      "count": 1,
+      "group_id": null,
+      "match_status": "unmatched",
+      "pose_id": "trial_002",
+      "probability": 0.01,
+      "reference_pose_id": null,
+      "representative_pos_chute_mm": [
+        467.4397265174571,
+        8.627568244107264,
+        8.622607628518292
+      ],
+      "representative_quat_xyzw": [
+        -0.3137954967954274,
+        0.6421105069704024,
+        0.2934691425703339,
+        -0.6349034142199559
+      ],
+      "representative_source": "observed"
+    },
+    {
+      "category": "pose",
+      "ci_high": 0.054486196178705315,
+      "ci_low": 0.0017674320641406505,
+      "count": 1,
+      "group_id": null,
+      "match_status": "unmatched",
+      "pose_id": "trial_003",
+      "probability": 0.01,
+      "reference_pose_id": null,
+      "representative_pos_chute_mm": [
+        467.693706286347,
+        8.61862574456482,
+        8.61886382259099
+      ],
+      "representative_quat_xyzw": [
+        0.42915258186170213,
+        0.5713698387642822,
+        -0.4321620394057147,
+        -0.5500913928872246
+      ],
+      "representative_source": "observed"
+    },
+    {
+      "category": "pose",
+      "ci_high": 0.054486196178705315,
+      "ci_low": 0.0017674320641406505,
+      "count": 1,
+      "group_id": null,
+      "match_status": "unmatched",
+      "pose_id": "trial_004",
+      "probability": 0.01,
+      "reference_pose_id": null,
+      "representative_pos_chute_mm": [
+        467.9699984748454,
+        8.628696981508158,
+        8.62932953184086
+      ],
+      "representative_quat_xyzw": [
+        -0.26552753872298906,
+        0.6634914006462022,
+        -0.2738234870109081,
+        0.6436575062946438
+      ],
+      "representative_source": "observed"
+    },
+    {
+      "category": "pose",
+      "ci_high": 0.054486196178705315,
+      "ci_low": 0.0017674320641406505,
+      "count": 1,
+      "group_id": null,
+      "match_status": "unmatched",
+      "pose_id": "trial_005",
+      "probability": 0.01,
+      "reference_pose_id": null,
+      "representative_pos_chute_mm": [
+        467.5695443789276,
+        8.657278843308768,
+        8.620826629914479
+      ],
+      "representative_quat_xyzw": [
+        -0.4967639574705004,
+        -0.5138109969107901,
+        -0.47621477008361235,
+        -0.5122922239952497
+      ],
+      "representative_source": "observed"
+    },
+    {
+      "category": "pose",
+      "ci_high": 0.054486196178705315,
+      "ci_low": 0.0017674320641406505,
+      "count": 1,
+      "group_id": null,
+      "match_status": "unmatched",
+      "pose_id": "trial_006",
+      "probability": 0.01,
+      "reference_pose_id": null,
+      "representative_pos_chute_mm": [
+        467.9785832189232,
+        8.618344450938228,
+        8.629317946541173
+      ],
+      "representative_quat_xyzw": [
+        0.10060816740607001,
+        0.7076215430614341,
+        0.08352579727677806,
+        0.6943869163771923
+      ],
+      "representative_source": "observed"
+    },
+    {
+      "category": "pose",
+      "ci_high": 0.054486196178705315,
+      "ci_low": 0.0017674320641406505,
+      "count": 1,
+      "group_id": null,
+      "match_status": "unmatched",
+      "pose_id": "trial_008",
+      "probability": 0.01,
+      "reference_pose_id": null,
+      "representative_pos_chute_mm": [
+        468.1268948730707,
+        8.620786553342226,
+        8.629095401415348
+      ],
+      "representative_quat_xyzw": [
+        -0.657304669511565,
+        -0.2806309226720569,
+        0.6490305353314494,
+        0.26068414007356633
+      ],
+      "representative_source": "observed"
+    },
+    {
+      "category": "pose",
+      "ci_high": 0.054486196178705315,
+      "ci_low": 0.0017674320641406505,
+      "count": 1,
+      "group_id": null,
+      "match_status": "unmatched",
+      "pose_id": "trial_009",
+      "probability": 0.01,
+      "reference_pose_id": null,
+      "representative_pos_chute_mm": [
+        468.18845204329494,
+        8.624952376375052,
+        8.616363332900798
+      ],
+      "representative_quat_xyzw": [
+        0.10177073667484077,
+        -0.707445648291628,
+        -0.08459630862381917,
+        0.694267121817764
+      ],
+      "representative_source": "observed"
+    },
+    {
+      "category": "pose",
+      "ci_high": 0.054486196178705315,
+      "ci_low": 0.0017674320641406505,
+      "count": 1,
+      "group_id": null,
+      "match_status": "unmatched",
+      "pose_id": "trial_010",
+      "probability": 0.01,
+      "reference_pose_id": null,
+      "representative_pos_chute_mm": [
+        467.55328024128113,
+        8.620295146018712,
+        8.624265700525404
+      ],
+      "representative_quat_xyzw": [
+        0.26608848211957387,
+        0.6633705330539417,
+        -0.274233660443898,
+        -0.6433757494952476
+      ],
+      "representative_source": "observed"
+    },
+    {
+      "category": "pose",
+      "ci_high": 0.054486196178705315,
+      "ci_low": 0.0017674320641406505,
+      "count": 1,
+      "group_id": null,
+      "match_status": "unmatched",
+      "pose_id": "trial_011",
+      "probability": 0.01,
+      "reference_pose_id": null,
+      "representative_pos_chute_mm": [
+        467.8281237343645,
+        8.61823412941542,
+        8.631713753332185
+      ],
+      "representative_quat_xyzw": [
+        -0.10275569541328372,
+        -0.7073160987534406,
+        -0.08566429912162718,
+        -0.6941230664373186
+      ],
+      "representative_source": "observed"
+    },
+    {
+      "category": "pose",
+      "ci_high": 0.054486196178705315,
+      "ci_low": 0.0017674320641406505,
+      "count": 1,
+      "group_id": null,
+      "match_status": "unmatched",
+      "pose_id": "trial_012",
+      "probability": 0.01,
+      "reference_pose_id": null,
+      "representative_pos_chute_mm": [
+        467.477078725476,
+        8.632542712807549,
+        8.655286136995517
+      ],
+      "representative_quat_xyzw": [
+        0.6034584120532998,
+        -0.38166386613495257,
+        0.5996387812806898,
+        -0.36139171295595585
+      ],
+      "representative_source": "observed"
+    },
+    {
+      "category": "pose",
+      "ci_high": 0.054486196178705315,
+      "ci_low": 0.0017674320641406505,
+      "count": 1,
+      "group_id": null,
+      "match_status": "unmatched",
+      "pose_id": "trial_013",
+      "probability": 0.01,
+      "reference_pose_id": null,
+      "representative_pos_chute_mm": [
+        467.33895500696747,
+        8.626137586675977,
+        8.618883430566553
+      ],
+      "representative_quat_xyzw": [
+        0.7041366430057692,
+        0.12211084237521116,
+        0.686481329026359,
+        0.13425317519219487
+      ],
+      "representative_source": "observed"
+    },
+    {
+      "category": "pose",
+      "ci_high": 0.054486196178705315,
+      "ci_low": 0.0017674320641406505,
+      "count": 1,
+      "group_id": null,
+      "match_status": "unmatched",
+      "pose_id": "trial_014",
+      "probability": 0.01,
+      "reference_pose_id": null,
+      "representative_pos_chute_mm": [
+        467.57839717389743,
+        8.635340917251963,
+        8.620924297585201
+      ],
+      "representative_quat_xyzw": [
+        -0.3131757578645353,
+        0.6424263508515687,
+        0.2928714293577664,
+        -0.6351658478566443
+      ],
+      "representative_source": "observed"
+    },
+    {
+      "category": "pose",
+      "ci_high": 0.054486196178705315,
+      "ci_low": 0.0017674320641406505,
+      "count": 1,
+      "group_id": null,
+      "match_status": "unmatched",
+      "pose_id": "trial_016",
+      "probability": 0.01,
+      "reference_pose_id": null,
+      "representative_pos_chute_mm": [
+        467.4674973765255,
+        8.6223626616978,
+        8.630043187227916
+      ],
+      "representative_quat_xyzw": [
+        -0.06486382902711588,
+        -0.7117454952276963,
+        -0.04841695311708133,
+        -0.697758434100141
+      ],
+      "representative_source": "observed"
+    },
+    {
+      "category": "pose",
+      "ci_high": 0.054486196178705315,
+      "ci_low": 0.0017674320641406505,
+      "count": 1,
+      "group_id": null,
+      "match_status": "unmatched",
+      "pose_id": "trial_017",
+      "probability": 0.01,
+      "reference_pose_id": null,
+      "representative_pos_chute_mm": [
+        467.9514473542349,
+        8.62735049030317,
+        8.622757395996627
+      ],
+      "representative_quat_xyzw": [
+        0.2790624665093281,
+        -0.6579902632711623,
+        -0.259140808846797,
+        0.6496298903347233
+      ],
+      "representative_source": "observed"
+    },
+    {
+      "category": "pose",
+      "ci_high": 0.054486196178705315,
+      "ci_low": 0.0017674320641406505,
+      "count": 1,
+      "group_id": null,
+      "match_status": "unmatched",
+      "pose_id": "trial_018",
+      "probability": 0.01,
+      "reference_pose_id": null,
+      "representative_pos_chute_mm": [
+        467.36594054259564,
+        8.622624990207001,
+        8.629397381446749
+      ],
+      "representative_quat_xyzw": [
+        0.12018379572048553,
+        0.7045791313215884,
+        0.10278217105940417,
+        0.6917802601004511
+      ],
+      "representative_source": "observed"
+    },
+    {
+      "category": "pose",
+      "ci_high": 0.054486196178705315,
+      "ci_low": 0.0017674320641406505,
+      "count": 1,
+      "group_id": null,
+      "match_status": "unmatched",
+      "pose_id": "trial_020",
+      "probability": 0.01,
+      "reference_pose_id": null,
+      "representative_pos_chute_mm": [
+        467.4033376202444,
+        8.625505451783113,
+        8.623064411603103
+      ],
+      "representative_quat_xyzw": [
+        -0.12336155000700225,
+        -0.7039880884321235,
+        0.13537947870592748,
+        0.6861888195466799
+      ],
+      "representative_source": "observed"
+    },
+    {
+      "category": "pose",
+      "ci_high": 0.054486196178705315,
+      "ci_low": 0.0017674320641406505,
+      "count": 1,
+      "group_id": null,
+      "match_status": "unmatched",
+      "pose_id": "trial_022",
+      "probability": 0.01,
+      "reference_pose_id": null,
+      "representative_pos_chute_mm": [
+        467.8345383878915,
+        8.623922762964925,
+        8.62287589686867
+      ],
+      "representative_quat_xyzw": [
+        0.28061467516284816,
+        -0.657302758514191,
+        -0.2607176144397585,
+        0.64902604974972
+      ],
+      "representative_source": "observed"
+    },
+    {
+      "category": "pose",
+      "ci_high": 0.054486196178705315,
+      "ci_low": 0.0017674320641406505,
+      "count": 1,
+      "group_id": null,
+      "match_status": "unmatched",
+      "pose_id": "trial_023",
+      "probability": 0.01,
+      "reference_pose_id": null,
+      "representative_pos_chute_mm": [
+        467.76209010515,
+        8.665293173648056,
+        8.628425552502623
+      ],
+      "representative_quat_xyzw": [
+        0.18007124193924406,
+        -0.6916541317086023,
+        0.18932315025696317,
+        -0.6733094791354545
+      ],
+      "representative_source": "observed"
+    },
+    {
+      "category": "pose",
+      "ci_high": 0.054486196178705315,
+      "ci_low": 0.0017674320641406505,
+      "count": 1,
+      "group_id": null,
+      "match_status": "unmatched",
+      "pose_id": "trial_024",
+      "probability": 0.01,
+      "reference_pose_id": null,
+      "representative_pos_chute_mm": [
+        467.4006401952683,
+        8.62286364413457,
+        8.626512705634912
+      ],
+      "representative_quat_xyzw": [
+        0.4578368520830239,
+        0.5487608484625596,
+        -0.4595355299275621,
+        -0.5273272653709022
+      ],
+      "representative_source": "observed"
+    },
+    {
+      "category": "pose",
+      "ci_high": 0.054486196178705315,
+      "ci_low": 0.0017674320641406505,
+      "count": 1,
+      "group_id": null,
+      "match_status": "unmatched",
+      "pose_id": "trial_025",
+      "probability": 0.01,
+      "reference_pose_id": null,
+      "representative_pos_chute_mm": [
+        467.9592831911548,
+        8.626885689794719,
+        8.620147892158371
+      ],
+      "representative_quat_xyzw": [
+        0.41225249375726236,
+        -0.5838177830386465,
+        -0.3910137950798721,
+        0.5799249000137813
+      ],
+      "representative_source": "observed"
+    },
+    {
+      "category": "pose",
+      "ci_high": 0.054486196178705315,
+      "ci_low": 0.0017674320641406505,
+      "count": 1,
+      "group_id": null,
+      "match_status": "unmatched",
+      "pose_id": "trial_026",
+      "probability": 0.01,
+      "reference_pose_id": null,
+      "representative_pos_chute_mm": [
+        467.6222450275887,
+        8.625922388178703,
+        8.622620221672415
+      ],
+      "representative_quat_xyzw": [
+        0.5711945825207093,
+        0.4295796983589062,
+        0.5496977213983101,
+        0.4324701686201833
+      ],
+      "representative_source": "observed"
+    },
+    {
+      "category": "pose",
+      "ci_high": 0.054486196178705315,
+      "ci_low": 0.0017674320641406505,
+      "count": 1,
+      "group_id": null,
+      "match_status": "unmatched",
+      "pose_id": "trial_027",
+      "probability": 0.01,
+      "reference_pose_id": null,
+      "representative_pos_chute_mm": [
+        467.9117767986618,
+        8.624031237901198,
+        8.619805482305777
+      ],
+      "representative_quat_xyzw": [
+        0.13681570079299532,
+        -0.7014762158470073,
+        -0.11900762719334856,
+        0.6892385416438155
+      ],
+      "representative_source": "observed"
+    },
+    {
+      "category": "pose",
+      "ci_high": 0.054486196178705315,
+      "ci_low": 0.0017674320641406505,
+      "count": 1,
+      "group_id": null,
+      "match_status": "unmatched",
+      "pose_id": "trial_028",
+      "probability": 0.01,
+      "reference_pose_id": null,
+      "representative_pos_chute_mm": [
+        467.7511938275439,
+        8.620059560806618,
+        8.622235973012009
+      ],
+      "representative_quat_xyzw": [
+        0.5717529175652065,
+        0.42878190276849537,
+        0.5504268308914116,
+        0.43159585835447983
+      ],
+      "representative_source": "observed"
+    },
+    {
+      "category": "pose",
+      "ci_high": 0.054486196178705315,
+      "ci_low": 0.0017674320641406505,
+      "count": 1,
+      "group_id": null,
+      "match_status": "unmatched",
+      "pose_id": "trial_029",
+      "probability": 0.01,
+      "reference_pose_id": null,
+      "representative_pos_chute_mm": [
+        467.6030413979187,
+        8.628119360338113,
+        8.629780884195982
+      ],
+      "representative_quat_xyzw": [
+        0.284242424854303,
+        -0.6557377963817328,
+        0.2919601441620089,
+        -0.6355890657730623
+      ],
+      "representative_source": "observed"
+    },
+    {
+      "category": "pose",
+      "ci_high": 0.054486196178705315,
+      "ci_low": 0.0017674320641406505,
+      "count": 1,
+      "group_id": null,
+      "match_status": "unmatched",
+      "pose_id": "trial_030",
+      "probability": 0.01,
+      "reference_pose_id": null,
+      "representative_pos_chute_mm": [
+        467.95470051630923,
+        8.628362559231302,
+        8.614728546426305
+      ],
+      "representative_quat_xyzw": [
+        -0.704238565668029,
+        -0.12161069816824535,
+        -0.686542594146598,
+        -0.13385868346629126
+      ],
+      "representative_source": "observed"
+    },
+    {
+      "category": "pose",
+      "ci_high": 0.054486196178705315,
+      "ci_low": 0.0017674320641406505,
+      "count": 1,
+      "group_id": null,
+      "match_status": "unmatched",
+      "pose_id": "trial_031",
+      "probability": 0.01,
+      "reference_pose_id": null,
+      "representative_pos_chute_mm": [
+        467.86712155390154,
+        8.625186948824867,
+        8.630263102660242
+      ],
+      "representative_quat_xyzw": [
+        -0.7098361649200005,
+        -0.08276655026226076,
+        0.6963655908019677,
+        0.06600970441061862
+      ],
+      "representative_source": "observed"
+    },
+    {
+      "category": "pose",
+      "ci_high": 0.054486196178705315,
+      "ci_low": 0.0017674320641406505,
+      "count": 1,
+      "group_id": null,
+      "match_status": "unmatched",
+      "pose_id": "trial_032",
+      "probability": 0.01,
+      "reference_pose_id": null,
+      "representative_pos_chute_mm": [
+        468.0546839290516,
+        8.631400892583546,
+        8.632256390027225
+      ],
+      "representative_quat_xyzw": [
+        -0.0821697485137404,
+        -0.7099753604555841,
+        -0.06546741996295322,
+        -0.6963455585401161
+      ],
+      "representative_source": "observed"
+    },
+    {
+      "category": "pose",
+      "ci_high": 0.054486196178705315,
+      "ci_low": 0.0017674320641406505,
+      "count": 1,
+      "group_id": null,
+      "match_status": "unmatched",
+      "pose_id": "trial_033",
+      "probability": 0.01,
+      "reference_pose_id": null,
+      "representative_pos_chute_mm": [
+        468.047176729763,
+        8.623582694997816,
+        8.633567556677685
+      ],
+      "representative_quat_xyzw": [
+        0.0820682510210044,
+        0.7099746845303727,
+        0.06517897452567276,
+        0.6963852746720978
+      ],
+      "representative_source": "observed"
+    },
+    {
+      "category": "pose",
+      "ci_high": 0.054486196178705315,
+      "ci_low": 0.0017674320641406505,
+      "count": 1,
+      "group_id": null,
+      "match_status": "unmatched",
+      "pose_id": "trial_035",
+      "probability": 0.01,
+      "reference_pose_id": null,
+      "representative_pos_chute_mm": [
+        468.13718063898233,
+        8.62516841575706,
+        8.623499845002923
+      ],
+      "representative_quat_xyzw": [
+        0.08047740129630723,
+        -0.7101188569071851,
+        -0.0638014819860942,
+        0.6965514825494267
+      ],
+      "representative_source": "observed"
+    },
+    {
+      "category": "pose",
+      "ci_high": 0.054486196178705315,
+      "ci_low": 0.0017674320641406505,
+      "count": 1,
+      "group_id": null,
+      "match_status": "unmatched",
+      "pose_id": "trial_036",
+      "probability": 0.01,
+      "reference_pose_id": null,
+      "representative_pos_chute_mm": [
+        467.48712852111277,
+        8.619188368108324,
+        8.622162780491688
+      ],
+      "representative_quat_xyzw": [
+        -0.2994274415011798,
+        -0.6488682348461853,
+        0.30690579609094343,
+        0.6285873474780077
+      ],
+      "representative_source": "observed"
+    },
+    {
+      "category": "pose",
+      "ci_high": 0.054486196178705315,
+      "ci_low": 0.0017674320641406505,
+      "count": 1,
+      "group_id": null,
+      "match_status": "unmatched",
+      "pose_id": "trial_037",
+      "probability": 0.01,
+      "reference_pose_id": null,
+      "representative_pos_chute_mm": [
+        467.648768909867,
+        8.616323744473645,
+        8.62346251049191
+      ],
+      "representative_quat_xyzw": [
+        0.6483734001236319,
+        0.30069749721797523,
+        0.6279240800114329,
+        0.3080654133796301
+      ],
+      "representative_source": "observed"
+    },
+    {
+      "category": "pose",
+      "ci_high": 0.054486196178705315,
+      "ci_low": 0.0017674320641406505,
+      "count": 1,
+      "group_id": null,
+      "match_status": "unmatched",
+      "pose_id": "trial_038",
+      "probability": 0.01,
+      "reference_pose_id": null,
+      "representative_pos_chute_mm": [
+        468.08265010823214,
+        8.630640079857628,
+        8.624655378300405
+      ],
+      "representative_quat_xyzw": [
+        -0.6698109970025238,
+        0.24905812759974288,
+        0.6501769518540947,
+        -0.2580565996999758
+      ],
+      "representative_source": "observed"
+    },
+    {
+      "category": "pose",
+      "ci_high": 0.054486196178705315,
+      "ci_low": 0.0017674320641406505,
+      "count": 1,
+      "group_id": null,
+      "match_status": "unmatched",
+      "pose_id": "trial_039",
+      "probability": 0.01,
+      "reference_pose_id": null,
+      "representative_pos_chute_mm": [
+        467.87767412265066,
+        8.624553378756751,
+        8.62998950306363
+      ],
+      "representative_quat_xyzw": [
+        0.3146516172625712,
+        0.6416898005705122,
+        0.2943246477147843,
+        0.6345089135271411
+      ],
+      "representative_source": "observed"
+    },
+    {
+      "category": "pose",
+      "ci_high": 0.054486196178705315,
+      "ci_low": 0.0017674320641406505,
+      "count": 1,
+      "group_id": null,
+      "match_status": "unmatched",
+      "pose_id": "trial_040",
+      "probability": 0.01,
+      "reference_pose_id": null,
+      "representative_pos_chute_mm": [
+        468.03739708575233,
+        8.618960867657915,
+        8.627121855430875
+      ],
+      "representative_quat_xyzw": [
+        -0.31369430269599236,
+        -0.6421063973301322,
+        -0.2932962492431812,
+        -0.6350374549140194
+      ],
+      "representative_source": "observed"
+    },
+    {
+      "category": "pose",
+      "ci_high": 0.054486196178705315,
+      "ci_low": 0.0017674320641406505,
+      "count": 1,
+      "group_id": null,
+      "match_status": "unmatched",
+      "pose_id": "trial_041",
+      "probability": 0.01,
+      "reference_pose_id": null,
+      "representative_pos_chute_mm": [
+        467.9434923566726,
+        8.67093213292964,
+        8.622132788927555
+      ],
+      "representative_quat_xyzw": [
+        -0.5098554591640042,
+        0.5008310637851168,
+        0.4892928433329127,
+        -0.49980813295876314
+      ],
+      "representative_source": "observed"
+    },
+    {
+      "category": "pose",
+      "ci_high": 0.054486196178705315,
+      "ci_low": 0.0017674320641406505,
+      "count": 1,
+      "group_id": null,
+      "match_status": "unmatched",
+      "pose_id": "trial_042",
+      "probability": 0.01,
+      "reference_pose_id": null,
+      "representative_pos_chute_mm": [
+        467.8269890150134,
+        8.627358711630237,
+        8.630453734969112
+      ],
+      "representative_quat_xyzw": [
+        0.28679454617705924,
+        -0.6546299204390786,
+        0.294472029294687,
+        -0.6344247626882872
+      ],
+      "representative_source": "observed"
+    },
+    {
+      "category": "pose",
+      "ci_high": 0.054486196178705315,
+      "ci_low": 0.0017674320641406505,
+      "count": 1,
+      "group_id": null,
+      "match_status": "unmatched",
+      "pose_id": "trial_044",
+      "probability": 0.01,
+      "reference_pose_id": null,
+      "representative_pos_chute_mm": [
+        467.6221322733643,
+        8.615827795899337,
+        8.61858766082789
+      ],
+      "representative_quat_xyzw": [
+        0.6630078669933398,
+        0.2666772311495999,
+        0.6431085077942346,
+        0.2751640781315716
+      ],
+      "representative_source": "observed"
+    },
+    {
+      "category": "pose",
+      "ci_high": 0.054486196178705315,
+      "ci_low": 0.0017674320641406505,
+      "count": 1,
+      "group_id": null,
+      "match_status": "unmatched",
+      "pose_id": "trial_045",
+      "probability": 0.01,
+      "reference_pose_id": null,
+      "representative_pos_chute_mm": [
+        467.309693390068,
+        8.631675575145884,
+        8.62941073287285
+      ],
+      "representative_quat_xyzw": [
+        0.6489046727167898,
+        -0.29948407683332107,
+        -0.6285593349866452,
+        0.30683085870028787
+      ],
+      "representative_source": "observed"
+    },
+    {
+      "category": "pose",
+      "ci_high": 0.054486196178705315,
+      "ci_low": 0.0017674320641406505,
+      "count": 1,
+      "group_id": null,
+      "match_status": "unmatched",
+      "pose_id": "trial_046",
+      "probability": 0.01,
+      "reference_pose_id": null,
+      "representative_pos_chute_mm": [
+        467.94652854022337,
+        8.624956579606934,
+        8.629717175667812
+      ],
+      "representative_quat_xyzw": [
+        -0.2819536322825461,
+        -0.6567298395452383,
+        -0.2619473916515301,
+        -0.6485303625124457
+      ],
+      "representative_source": "observed"
+    },
+    {
+      "category": "pose",
+      "ci_high": 0.054486196178705315,
+      "ci_low": 0.0017674320641406505,
+      "count": 1,
+      "group_id": null,
+      "match_status": "unmatched",
+      "pose_id": "trial_047",
+      "probability": 0.01,
+      "reference_pose_id": null,
+      "representative_pos_chute_mm": [
+        467.7762397359483,
+        8.623598424596889,
+        8.634375679702702
+      ],
+      "representative_quat_xyzw": [
+        0.0825388167211929,
+        0.7099109518584584,
+        0.06586758857050318,
+        0.6963298391865668
+      ],
+      "representative_source": "observed"
+    },
+    {
+      "category": "pose",
+      "ci_high": 0.054486196178705315,
+      "ci_low": 0.0017674320641406505,
+      "count": 1,
+      "group_id": null,
+      "match_status": "unmatched",
+      "pose_id": "trial_048",
+      "probability": 0.01,
+      "reference_pose_id": null,
+      "representative_pos_chute_mm": [
+        468.01953324543075,
+        8.624886900644402,
+        8.618426538217662
+      ],
+      "representative_quat_xyzw": [
+        -0.08191757445920234,
+        0.7099936648302476,
+        0.06495618362363217,
+        -0.6964044809625282
+      ],
+      "representative_source": "observed"
+    },
+    {
+      "category": "pose",
+      "ci_high": 0.054486196178705315,
+      "ci_low": 0.0017674320641406505,
+      "count": 1,
+      "group_id": null,
+      "match_status": "unmatched",
+      "pose_id": "trial_049",
+      "probability": 0.01,
+      "reference_pose_id": null,
+      "representative_pos_chute_mm": [
+        467.49933011199727,
+        8.619805817103117,
+        8.628418281997108
+      ],
+      "representative_quat_xyzw": [
+        -0.7118286437631397,
+        -0.06402950770779367,
+        0.697808310122336,
+        0.047579054059918635
+      ],
+      "representative_source": "observed"
+    },
+    {
+      "category": "pose",
+      "ci_high": 0.054486196178705315,
+      "ci_low": 0.0017674320641406505,
+      "count": 1,
+      "group_id": null,
+      "match_status": "unmatched",
+      "pose_id": "trial_050",
+      "probability": 0.01,
+      "reference_pose_id": null,
+      "representative_pos_chute_mm": [
+        467.74609075039086,
+        8.62126629906187,
+        8.620162943555624
+      ],
+      "representative_quat_xyzw": [
+        0.45578562770189973,
+        0.5504483492956973,
+        0.4344217226558458,
+        0.5482187913805535
+      ],
+      "representative_source": "observed"
+    },
+    {
+      "category": "pose",
+      "ci_high": 0.054486196178705315,
+      "ci_low": 0.0017674320641406505,
+      "count": 1,
+      "group_id": null,
+      "match_status": "unmatched",
+      "pose_id": "trial_051",
+      "probability": 0.01,
+      "reference_pose_id": null,
+      "representative_pos_chute_mm": [
+        467.4036863751177,
+        8.629683407056085,
+        8.619271065674322
+      ],
+      "representative_quat_xyzw": [
+        -0.4263071018682797,
+        0.5736198868222179,
+        0.4049674435891034,
+        -0.5702840081675449
+      ],
+      "representative_source": "observed"
+    },
+    {
+      "category": "pose",
+      "ci_high": 0.054486196178705315,
+      "ci_low": 0.0017674320641406505,
+      "count": 1,
+      "group_id": null,
+      "match_status": "unmatched",
+      "pose_id": "trial_052",
+      "probability": 0.01,
+      "reference_pose_id": null,
+      "representative_pos_chute_mm": [
+        467.7443192063275,
+        8.620624134413054,
+        8.628349220167783
+      ],
+      "representative_quat_xyzw": [
+        -0.5508188927432608,
+        -0.45537241949055884,
+        0.5486271963662218,
+        0.4338694577539905
+      ],
+      "representative_source": "observed"
+    },
+    {
+      "category": "pose",
+      "ci_high": 0.054486196178705315,
+      "ci_low": 0.0017674320641406505,
+      "count": 1,
+      "group_id": null,
+      "match_status": "unmatched",
+      "pose_id": "trial_053",
+      "probability": 0.01,
+      "reference_pose_id": null,
+      "representative_pos_chute_mm": [
+        467.4243785388178,
+        8.634677644405153,
+        8.622915483520563
+      ],
+      "representative_quat_xyzw": [
+        0.5484768881329437,
+        -0.4583737503499101,
+        -0.5267948999886836,
+        0.45994971629524195
+      ],
+      "representative_source": "observed"
+    },
+    {
+      "category": "pose",
+      "ci_high": 0.054486196178705315,
+      "ci_low": 0.0017674320641406505,
+      "count": 1,
+      "group_id": null,
+      "match_status": "unmatched",
+      "pose_id": "trial_054",
+      "probability": 0.01,
+      "reference_pose_id": null,
+      "representative_pos_chute_mm": [
+        467.6527379100474,
+        8.627146302685725,
+        8.626661760469181
+      ],
+      "representative_quat_xyzw": [
+        -0.5931308234762701,
+        0.39883094664456475,
+        0.5717467984913398,
+        -0.4027844344756453
+      ],
+      "representative_source": "observed"
+    },
+    {
+      "category": "pose",
+      "ci_high": 0.054486196178705315,
+      "ci_low": 0.0017674320641406505,
+      "count": 1,
+      "group_id": null,
+      "match_status": "unmatched",
+      "pose_id": "trial_055",
+      "probability": 0.01,
+      "reference_pose_id": null,
+      "representative_pos_chute_mm": [
+        467.80794435798776,
+        8.619274090291812,
+        8.624169755293988
+      ],
+      "representative_quat_xyzw": [
+        0.2997894236604495,
+        0.6488088600065154,
+        -0.30689275816723843,
+        -0.6284824576890644
+      ],
+      "representative_source": "observed"
+    },
+    {
+      "category": "pose",
+      "ci_high": 0.054486196178705315,
+      "ci_low": 0.0017674320641406505,
+      "count": 1,
+      "group_id": null,
+      "match_status": "unmatched",
+      "pose_id": "trial_056",
+      "probability": 0.01,
+      "reference_pose_id": null,
+      "representative_pos_chute_mm": [
+        467.90391249891707,
+        8.617164242464348,
+        8.629985881603872
+      ],
+      "representative_quat_xyzw": [
+        -0.31312148115661215,
+        -0.6424674260305396,
+        -0.2927734133247845,
+        -0.6351962476102463
+      ],
+      "representative_source": "observed"
+    },
+    {
+      "category": "pose",
+      "ci_high": 0.054486196178705315,
+      "ci_low": 0.0017674320641406505,
+      "count": 1,
+      "group_id": null,
+      "match_status": "unmatched",
+      "pose_id": "trial_057",
+      "probability": 0.01,
+      "reference_pose_id": null,
+      "representative_pos_chute_mm": [
+        467.49398284835223,
+        8.622124550830659,
+        8.623077311704549
+      ],
+      "representative_quat_xyzw": [
+        0.4695413284084643,
+        0.5388568784776459,
+        0.4479761063383294,
+        0.5371048441260718
+      ],
+      "representative_source": "observed"
+    },
+    {
+      "category": "pose",
+      "ci_high": 0.054486196178705315,
+      "ci_low": 0.0017674320641406505,
+      "count": 1,
+      "group_id": null,
+      "match_status": "unmatched",
+      "pose_id": "trial_058",
+      "probability": 0.01,
+      "reference_pose_id": null,
+      "representative_pos_chute_mm": [
+        467.4450270218747,
+        8.623051268629688,
+        8.623698438156609
+      ],
+      "representative_quat_xyzw": [
+        -0.4692917995203074,
+        -0.5390049297218896,
+        -0.4476705718345966,
+        -0.5374290201987401
+      ],
+      "representative_source": "observed"
+    },
+    {
+      "category": "pose",
+      "ci_high": 0.054486196178705315,
+      "ci_low": 0.0017674320641406505,
+      "count": 1,
+      "group_id": null,
+      "match_status": "unmatched",
+      "pose_id": "trial_059",
+      "probability": 0.01,
+      "reference_pose_id": null,
+      "representative_pos_chute_mm": [
+        468.1722346783356,
+        8.62627086631143,
+        8.629751118003544
+      ],
+      "representative_quat_xyzw": [
+        0.7094415634421218,
+        -0.08658687633731829,
+        -0.6922625271630978,
+        0.09983974355288261
+      ],
+      "representative_source": "observed"
+    },
+    {
+      "category": "pose",
+      "ci_high": 0.054486196178705315,
+      "ci_low": 0.0017674320641406505,
+      "count": 1,
+      "group_id": null,
+      "match_status": "unmatched",
+      "pose_id": "trial_060",
+      "probability": 0.01,
+      "reference_pose_id": null,
+      "representative_pos_chute_mm": [
+        468.1225823591616,
+        8.62142822044709,
+        8.634562586735147
+      ],
+      "representative_quat_xyzw": [
+        0.08558751820501165,
+        -0.709574712159143,
+        0.09881906524615677,
+        -0.6923967770979671
+      ],
+      "representative_source": "observed"
+    },
+    {
+      "category": "pose",
+      "ci_high": 0.054486196178705315,
+      "ci_low": 0.0017674320641406505,
+      "count": 1,
+      "group_id": null,
+      "match_status": "unmatched",
+      "pose_id": "trial_061",
+      "probability": 0.01,
+      "reference_pose_id": null,
+      "representative_pos_chute_mm": [
+        468.07884938312094,
+        8.632221842604746,
+        8.62909161748411
+      ],
+      "representative_quat_xyzw": [
+        0.6558378147496484,
+        -0.2839932322590945,
+        -0.6357228591087467,
+        0.2916865632524726
+      ],
+      "representative_source": "observed"
+    },
+    {
+      "category": "pose",
+      "ci_high": 0.054486196178705315,
+      "ci_low": 0.0017674320641406505,
+      "count": 1,
+      "group_id": null,
+      "match_status": "unmatched",
+      "pose_id": "trial_063",
+      "probability": 0.01,
+      "reference_pose_id": null,
+      "representative_pos_chute_mm": [
+        467.96400944918486,
+        8.625303348639399,
+        8.617566897261062
+      ],
+      "representative_quat_xyzw": [
+        -0.10103062938746539,
+        0.7074849250876202,
+        0.083912566426826,
+        -0.694418154929003
+      ],
+      "representative_source": "observed"
+    },
+    {
+      "category": "pose",
+      "ci_high": 0.054486196178705315,
+      "ci_low": 0.0017674320641406505,
+      "count": 1,
+      "group_id": null,
+      "match_status": "unmatched",
+      "pose_id": "trial_064",
+      "probability": 0.01,
+      "reference_pose_id": null,
+      "representative_pos_chute_mm": [
+        467.84822855355407,
+        8.633522104434187,
+        8.63134103519899
+      ],
+      "representative_quat_xyzw": [
+        0.7095408800235753,
+        -0.0859413010022612,
+        -0.6923488368561203,
+        0.09909046604687409
+      ],
+      "representative_source": "observed"
+    },
+    {
+      "category": "pose",
+      "ci_high": 0.054486196178705315,
+      "ci_low": 0.0017674320641406505,
+      "count": 1,
+      "group_id": null,
+      "match_status": "unmatched",
+      "pose_id": "trial_065",
+      "probability": 0.01,
+      "reference_pose_id": null,
+      "representative_pos_chute_mm": [
+        467.35979969893936,
+        8.626349279697797,
+        8.630279928493382
+      ],
+      "representative_quat_xyzw": [
+        0.6644971193722597,
+        0.26293133476303004,
+        -0.6558772983054448,
+        -0.24317824967141047
+      ],
+      "representative_source": "observed"
+    },
+    {
+      "category": "pose",
+      "ci_high": 0.054486196178705315,
+      "ci_low": 0.0017674320641406505,
+      "count": 1,
+      "group_id": null,
+      "match_status": "unmatched",
+      "pose_id": "trial_066",
+      "probability": 0.01,
+      "reference_pose_id": null,
+      "representative_pos_chute_mm": [
+        467.4461143855277,
+        8.62395661463707,
+        8.6321488450778
+      ],
+      "representative_quat_xyzw": [
+        -0.7014318962847613,
+        -0.13747266996628815,
+        0.6890403067247465,
+        0.11965791070953513
+      ],
+      "representative_source": "observed"
+    },
+    {
+      "category": "pose",
+      "ci_high": 0.054486196178705315,
+      "ci_low": 0.0017674320641406505,
+      "count": 1,
+      "group_id": null,
+      "match_status": "unmatched",
+      "pose_id": "trial_067",
+      "probability": 0.01,
+      "reference_pose_id": null,
+      "representative_pos_chute_mm": [
+        467.8273346706071,
+        8.626660627572488,
+        8.660836899442174
+      ],
+      "representative_quat_xyzw": [
+        -0.36696391093723324,
+        0.6125396263253957,
+        -0.3727689285479507,
+        0.5926010632457623
+      ],
+      "representative_source": "observed"
+    },
+    {
+      "category": "pose",
+      "ci_high": 0.054486196178705315,
+      "ci_low": 0.0017674320641406505,
+      "count": 1,
+      "group_id": null,
+      "match_status": "unmatched",
+      "pose_id": "trial_068",
+      "probability": 0.01,
+      "reference_pose_id": null,
+      "representative_pos_chute_mm": [
+        467.2874443589004,
+        8.620980894116203,
+        8.621300329317886
+      ],
+      "representative_quat_xyzw": [
+        0.5926865476754382,
+        0.39939242131516933,
+        0.571405455426078,
+        0.40336603167581336
+      ],
+      "representative_source": "observed"
+    },
+    {
+      "category": "pose",
+      "ci_high": 0.054486196178705315,
+      "ci_low": 0.0017674320641406505,
+      "count": 1,
+      "group_id": null,
+      "match_status": "unmatched",
+      "pose_id": "trial_069",
+      "probability": 0.01,
+      "reference_pose_id": null,
+      "representative_pos_chute_mm": [
+        467.46316693049397,
+        8.660231288542992,
+        8.629522233452212
+      ],
+      "representative_quat_xyzw": [
+        -0.1916190594275565,
+        -0.688526340020942,
+        -0.1742776199094686,
+        -0.6773779789454005
+      ],
+      "representative_source": "observed"
+    },
+    {
+      "category": "pose",
+      "ci_high": 0.054486196178705315,
+      "ci_low": 0.0017674320641406505,
+      "count": 1,
+      "group_id": null,
+      "match_status": "unmatched",
+      "pose_id": "trial_070",
+      "probability": 0.01,
+      "reference_pose_id": null,
+      "representative_pos_chute_mm": [
+        468.11746537326394,
+        8.615966095188977,
+        8.619054864532705
+      ],
+      "representative_quat_xyzw": [
+        0.5713922958744017,
+        0.42943827356130193,
+        0.5500062593383461,
+        0.4319568590782056
+      ],
+      "representative_source": "observed"
+    },
+    {
+      "category": "pose",
+      "ci_high": 0.054486196178705315,
+      "ci_low": 0.0017674320641406505,
+      "count": 1,
+      "group_id": null,
+      "match_status": "unmatched",
+      "pose_id": "trial_071",
+      "probability": 0.01,
+      "reference_pose_id": null,
+      "representative_pos_chute_mm": [
+        467.8139952077914,
+        8.622036398257498,
+        8.629513442734105
+      ],
+      "representative_quat_xyzw": [
+        -0.121747558505169,
+        0.7042669272196187,
+        -0.13407147863829272,
+        0.6864477152984112
+      ],
+      "representative_source": "observed"
+    },
+    {
+      "category": "pose",
+      "ci_high": 0.054486196178705315,
+      "ci_low": 0.0017674320641406505,
+      "count": 1,
+      "group_id": null,
+      "match_status": "unmatched",
+      "pose_id": "trial_073",
+      "probability": 0.01,
+      "reference_pose_id": null,
+      "representative_pos_chute_mm": [
+        467.66532001950065,
+        8.621732718453877,
+        8.623726700184946
+      ],
+      "representative_quat_xyzw": [
+        0.584406449528629,
+        0.41146388369177656,
+        -0.5804370564417165,
+        -0.390204302482556
+      ],
+      "representative_source": "observed"
+    },
+    {
+      "category": "pose",
+      "ci_high": 0.054486196178705315,
+      "ci_low": 0.0017674320641406505,
+      "count": 1,
+      "group_id": null,
+      "match_status": "unmatched",
+      "pose_id": "trial_074",
+      "probability": 0.01,
+      "reference_pose_id": null,
+      "representative_pos_chute_mm": [
+        467.6053107653224,
+        8.619822920875826,
+        8.62032569898602
+      ],
+      "representative_quat_xyzw": [
+        0.1015344664857785,
+        -0.707450029568559,
+        -0.08438540146937114,
+        0.694322916082817
+      ],
+      "representative_source": "observed"
+    },
+    {
+      "category": "pose",
+      "ci_high": 0.054486196178705315,
+      "ci_low": 0.0017674320641406505,
+      "count": 1,
+      "group_id": null,
+      "match_status": "unmatched",
+      "pose_id": "trial_075",
+      "probability": 0.01,
+      "reference_pose_id": null,
+      "representative_pos_chute_mm": [
+        468.1503886186207,
+        8.62953044499606,
+        8.619453607442619
+      ],
+      "representative_quat_xyzw": [
+        0.7080652531073868,
+        -0.09677416438655054,
+        0.6949304470819904,
+        -0.07968708909028027
+      ],
+      "representative_source": "observed"
+    },
+    {
+      "category": "pose",
+      "ci_high": 0.054486196178705315,
+      "ci_low": 0.0017674320641406505,
+      "count": 1,
+      "group_id": null,
+      "match_status": "unmatched",
+      "pose_id": "trial_077",
+      "probability": 0.01,
+      "reference_pose_id": null,
+      "representative_pos_chute_mm": [
+        467.3160234378125,
+        8.625941722273923,
+        8.631249925672499
+      ],
+      "representative_quat_xyzw": [
+        0.04934410202611312,
+        -0.7130823963111467,
+        0.06319785022789522,
+        -0.6964802132099389
+      ],
+      "representative_source": "observed"
+    },
+    {
+      "category": "pose",
+      "ci_high": 0.054486196178705315,
+      "ci_low": 0.0017674320641406505,
+      "count": 1,
+      "group_id": null,
+      "match_status": "unmatched",
+      "pose_id": "trial_078",
+      "probability": 0.01,
+      "reference_pose_id": null,
+      "representative_pos_chute_mm": [
+        468.0879096021559,
+        8.61455859562698,
+        8.631381764784193
+      ],
+      "representative_quat_xyzw": [
+        -0.5838251014967468,
+        -0.41230319044058594,
+        0.5798324794160139,
+        0.39108646848121076
+      ],
+      "representative_source": "observed"
+    },
+    {
+      "category": "pose",
+      "ci_high": 0.054486196178705315,
+      "ci_low": 0.0017674320641406505,
+      "count": 1,
+      "group_id": null,
+      "match_status": "unmatched",
+      "pose_id": "trial_079",
+      "probability": 0.01,
+      "reference_pose_id": null,
+      "representative_pos_chute_mm": [
+        467.8208256319635,
+        8.630427672831662,
+        8.62146325267021
+      ],
+      "representative_quat_xyzw": [
+        -0.44062200409871943,
+        0.5627138465324465,
+        0.4192914040956901,
+        -0.5598214848290043
+      ],
+      "representative_source": "observed"
+    },
+    {
+      "category": "pose",
+      "ci_high": 0.054486196178705315,
+      "ci_low": 0.0017674320641406505,
+      "count": 1,
+      "group_id": null,
+      "match_status": "unmatched",
+      "pose_id": "trial_081",
+      "probability": 0.01,
+      "reference_pose_id": null,
+      "representative_pos_chute_mm": [
+        467.8738944063178,
+        8.625450291130294,
+        8.616463455541465
+      ],
+      "representative_quat_xyzw": [
+        0.7040985346007951,
+        0.12231480651902973,
+        0.6864261962137114,
+        0.13454894585540597
+      ],
+      "representative_source": "observed"
+    },
+    {
+      "category": "pose",
+      "ci_high": 0.054486196178705315,
+      "ci_low": 0.0017674320641406505,
+      "count": 1,
+      "group_id": null,
+      "match_status": "unmatched",
+      "pose_id": "trial_083",
+      "probability": 0.01,
+      "reference_pose_id": null,
+      "representative_pos_chute_mm": [
+        468.0550547719224,
+        8.62188964810088,
+        8.630408069788613
+      ],
+      "representative_quat_xyzw": [
+        -0.08171828805603105,
+        -0.7100127318262547,
+        -0.0647507009247237,
+        -0.6964275904726691
+      ],
+      "representative_source": "observed"
+    },
+    {
+      "category": "pose",
+      "ci_high": 0.054486196178705315,
+      "ci_low": 0.0017674320641406505,
+      "count": 1,
+      "group_id": null,
+      "match_status": "unmatched",
+      "pose_id": "trial_084",
+      "probability": 0.01,
+      "reference_pose_id": null,
+      "representative_pos_chute_mm": [
+        467.67190454366806,
+        8.631893416451474,
+        8.631355434277447
+      ],
+      "representative_quat_xyzw": [
+        0.4578146584659175,
+        -0.5487779157084464,
+        0.45963135441661557,
+        -0.5272452520047728
+      ],
+      "representative_source": "observed"
+    },
+    {
+      "category": "pose",
+      "ci_high": 0.054486196178705315,
+      "ci_low": 0.0017674320641406505,
+      "count": 1,
+      "group_id": null,
+      "match_status": "unmatched",
+      "pose_id": "trial_085",
+      "probability": 0.01,
+      "reference_pose_id": null,
+      "representative_pos_chute_mm": [
+        468.023952868695,
+        8.621812859126988,
+        8.626605872773299
+      ],
+      "representative_quat_xyzw": [
+        0.469048705691963,
+        0.5392617005789104,
+        0.4475544069181391,
+        0.5374804022711793
+      ],
+      "representative_source": "observed"
+    },
+    {
+      "category": "pose",
+      "ci_high": 0.054486196178705315,
+      "ci_low": 0.0017674320641406505,
+      "count": 1,
+      "group_id": null,
+      "match_status": "unmatched",
+      "pose_id": "trial_086",
+      "probability": 0.01,
+      "reference_pose_id": null,
+      "representative_pos_chute_mm": [
+        467.6661802431682,
+        8.63143886303981,
+        8.619407459802808
+      ],
+      "representative_quat_xyzw": [
+        -0.06488447490653233,
+        0.7117251602019831,
+        0.048256212895395424,
+        -0.6977883913971051
+      ],
+      "representative_source": "observed"
+    },
+    {
+      "category": "pose",
+      "ci_high": 0.054486196178705315,
+      "ci_low": 0.0017674320641406505,
+      "count": 1,
+      "group_id": null,
+      "match_status": "unmatched",
+      "pose_id": "trial_087",
+      "probability": 0.01,
+      "reference_pose_id": null,
+      "representative_pos_chute_mm": [
+        468.1189625703038,
+        8.632802455525841,
+        8.622320242438498
+      ],
+      "representative_quat_xyzw": [
+        -0.70983857199943,
+        0.08325313871440174,
+        -0.6962729795893658,
+        0.06634798029900599
+      ],
+      "representative_source": "observed"
+    },
+    {
+      "category": "pose",
+      "ci_high": 0.054486196178705315,
+      "ci_low": 0.0017674320641406505,
+      "count": 1,
+      "group_id": null,
+      "match_status": "unmatched",
+      "pose_id": "trial_088",
+      "probability": 0.01,
+      "reference_pose_id": null,
+      "representative_pos_chute_mm": [
+        467.78216351218424,
+        8.617040731959063,
+        8.62399903665794
+      ],
+      "representative_quat_xyzw": [
+        -0.44112007131656883,
+        -0.5623163895468738,
+        -0.41973559212691347,
+        -0.5594956598853141
+      ],
+      "representative_source": "observed"
+    },
+    {
+      "category": "pose",
+      "ci_high": 0.054486196178705315,
+      "ci_low": 0.0017674320641406505,
+      "count": 1,
+      "group_id": null,
+      "match_status": "unmatched",
+      "pose_id": "trial_089",
+      "probability": 0.01,
+      "reference_pose_id": null,
+      "representative_pos_chute_mm": [
+        467.8805976251925,
+        8.620721140722049,
+        8.62545272937831
+      ],
+      "representative_quat_xyzw": [
+        0.4582065609482423,
+        0.5485555463042555,
+        -0.4597533366364934,
+        -0.5270298184869956
+      ],
+      "representative_source": "observed"
+    },
+    {
+      "category": "pose",
+      "ci_high": 0.054486196178705315,
+      "ci_low": 0.0017674320641406505,
+      "count": 1,
+      "group_id": null,
+      "match_status": "unmatched",
+      "pose_id": "trial_091",
+      "probability": 0.01,
+      "reference_pose_id": null,
+      "representative_pos_chute_mm": [
+        468.0094767471974,
+        8.622706951958088,
+        8.622460314638321
+      ],
+      "representative_quat_xyzw": [
+        -0.6756338344881747,
+        -0.23310220741889823,
+        -0.6561029541396766,
+        -0.24230393343986875
+      ],
+      "representative_source": "observed"
+    },
+    {
+      "category": "pose",
+      "ci_high": 0.054486196178705315,
+      "ci_low": 0.0017674320641406505,
+      "count": 1,
+      "group_id": null,
+      "match_status": "unmatched",
+      "pose_id": "trial_092",
+      "probability": 0.01,
+      "reference_pose_id": null,
+      "representative_pos_chute_mm": [
+        467.99917599063383,
+        8.61637447859263,
+        8.627364967484132
+      ],
+      "representative_quat_xyzw": [
+        -0.4431745883828099,
+        -0.5607565337433682,
+        0.44543742384852336,
+        0.5391974550301966
+      ],
+      "representative_source": "observed"
+    },
+    {
+      "category": "pose",
+      "ci_high": 0.054486196178705315,
+      "ci_low": 0.0017674320641406505,
+      "count": 1,
+      "group_id": null,
+      "match_status": "unmatched",
+      "pose_id": "trial_094",
+      "probability": 0.01,
+      "reference_pose_id": null,
+      "representative_pos_chute_mm": [
+        467.8588216714545,
+        8.625904149788397,
+        8.627953894875
+      ],
+      "representative_quat_xyzw": [
+        0.7042609051963492,
+        -0.12203573572249518,
+        -0.6863902164273618,
+        0.13413548155312222
+      ],
+      "representative_source": "observed"
+    },
+    {
+      "category": "pose",
+      "ci_high": 0.054486196178705315,
+      "ci_low": 0.0017674320641406505,
+      "count": 1,
+      "group_id": null,
+      "match_status": "unmatched",
+      "pose_id": "trial_095",
+      "probability": 0.01,
+      "reference_pose_id": null,
+      "representative_pos_chute_mm": [
+        467.684739522651,
+        8.63131559491726,
+        8.621648545626181
+      ],
+      "representative_quat_xyzw": [
+        0.6646455793267005,
+        -0.26279362402759227,
+        0.6558141017743734,
+        -0.24309181180325926
+      ],
+      "representative_source": "observed"
+    },
+    {
+      "category": "pose",
+      "ci_high": 0.054486196178705315,
+      "ci_low": 0.0017674320641406505,
+      "count": 1,
+      "group_id": null,
+      "match_status": "unmatched",
+      "pose_id": "trial_096",
+      "probability": 0.01,
+      "reference_pose_id": null,
+      "representative_pos_chute_mm": [
+        468.1538206740454,
+        8.620182561563201,
+        8.621031740890512
+      ],
+      "representative_quat_xyzw": [
+        -0.23168561323700299,
+        -0.676084622912046,
+        0.24106162068192735,
+        0.6565977873211827
+      ],
+      "representative_source": "observed"
+    },
+    {
+      "category": "pose",
+      "ci_high": 0.054486196178705315,
+      "ci_low": 0.0017674320641406505,
+      "count": 1,
+      "group_id": null,
+      "match_status": "unmatched",
+      "pose_id": "trial_097",
+      "probability": 0.01,
+      "reference_pose_id": null,
+      "representative_pos_chute_mm": [
+        467.84053471984805,
+        8.61925528274564,
+        8.627117709263695
+      ],
+      "representative_quat_xyzw": [
+        0.4445254633252515,
+        0.5596903420460355,
+        -0.44672210150758124,
+        -0.5381293501571092
+      ],
+      "representative_source": "observed"
+    },
+    {
+      "category": "pose",
+      "ci_high": 0.054486196178705315,
+      "ci_low": 0.0017674320641406505,
+      "count": 1,
+      "group_id": null,
+      "match_status": "unmatched",
+      "pose_id": "trial_098",
+      "probability": 0.01,
+      "reference_pose_id": null,
+      "representative_pos_chute_mm": [
+        467.6783975893141,
+        8.624955573451695,
+        8.628404130763299
+      ],
+      "representative_quat_xyzw": [
+        0.04917584594436031,
+        -0.7130433769439745,
+        0.06333317078665612,
+        -0.6965197687432123
+      ],
+      "representative_source": "observed"
+    }
+  ],
+  "requested_trials": 100,
+  "roughness_impulse_count": 263,
+  "roughness_surface_counts": {
+    "belt": 133,
+    "wall": 130
+  },
+  "settled_trials": 86,
+  "stability_curves": [],
+  "stability_ranking": [],
+  "status_counts": {
+    "settled": 86,
+    "unsettled": 14
+  }
+}

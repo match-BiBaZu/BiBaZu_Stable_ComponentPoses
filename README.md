@@ -1,5 +1,7 @@
 # BiBaZu Stable Component Poses
 
+This **IndustrialComponents** branch also contains [three industrial component pose lists](IndustrialComponents/README.md), generated from **100 moving-belt drops per component at 100 ±3 mm/s**. Their 300 trials are separate from the benchmark dataset below.
+
 The catalogue covers **39 workpieces** and **780,000 simulated drops** across 78 completed runs. Each workpiece has 10,000 trials with the belt moving and 10,000 trials with the belt stationary from release.
 
 Moving outcomes are recorded at the virtual exit. Stationary outcomes are recorded after 10 s. The separate post-braking observations remain in the moving raw run archives.

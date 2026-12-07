@@ -1,0 +1,291 @@
+{
+  "model": "observed-seated-geodesic-basins-v1",
+  "barrier_mm": 0.5,
+  "max_angle_deg": 60,
+  "sampling_step_deg": 0.1,
+  "paths": [
+    {
+      "source": "MetalBracket_0001",
+      "target": "MetalBracket_0002",
+      "angle_deg": 89.9940520954301,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "MetalBracket_0001",
+      "target": "MetalBracket_0003",
+      "angle_deg": 89.99306768785036,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "MetalBracket_0001",
+      "target": "MetalBracket_0004",
+      "angle_deg": 89.99884233871667,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "MetalBracket_0001",
+      "target": "MetalBracket_0005",
+      "angle_deg": 120.00619926865375,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "MetalBracket_0001",
+      "target": "MetalBracket_0006",
+      "angle_deg": 90.00451866230425,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "MetalBracket_0001",
+      "target": "MetalBracket_0007",
+      "angle_deg": 179.99455979812853,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "MetalBracket_0001",
+      "target": "MetalBracket_0008",
+      "angle_deg": 179.99504433473518,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "MetalBracket_0001",
+      "target": "MetalBracket_0009",
+      "angle_deg": 119.9915484761693,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "MetalBracket_0002",
+      "target": "MetalBracket_0003",
+      "angle_deg": 119.9938446258284,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "MetalBracket_0002",
+      "target": "MetalBracket_0004",
+      "angle_deg": 119.99244121667641,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "MetalBracket_0002",
+      "target": "MetalBracket_0005",
+      "angle_deg": 90.01971141934241,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "MetalBracket_0002",
+      "target": "MetalBracket_0006",
+      "angle_deg": 119.99666126826736,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "MetalBracket_0002",
+      "target": "MetalBracket_0007",
+      "angle_deg": 179.99033684352443,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "MetalBracket_0002",
+      "target": "MetalBracket_0008",
+      "angle_deg": 179.9957259550438,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "MetalBracket_0002",
+      "target": "MetalBracket_0009",
+      "angle_deg": 89.99767612956471,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "MetalBracket_0003",
+      "target": "MetalBracket_0004",
+      "angle_deg": 119.97871914223967,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "MetalBracket_0003",
+      "target": "MetalBracket_0005",
+      "angle_deg": 89.98339423248142,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "MetalBracket_0003",
+      "target": "MetalBracket_0006",
+      "angle_deg": 179.98926380064546,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "MetalBracket_0003",
+      "target": "MetalBracket_0007",
+      "angle_deg": 119.9857328842999,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "MetalBracket_0003",
+      "target": "MetalBracket_0008",
+      "angle_deg": 90.0025623291534,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "MetalBracket_0003",
+      "target": "MetalBracket_0009",
+      "angle_deg": 179.99190897011366,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "MetalBracket_0004",
+      "target": "MetalBracket_0005",
+      "angle_deg": 89.99906760658875,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "MetalBracket_0004",
+      "target": "MetalBracket_0006",
+      "angle_deg": 120.00201252146587,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "MetalBracket_0004",
+      "target": "MetalBracket_0007",
+      "angle_deg": 119.99560857356464,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "MetalBracket_0004",
+      "target": "MetalBracket_0008",
+      "angle_deg": 90.0061134991508,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "MetalBracket_0004",
+      "target": "MetalBracket_0009",
+      "angle_deg": 90.00943128485234,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "MetalBracket_0005",
+      "target": "MetalBracket_0006",
+      "angle_deg": 179.9829064428159,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "MetalBracket_0005",
+      "target": "MetalBracket_0007",
+      "angle_deg": 89.97750580512518,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "MetalBracket_0005",
+      "target": "MetalBracket_0008",
+      "angle_deg": 119.9862806897532,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "MetalBracket_0005",
+      "target": "MetalBracket_0009",
+      "angle_deg": 179.9826142229338,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "MetalBracket_0006",
+      "target": "MetalBracket_0007",
+      "angle_deg": 120.00020638064382,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "MetalBracket_0006",
+      "target": "MetalBracket_0008",
+      "angle_deg": 89.9998564155175,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "MetalBracket_0006",
+      "target": "MetalBracket_0009",
+      "angle_deg": 89.99851131096928,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "MetalBracket_0007",
+      "target": "MetalBracket_0008",
+      "angle_deg": 89.99326061227835,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "MetalBracket_0007",
+      "target": "MetalBracket_0009",
+      "angle_deg": 90.00510866931326,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "MetalBracket_0008",
+      "target": "MetalBracket_0009",
+      "angle_deg": 119.99466479794192,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    }
+  ],
+  "groups": [
+    [
+      "MetalBracket_0001"
+    ],
+    [
+      "MetalBracket_0002"
+    ],
+    [
+      "MetalBracket_0003"
+    ],
+    [
+      "MetalBracket_0004"
+    ],
+    [
+      "MetalBracket_0005"
+    ],
+    [
+      "MetalBracket_0006"
+    ],
+    [
+      "MetalBracket_0007"
+    ],
+    [
+      "MetalBracket_0008"
+    ],
+    [
+      "MetalBracket_0009"
+    ]
+  ],
+  "review": [],
+  "interpretation": "Sampled seated shortest-rotation paths; barriers are geometric estimates, not minimum-action proofs."
+}

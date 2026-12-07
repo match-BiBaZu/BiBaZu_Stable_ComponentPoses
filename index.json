@@ -2098,5 +2098,52 @@
         }
       }
     }
+  ],
+  "industrial_components": [
+    {
+      "workpiece": "Connector",
+      "validation_alias": "RoundConnector",
+      "path": "IndustrialComponents/Connector/README.md",
+      "catalogue": "IndustrialComponents/Connector/poses.json",
+      "trials": 100,
+      "settled": 86,
+      "poses": 51,
+      "groups": 51,
+      "belt_mode": "running",
+      "belt_speed_mm_s": 100,
+      "belt_speed_variation_mm_s": 3,
+      "source_stl_sha256": "0a4bba6c00c079bf0a87cfde5c9eafcb5d69de9ecb8f4e3e0eb0c9a579122f84",
+      "native_trial_sha256": "463ef3fea7fec2e2888b1d541ed4a35d8a68ac7ec954eb945bf961bbed40effa"
+    },
+    {
+      "workpiece": "MetalBracket",
+      "validation_alias": "MetalBracket",
+      "path": "IndustrialComponents/MetalBracket/README.md",
+      "catalogue": "IndustrialComponents/MetalBracket/poses.json",
+      "trials": 100,
+      "settled": 100,
+      "poses": 9,
+      "groups": 9,
+      "belt_mode": "running",
+      "belt_speed_mm_s": 100,
+      "belt_speed_variation_mm_s": 3,
+      "source_stl_sha256": "191db349c665bfc13793aa90a5ba017a601b58752d0f488e2501a911072ab061",
+      "native_trial_sha256": "0609fd7c01d9f8ae6d25a9e97950646dd9e9e31e02243a03b70f16a2e5ff20f6"
+    },
+    {
+      "workpiece": "WagoConnector",
+      "validation_alias": "WagoKlemme",
+      "path": "IndustrialComponents/WagoConnector/README.md",
+      "catalogue": "IndustrialComponents/WagoConnector/poses.json",
+      "trials": 100,
+      "settled": 100,
+      "poses": 16,
+      "groups": 16,
+      "belt_mode": "running",
+      "belt_speed_mm_s": 100,
+      "belt_speed_variation_mm_s": 3,
+      "source_stl_sha256": "4485c0ef2e0625771d8401ebbceae2f01cb48a1bdb9ed9937f0277b3de1f812a",
+      "native_trial_sha256": "48c0d236fe747706541be21cbad7208761283dd7409095aead5291eebe92732f"
+    }
   ]
 }

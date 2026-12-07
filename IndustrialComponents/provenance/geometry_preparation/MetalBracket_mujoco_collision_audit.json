@@ -1,0 +1,90 @@
+{
+  "passed": true,
+  "helper_sha256": "2916f666dafa06847e8a1e59ad2cb30ef23a5957b0c97374022e91fcaffbe129",
+  "source_sha256": "191db349c665bfc13793aa90a5ba017a601b58752d0f488e2501a911072ab061",
+  "collision_files_sha256": {
+    "collision_000.obj": "c70175c90ee1505622dc42c10d220de5d45cacffb9eb6c8ca3ff2d50eb00c1c9",
+    "collision_001.obj": "927ea0506534d0f3ba4873a712f8f91854001cfea40d951bd100d0a2178dd72b",
+    "collision_002.obj": "1dea195c39912d4cdd3d35a4ca6ed7a39df4ef73d756666914a15e76f9b251ee",
+    "collision_003.obj": "1f9174eb5597ee2cdea5ef115b3acd19a5bc76fc1c6e3e202b7ca2b0e08ee5ec",
+    "collision_004.obj": "39729b4b9ab54cc702f4ca08044ee9c0acc56622b1a74996fee77fa2a85670b4",
+    "collision_005.obj": "c7899266cca3dfe119edddbeabb782d2a26fa655b7f6f83a53723d1016d49440",
+    "collision_006.obj": "be9e0ae8f81f86c2040d2ee1851ccdcd2d7dc119837a9e1f0e9097d37a7b8e8c",
+    "collision_007.obj": "d307070d33bc3e7613af5f00685f1d55833fd50b5cd0f12873dda35a627ba84f",
+    "collision_008.obj": "b50fdb2e8364c4e258e32ea7d7f3bcfd352a780c8cb12fb720eef3d7122ef618",
+    "collision_009.obj": "3548ca1db756f2a01fe9b03d053efb7f62249d0fe566c4fb3f455636775fd533",
+    "collision_010.obj": "afc1686af387d994b2bf12dc480ca4fed2935b0186de324f9a9dd0e94ca71905",
+    "collision_011.obj": "cd510b050bb7ae62dafa3f94181fded0f9b0a1693a78bfb231f9ebfc03784fc1",
+    "collision_012.obj": "60571c16c1d7698aaf1e6b480f89f67e50bad7f8910ff0d15956908c91150554"
+  },
+  "collision_meshes": 13,
+  "mesh_assets": 14,
+  "rigid_body_id": 2,
+  "free_joint_count": 1,
+  "compiled_mass_kg": 0.00595077332805,
+  "expected_mass_kg": 0.005950773328048728,
+  "compiled_inertia_body_kg_m2": [
+    [
+      2.25939190232e-06,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      1.00048355332e-06,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      2.91481739251e-06
+    ]
+  ],
+  "expected_inertia_body_kg_m2": [
+    [
+      2.259391902318955e-06,
+      5.355104804038999e-23,
+      4.336604413949742e-23
+    ],
+    [
+      5.355104804038999e-23,
+      1.0004835533183168e-06,
+      -3.7508268054873415e-22
+    ],
+    [
+      4.336604413949742e-23,
+      -3.7508268054873415e-22,
+      2.9148173925142744e-06
+    ]
+  ],
+  "compiled_collision_union_aabb_m": [
+    [
+      -0.020449999719858173,
+      -0.02535000073655013,
+      -0.0048988699175284145
+    ],
+    [
+      0.020449999719858173,
+      0.02535000075103546,
+      0.009501130342439289
+    ]
+  ],
+  "source_centered_aabb_m": [
+    [
+      -0.02045,
+      -0.025349999999999994,
+      -0.004898870242469132
+    ],
+    [
+      0.02045,
+      0.025350000000000008,
+      0.009501129757530868
+    ]
+  ],
+  "compiled_collision_aabb_max_abs_error_mm": 7.510354525785967e-07,
+  "all_effective_vertex_hulls_closed_positive": true,
+  "all_collision_meshes_have_convex_hull_graph": true,
+  "serialized_face_anomalies": [],
+  "serialized_face_anomaly_count": 0,
+  "physics_drops_executed": 0
+}

@@ -1,0 +1,93 @@
+{
+  "bounds_m": [
+    [
+      -0.02045,
+      -0.025349999999999994,
+      -0.004898870242469132
+    ],
+    [
+      0.02045,
+      0.025350000000000008,
+      0.009501129757530868
+    ]
+  ],
+  "center_mass_source_mm": [
+    7.030473851920867e-16,
+    -7.967870365510316e-15,
+    4.898870242469132
+  ],
+  "collision_meshes": [
+    "collision_000.obj",
+    "collision_001.obj",
+    "collision_002.obj",
+    "collision_003.obj",
+    "collision_004.obj",
+    "collision_005.obj",
+    "collision_006.obj",
+    "collision_007.obj",
+    "collision_008.obj",
+    "collision_009.obj",
+    "collision_010.obj",
+    "collision_011.obj",
+    "collision_012.obj"
+  ],
+  "collision_quality": {
+    "coacd_threshold_mm": 0.5,
+    "collision_bounds_max_abs_error_mm": 6.616115563393143e-07,
+    "collision_part_count": 13,
+    "collision_summed_part_volume_mm3": 5188.553021728817,
+    "collision_summed_volume_relative_error": 0.0026992537026575307,
+    "component_preparation": [
+      {
+        "collision_parts": 13,
+        "collision_summed_volume_mm3": 5188.553021728817,
+        "collision_summed_volume_relative_error": 0.0026992537026575307,
+        "component": 0,
+        "convexity_gap_fraction": 0.8258858401866941,
+        "method": "coacd",
+        "source_volume_mm3": 5174.585502651068,
+        "triangles": 1244
+      }
+    ],
+    "helper_sha256": "02d65eb4ea4b98dcbe1bbbc46647dbd7b82b4070045d463debbde427c17e53bb",
+    "method": "componentwise_native_coacd",
+    "note": "Part volumes are summed; overlapping convex parts are not unioned.",
+    "original_mass_and_inertia_preserved": true,
+    "original_stl_unchanged": true,
+    "preparation": "closed connected components decomposed independently; all collision meshes remain one rigid body",
+    "source_convexity_volume_gap_fraction": 0.8258858401866939,
+    "source_hull_volume_mm3": 29719.49844974997,
+    "source_volume_mm3": 5174.585502651068
+  },
+  "inertia_com_kg_m2": [
+    [
+      2.259391902318955e-06,
+      5.355104804038999e-23,
+      4.336604413949742e-23
+    ],
+    [
+      5.355104804038999e-23,
+      1.0004835533183168e-06,
+      -3.7508268054873415e-22
+    ],
+    [
+      4.336604413949742e-23,
+      -3.7508268054873415e-22,
+      2.9148173925142744e-06
+    ]
+  ],
+  "mass_kg": 0.005950773328048728,
+  "mesh_sha256": "2a5bc26e6e3ad9349051742ffd22409ba4c849cf2ae34eb59e5fa0c8dd17405f",
+  "radius_m": 0.033493171431645936,
+  "settings": {
+    "coacd_seed": 0,
+    "coacd_threshold_m": 0.0005,
+    "density_g_cm3": 1.15,
+    "near_convex_max_volume_gap": 0.002,
+    "source_format": ".stl",
+    "source_sha256": "191db349c665bfc13793aa90a5ba017a601b58752d0f488e2501a911072ab061",
+    "step_angular_deflection_rad": 0.25,
+    "step_linear_deflection_mm": 0.1,
+    "version": 2
+  }
+}
