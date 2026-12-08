@@ -1,0 +1,27 @@
+{
+  "kind": "historical_10000_drop_descriptive_baseline",
+  "sample_size": 10000,
+  "paired": false,
+  "folder": "C:\\Users\\Shieff\\Documents\\Codex\\2026-11-06\\cou\\outputs\\impulse-test-39-20261208\\references\\Qk2i\\baseline",
+  "source_path": "C:\\Users\\Shieff\\.codex\\worktrees\\impulse-test\\BiBaZu_Stable_ComponentPoses\\Qk2i\\simulations\\20261110_10000\\100mm_s",
+  "files_sha256": {
+    "config.json": "f2d5b794cf3abd5415857b795128563ff4a4e9f40ffd6e7c96d2de54fba11760",
+    "manifest.json": "d0abfeec2834740f2652f1cc604a13517cbbf5283aa7604e0a26ed1c499d3b36",
+    "summary.json": "565b714d54ca4277876ef077309bb5c7e07a62d63a5bae7950d3f98fddc31eb8",
+    "files.sha256.json": "9a4a1f9139048cf1b3a15b1d9da3397f02c19a2aaae58ae925927e7ea35cc3f0"
+  },
+  "config_path": "C:\\Users\\Shieff\\Documents\\Codex\\2026-11-06\\cou\\outputs\\impulse-test-39-20261208\\references\\Qk2i\\baseline\\config.json",
+  "manifest_path": "C:\\Users\\Shieff\\Documents\\Codex\\2026-11-06\\cou\\outputs\\impulse-test-39-20261208\\references\\Qk2i\\baseline\\manifest.json",
+  "summary_path": "C:\\Users\\Shieff\\Documents\\Codex\\2026-11-06\\cou\\outputs\\impulse-test-39-20261208\\references\\Qk2i\\baseline\\summary.json",
+  "trials_path": null,
+  "settled_trials": 9998,
+  "status_counts": {
+    "settled": 9998,
+    "unsettled": 2
+  },
+  "recorded_physical_settings_match": true,
+  "physical_setting_differences": {},
+  "separate_post_exit_observation": true,
+  "raw_simulator_revision": "72b1ba08aa9b317804cd60e1e2ae6e636910f3fd",
+  "comparison_note": "Historical 10,000-drop moving baseline is descriptive, not paired to the new 100 drops. Recorded physical parameters are checked; software revision differs and exact physics parity is not claimed. Post-exit braking, when enabled, is a separate observation."
+}

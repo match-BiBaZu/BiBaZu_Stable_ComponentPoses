@@ -1,5 +1,7 @@
 # BiBaZu Stable Component Poses
 
+This **ImpulseTest** branch adds the [39-workpiece, 3,900-drop impulse validation](ImpulseTest/README.md): **55% longitudinal impulses throughout transport**, with 100 moving-belt drops per workpiece. The existing benchmark catalogues below are preserved.
+
 The catalogue covers **39 workpieces** and **780,000 simulated drops** across 78 completed runs. Each workpiece has 10,000 trials with the belt moving and 10,000 trials with the belt stationary from release.
 
 Moving outcomes are recorded at the virtual exit. Stationary outcomes are recorded after 10 s. The separate post-braking observations remain in the moving raw run archives.

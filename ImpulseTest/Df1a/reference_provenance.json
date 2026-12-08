@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "workpiece": "Df1a",
+  "phase": "moving",
+  "catalog_path": "C:\\Users\\Shieff\\Documents\\Codex\\2026-11-06\\cou\\outputs\\impulse-test-39-20261208\\references\\Df1a\\poses.json",
+  "catalog_sha256": "8e43caa29bcafdb053b663c275fbbbfd6e97f60feb85549e4ca7b963a2af5424",
+  "mesh_path": "C:\\Users\\Shieff\\Documents\\DropSim\\src\\dashas_drop_sim\\assets\\catalog\\Df1a.STL",
+  "mesh_sha256": "a6775bc318480498f453913e46f3700d8a6e67e96b406bee34865dd91d9527d6",
+  "recognition": {
+    "ambiguity_margin_deg": 1.0,
+    "continuous_axis_part": null,
+    "quaternion_order": "xyzw",
+    "rotation": "part_to_chute",
+    "symmetry_available": true,
+    "symmetry_composition": "q_part_to_chute * q_symmetry_part",
+    "symmetry_quaternions_xyzw": [
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        -6.268432227572928e-05,
+        -0.00010850960656830641,
+        0.8660253947179269,
+        -0.4999999999999997
+      ],
+      [
+        -6.268432227572927e-05,
+        -0.00010850960656830637,
+        0.8660253947179268,
+        0.5000000000000001
+      ]
+    ],
+    "symmetry_symbol": "C3",
+    "tolerance_deg": 5.0
+  },
+  "pose_display_ids": {
+    "Df1a_0002": 0,
+    "Df1a_0003": 1,
+    "Df1a_0004": 2,
+    "Df1a_0001": 3
+  },
+  "reference_kind": "prior_fixed_100_drop_study_references",
+  "source_path": "C:\\Users\\Shieff\\Documents\\Codex\\2026-11-06\\cou\\outputs\\disturbance-tuning-20261207\\references\\Df1a\\poses.json",
+  "source_hashes": {
+    "prior_reference_metadata": "415eef16e1b52f02962f00b7de7f8f8b85bd804c2e57df32e37c6bb276db1025",
+    "prior_observed_catalogue": "8e43caa29bcafdb053b663c275fbbbfd6e97f60feb85549e4ca7b963a2af5424"
+  },
+  "published_repository": "match-BiBaZu/BiBaZu_Stable_ComponentPoses",
+  "published_revision": "b045887db591ff969b182d4a4ab1e9e14f11ab30",
+  "baseline": {
+    "kind": "paired_100_drop_original_baseline",
+    "sample_size": 100,
+    "paired": true,
+    "folder": "C:\\Users\\Shieff\\Documents\\Codex\\2026-11-06\\cou\\outputs\\impulse-test-39-20261208\\references\\Df1a\\baseline",
+    "source_path": "C:\\Users\\Shieff\\Documents\\Codex\\2026-11-06\\cou\\outputs\\disturbance-tuning-20261207\\runs\\Df1a\\baseline_1s",
+    "files_sha256": {
+      "trials.jsonl": "0b9dc72359472774473f17c03e84482e983ca7831b5d18d2d3cbc2cad80cf7a2",
+      "trials.csv": "f3a72961ff62e0840c065a97f48abcb1c7daacbf34f365ef7c543fa2c8011793",
+      "config.json": "8f3e7f987c5685741444f0cc4dff480feb128e0912ac84790d579160967d711f",
+      "manifest.json": "9c440082b3d5f5e0622e60fa0df9f0080aadfc92d4504f4168dfbb83010dbb3c",
+      "summary.json": "754e98ebc9dbfe210b2128aa756bca9b5a4b30ad7a96eb95b6c44d5a5f90b622"
+    },
+    "config_path": "C:\\Users\\Shieff\\Documents\\Codex\\2026-11-06\\cou\\outputs\\impulse-test-39-20261208\\references\\Df1a\\baseline\\config.json",
+    "manifest_path": "C:\\Users\\Shieff\\Documents\\Codex\\2026-11-06\\cou\\outputs\\impulse-test-39-20261208\\references\\Df1a\\baseline\\manifest.json",
+    "summary_path": "C:\\Users\\Shieff\\Documents\\Codex\\2026-11-06\\cou\\outputs\\impulse-test-39-20261208\\references\\Df1a\\baseline\\summary.json",
+    "trials_path": "C:\\Users\\Shieff\\Documents\\Codex\\2026-11-06\\cou\\outputs\\impulse-test-39-20261208\\references\\Df1a\\baseline\\trials.jsonl",
+    "settled_trials": 100,
+    "status_counts": {
+      "settled": 100
+    },
+    "recorded_physical_settings_match": true,
+    "physical_setting_differences": {},
+    "separate_post_exit_observation": false,
+    "raw_simulator_revision": null,
+    "comparison_note": "Paired 100-drop baseline uses the same trial IDs/seeds and matching mesh; compare releases and belt schedules in the raw audit."
+  },
+  "note": "Prior fixed study labels are preserved; updated Df1a uses its compatible updated-mesh reference. No ranking is recomputed."
+}

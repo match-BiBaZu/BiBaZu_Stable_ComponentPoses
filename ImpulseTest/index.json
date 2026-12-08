@@ -1,0 +1,544 @@
+{
+  "schema_version": 1,
+  "study": "ImpulseTest",
+  "primary_trials": 3900,
+  "settings": {
+    "belt_speed_mm_s": 100,
+    "belt_speed_variation_mm_s": 3,
+    "impulse_delta_v_mm_s": 26.9775,
+    "impulse_direction": "chute +X",
+    "impulse_active_window": "entire transport",
+    "group_poses": false
+  },
+  "workpieces": [
+    {
+      "workpiece": "Df1a",
+      "trials": 100,
+      "settled": 100,
+      "poses": 5,
+      "status_counts": {
+        "settled": 100
+      },
+      "source_stl_sha256": "a6775bc318480498f453913e46f3700d8a6e67e96b406bee34865dd91d9527d6",
+      "raw_trials_sha256": "878b932a41d1ffeb2d0ddf2071112a436efaad2070e9cf68c143fe5903cc2d38",
+      "path": "Df1a/README.md",
+      "catalogue": "Df1a/poses.json"
+    },
+    {
+      "workpiece": "Df2i",
+      "trials": 100,
+      "settled": 100,
+      "poses": 6,
+      "status_counts": {
+        "settled": 100
+      },
+      "source_stl_sha256": "3aa35f1bb2b117bf8205d9c424b9058933d67212a3bbd8bd73249bc82122142d",
+      "raw_trials_sha256": "1e6ce3f91c9f459b4ed5f04ae73a4958254c5777d95204e68453ddcdd9dce56f",
+      "path": "Df2i/README.md",
+      "catalogue": "Df2i/poses.json"
+    },
+    {
+      "workpiece": "Df4a",
+      "trials": 100,
+      "settled": 99,
+      "poses": 12,
+      "status_counts": {
+        "settled": 99,
+        "unsettled": 1
+      },
+      "source_stl_sha256": "63441ecf57824628fdda55716ecbd09f4328256e13419d76b622c545dfa5f702",
+      "raw_trials_sha256": "d059cd918d63d30b6fb9dbfd275e8be92472cb0e1f560b74438db6ed71affaf0",
+      "path": "Df4a/README.md",
+      "catalogue": "Df4a/poses.json"
+    },
+    {
+      "workpiece": "Dk1i",
+      "trials": 100,
+      "settled": 100,
+      "poses": 8,
+      "status_counts": {
+        "settled": 100
+      },
+      "source_stl_sha256": "3da2610e5110cf3be1897606d191a245f3ffab9e33fad9130fea6cab1fc17c48",
+      "raw_trials_sha256": "cc787eea6db15b2392d1eeda59074a408d3c86bd38a439078eb33adee4b55b0f",
+      "path": "Dk1i/README.md",
+      "catalogue": "Dk1i/poses.json"
+    },
+    {
+      "workpiece": "Dk2a",
+      "trials": 100,
+      "settled": 94,
+      "poses": 12,
+      "status_counts": {
+        "settled": 94,
+        "unsettled": 6
+      },
+      "source_stl_sha256": "225bb021851adb82cfac72f2c21daa43a04aa807b319f636eb577d6d295a2ceb",
+      "raw_trials_sha256": "39a9e923a89199f05b54094e18733bad52eab6ae4628bd9243d6da95f8d0e5f7",
+      "path": "Dk2a/README.md",
+      "catalogue": "Dk2a/poses.json"
+    },
+    {
+      "workpiece": "Dk4i",
+      "trials": 100,
+      "settled": 98,
+      "poses": 23,
+      "status_counts": {
+        "settled": 98,
+        "unsettled": 2
+      },
+      "source_stl_sha256": "1a348103b8f27c47280a9ad2b4777e54d9fb3437fad8361da993f90b87c4f8cb",
+      "raw_trials_sha256": "cb55e64c356eec92cfc99fb77ab671fcee0ab7fdab1c6ac8a4d54e8b12670702",
+      "path": "Dk4i/README.md",
+      "catalogue": "Dk4i/poses.json"
+    },
+    {
+      "workpiece": "Dl1a",
+      "trials": 100,
+      "settled": 99,
+      "poses": 7,
+      "status_counts": {
+        "settled": 99,
+        "unsettled": 1
+      },
+      "source_stl_sha256": "17a85e9638816fb25c36ddd65da6c4c9718db6d924b8d7ed5c3aec96d7a0f030",
+      "raw_trials_sha256": "128c03e334f3c07186ef7be720b000dfd4317e48b725e7c773d7716332bbb793",
+      "path": "Dl1a/README.md",
+      "catalogue": "Dl1a/poses.json"
+    },
+    {
+      "workpiece": "Dl2i",
+      "trials": 100,
+      "settled": 100,
+      "poses": 7,
+      "status_counts": {
+        "settled": 100
+      },
+      "source_stl_sha256": "5226f9340d3759acf29a9ea31944d9550e4c5c05b0151288b463071cd7473adc",
+      "raw_trials_sha256": "3ff4b799b5a3c1c81aa223e6814e5e7cc460e0c6382d8e6be84234b8052e5e73",
+      "path": "Dl2i/README.md",
+      "catalogue": "Dl2i/poses.json"
+    },
+    {
+      "workpiece": "Dl4a",
+      "trials": 100,
+      "settled": 99,
+      "poses": 10,
+      "status_counts": {
+        "settled": 99,
+        "unsettled": 1
+      },
+      "source_stl_sha256": "fd5e0f229cfe03b51b99337a49e6f0c30bfdfed5fab5d49ae2e33f649e164545",
+      "raw_trials_sha256": "bce82a534a6d0b8ceaa9868d4994adc31a43e06216f99ab86f4eb5729cb24e54",
+      "path": "Dl4a/README.md",
+      "catalogue": "Dl4a/poses.json"
+    },
+    {
+      "workpiece": "Kf1i",
+      "trials": 100,
+      "settled": 6,
+      "poses": 2,
+      "status_counts": {
+        "unsettled": 94,
+        "settled": 6
+      },
+      "source_stl_sha256": "e87f5f88d802f8a85a2dee6c85f5306b1dd690860ddf9bb587ec1561e0e4097a",
+      "raw_trials_sha256": "29ed1e74521ce5062f5efad2ec042e8cb3f5472688dd260bbc20ad05e3306650",
+      "path": "Kf1i/README.md",
+      "catalogue": "Kf1i/poses.json"
+    },
+    {
+      "workpiece": "Kf2a",
+      "trials": 100,
+      "settled": 78,
+      "poses": 31,
+      "status_counts": {
+        "settled": 78,
+        "unsettled": 22
+      },
+      "source_stl_sha256": "cd1bb04dda24ff3aa100827f1042e6abb2459c6bd1301fba1be041b49d1ab30c",
+      "raw_trials_sha256": "5ceee42a7d4c76a317c08e18c544eb433fe9f5fec5d3e292395f4bd525666869",
+      "path": "Kf2a/README.md",
+      "catalogue": "Kf2a/poses.json"
+    },
+    {
+      "workpiece": "Kf4i",
+      "trials": 100,
+      "settled": 52,
+      "poses": 23,
+      "status_counts": {
+        "settled": 52,
+        "unsettled": 48
+      },
+      "source_stl_sha256": "56720a15e28abcf47d6705716e1033a8146c4970e212b7d3f3cd2f33ab3e64ca",
+      "raw_trials_sha256": "cf69fe3d91ee68bbf7f24f73f71bcce29e8440fc4ccb8e424f3c0ca67ccbb819",
+      "path": "Kf4i/README.md",
+      "catalogue": "Kf4i/poses.json"
+    },
+    {
+      "workpiece": "Kk1a",
+      "trials": 100,
+      "settled": 51,
+      "poses": 3,
+      "status_counts": {
+        "unsettled": 49,
+        "settled": 51
+      },
+      "source_stl_sha256": "b8417afd1da3e03481f282abec1b30b43f3d1e7e8f4d93d07a58f8c92ef2669b",
+      "raw_trials_sha256": "f40aa19db7e2b93963a88c0d31937d736ad8dc90a24d150644acefdd666e0588",
+      "path": "Kk1a/README.md",
+      "catalogue": "Kk1a/poses.json"
+    },
+    {
+      "workpiece": "Kk2i",
+      "trials": 100,
+      "settled": 72,
+      "poses": 24,
+      "status_counts": {
+        "settled": 72,
+        "unsettled": 28
+      },
+      "source_stl_sha256": "ec6ebb3923fcab8e0a02546aac25cb13f893584b551a81ced4315e1059195ef7",
+      "raw_trials_sha256": "fde583fd7cac98f9e673dbc5334609403dffe337f50c2fe89cad9be97e61bf92",
+      "path": "Kk2i/README.md",
+      "catalogue": "Kk2i/poses.json"
+    },
+    {
+      "workpiece": "Kk4a",
+      "trials": 100,
+      "settled": 79,
+      "poses": 65,
+      "status_counts": {
+        "settled": 79,
+        "unsettled": 21
+      },
+      "source_stl_sha256": "8b9e742443c8153aca1f5afd3e68562d5cecd7ac9af010f2ede3b0162fa200c1",
+      "raw_trials_sha256": "3222e342c5c9f05bf92471c238336f06ec16e9d55143b9401d8ed717d4e26469",
+      "path": "Kk4a/README.md",
+      "catalogue": "Kk4a/poses.json"
+    },
+    {
+      "workpiece": "Kl1i",
+      "trials": 100,
+      "settled": 94,
+      "poses": 3,
+      "status_counts": {
+        "settled": 94,
+        "unsettled": 6
+      },
+      "source_stl_sha256": "920ebed11289ff32d7dc0bab88a34e01e0fe5a57dd1fd4abc89360b83f595037",
+      "raw_trials_sha256": "09a043142aa13d08b08aaa499162bbe3a20858fc927f1dff0c6737ba591d9d89",
+      "path": "Kl1i/README.md",
+      "catalogue": "Kl1i/poses.json"
+    },
+    {
+      "workpiece": "Kl2a",
+      "trials": 100,
+      "settled": 99,
+      "poses": 20,
+      "status_counts": {
+        "settled": 99,
+        "unsettled": 1
+      },
+      "source_stl_sha256": "f874e82aea3486c1887ad267db840f2cd2899527241407e5f142bc8bcf70a5fe",
+      "raw_trials_sha256": "753e164e911cb32658b81b8c44ab97b068696e8daeb96b7fabc6f3d13f9f5b1f",
+      "path": "Kl2a/README.md",
+      "catalogue": "Kl2a/poses.json"
+    },
+    {
+      "workpiece": "Kl4i",
+      "trials": 100,
+      "settled": 94,
+      "poses": 15,
+      "status_counts": {
+        "settled": 94,
+        "unsettled": 6
+      },
+      "source_stl_sha256": "3b1586a009406e6108f590bbe6316004d9a6a18944d92b64d5f2e5acdff6e831",
+      "raw_trials_sha256": "80366096595d1a25e3d7d4c84c509c7a8baa7c822d9471e7f678cc4b67c9dde8",
+      "path": "Kl4i/README.md",
+      "catalogue": "Kl4i/poses.json"
+    },
+    {
+      "workpiece": "Qf1i",
+      "trials": 100,
+      "settled": 100,
+      "poses": 4,
+      "status_counts": {
+        "settled": 100
+      },
+      "source_stl_sha256": "6c91ddc3f0da826cbbce9e657ee3fcc39f394adf7eaabd5bcde3419747008266",
+      "raw_trials_sha256": "b8e3c459ccb16b16ded3e9a2c3539b1d84592fb09afd2b0aaa871f47fe3341ce",
+      "path": "Qf1i/README.md",
+      "catalogue": "Qf1i/poses.json"
+    },
+    {
+      "workpiece": "Qf2a",
+      "trials": 100,
+      "settled": 100,
+      "poses": 10,
+      "status_counts": {
+        "settled": 100
+      },
+      "source_stl_sha256": "b1f4448b82583ddeead119df5c4df5764268f553885e474d160a26f577c30219",
+      "raw_trials_sha256": "a36d66c3e4a6da23e079485e677760cc601f93ed990d44685ae7ad5032bcb243",
+      "path": "Qf2a/README.md",
+      "catalogue": "Qf2a/poses.json"
+    },
+    {
+      "workpiece": "Qf4i",
+      "trials": 100,
+      "settled": 100,
+      "poses": 16,
+      "status_counts": {
+        "settled": 100
+      },
+      "source_stl_sha256": "0bd39cf417181214696cff701a76820a538e26db9131bf062df542ea143441a1",
+      "raw_trials_sha256": "b14e406122c1ddc60239b735a15d856acc4f2113ce9d85388e35e24e99e0177e",
+      "path": "Qf4i/README.md",
+      "catalogue": "Qf4i/poses.json"
+    },
+    {
+      "workpiece": "Qk1a",
+      "trials": 100,
+      "settled": 65,
+      "poses": 11,
+      "status_counts": {
+        "settled": 65,
+        "unsettled": 35
+      },
+      "source_stl_sha256": "d9ecf28b323ede64356d933d0f7b91f69848c4f6ba34b742888bbbc1c90461f0",
+      "raw_trials_sha256": "034601f6c3141feed81b22d062fa1cd51f5bc5e099d9a3961ea7f482f61535fe",
+      "path": "Qk1a/README.md",
+      "catalogue": "Qk1a/poses.json"
+    },
+    {
+      "workpiece": "Qk2i",
+      "trials": 100,
+      "settled": 99,
+      "poses": 15,
+      "status_counts": {
+        "settled": 99,
+        "unsettled": 1
+      },
+      "source_stl_sha256": "1487c64a4824ec3e6d8fd7b49c590dec8ce4306d4761aaece9f2cd2f703891d8",
+      "raw_trials_sha256": "a768b0e5dd1518f30ff5a30c313ae67326d75c3467d55aea18aee6404e38adfc",
+      "path": "Qk2i/README.md",
+      "catalogue": "Qk2i/poses.json"
+    },
+    {
+      "workpiece": "Qk4a",
+      "trials": 100,
+      "settled": 100,
+      "poses": 21,
+      "status_counts": {
+        "settled": 100
+      },
+      "source_stl_sha256": "c3ee67ba9661bbd25c956c3e6df148d1660d35c8134e8975088267d8f78fa686",
+      "raw_trials_sha256": "539f939a052281976fa3cd70f7bb15d834dafde98b9ec61a5068fc128a6c3eae",
+      "path": "Qk4a/README.md",
+      "catalogue": "Qk4a/poses.json"
+    },
+    {
+      "workpiece": "Ql1i",
+      "trials": 100,
+      "settled": 100,
+      "poses": 5,
+      "status_counts": {
+        "settled": 100
+      },
+      "source_stl_sha256": "987c1187181172a4bd0b02265dd90c29c95f9ec8839a0515d2fbd5cc2245544c",
+      "raw_trials_sha256": "ed019edd40f9a23197c3bbb15a526e0d0ed78c906dd155c236383776e31cb0ad",
+      "path": "Ql1i/README.md",
+      "catalogue": "Ql1i/poses.json"
+    },
+    {
+      "workpiece": "Ql2a",
+      "trials": 100,
+      "settled": 99,
+      "poses": 8,
+      "status_counts": {
+        "settled": 99,
+        "unsettled": 1
+      },
+      "source_stl_sha256": "3b0433b3546a7c2f504684c37e04f9d5001fa445558a74228864cf17ec4725c4",
+      "raw_trials_sha256": "799e6e17e870f845af35e2205e98650e2647791e7d0d5e35d4b3c7d721579019",
+      "path": "Ql2a/README.md",
+      "catalogue": "Ql2a/poses.json"
+    },
+    {
+      "workpiece": "Ql4i",
+      "trials": 100,
+      "settled": 100,
+      "poses": 11,
+      "status_counts": {
+        "settled": 100
+      },
+      "source_stl_sha256": "56d6ffc478806601b41f53c949e98b922b4b0e8bcadb1e8b6b62deeeea417ae5",
+      "raw_trials_sha256": "df9ff53838421cb7ee8bd95286da5b8fbddf1736330b421841b3bb0b31df07c7",
+      "path": "Ql4i/README.md",
+      "catalogue": "Ql4i/poses.json"
+    },
+    {
+      "workpiece": "Rf1a",
+      "trials": 100,
+      "settled": 100,
+      "poses": 16,
+      "status_counts": {
+        "settled": 100
+      },
+      "source_stl_sha256": "130bda10a9a24b2a8f263fb49c875733e7d544ed293922498c5c415fd3dfea39",
+      "raw_trials_sha256": "45d5115641bfc69ebb8e666cd22e44e6883a7dfc152e0cf5f9104f1552c9cd65",
+      "path": "Rf1a/README.md",
+      "catalogue": "Rf1a/poses.json"
+    },
+    {
+      "workpiece": "Rf2i",
+      "trials": 100,
+      "settled": 100,
+      "poses": 10,
+      "status_counts": {
+        "settled": 100
+      },
+      "source_stl_sha256": "6611ee5b1d11672c0e8f6c8ff459428f914cc1e24fa7c903522aeb21ce449668",
+      "raw_trials_sha256": "e928092b56b512668db9c6545df4fd45db8ac092fee23afdba92435ab9feef84",
+      "path": "Rf2i/README.md",
+      "catalogue": "Rf2i/poses.json"
+    },
+    {
+      "workpiece": "Rf3a",
+      "trials": 100,
+      "settled": 100,
+      "poses": 8,
+      "status_counts": {
+        "settled": 100
+      },
+      "source_stl_sha256": "f1d0c3e35966ce3f2ab6a00848e0672eead5c3faed6ac3c2c71599e04328de18",
+      "raw_trials_sha256": "417a64f7ae79c945d1f6746545682d5e987a78b2b723e37d9bac7acc14ca2289",
+      "path": "Rf3a/README.md",
+      "catalogue": "Rf3a/poses.json"
+    },
+    {
+      "workpiece": "Rf4i",
+      "trials": 100,
+      "settled": 100,
+      "poses": 16,
+      "status_counts": {
+        "settled": 100
+      },
+      "source_stl_sha256": "32931a56610683b5008af43f249285b7020566283292fd1cde2bc0dda0fbab3d",
+      "raw_trials_sha256": "581806df85e72e0ac88c87f9e0d64c71ab4d3dfc23da2db1539073a38b28120b",
+      "path": "Rf4i/README.md",
+      "catalogue": "Rf4i/poses.json"
+    },
+    {
+      "workpiece": "Rk1a",
+      "trials": 100,
+      "settled": 97,
+      "poses": 22,
+      "status_counts": {
+        "settled": 97,
+        "unsettled": 3
+      },
+      "source_stl_sha256": "f707cddf3a9c7e90a1dd8751982a4add17d0be28b4cdc8bab7eba04d9544ad0e",
+      "raw_trials_sha256": "61b26c11658c16404a33700e2ac6140d3a6cdcaf47bfb136f97f8ffb5576340d",
+      "path": "Rk1a/README.md",
+      "catalogue": "Rk1a/poses.json"
+    },
+    {
+      "workpiece": "Rk2i",
+      "trials": 100,
+      "settled": 100,
+      "poses": 12,
+      "status_counts": {
+        "settled": 100
+      },
+      "source_stl_sha256": "a345b49394e9deaf218011ad521dcef7df5f00a42d9e35f938aa4789c6a7e9e4",
+      "raw_trials_sha256": "c573bef068e346a687ed420b4c42cc5832899842c2fc52859e328f11b9eff1fa",
+      "path": "Rk2i/README.md",
+      "catalogue": "Rk2i/poses.json"
+    },
+    {
+      "workpiece": "Rk3a",
+      "trials": 100,
+      "settled": 96,
+      "poses": 15,
+      "status_counts": {
+        "settled": 96,
+        "unsettled": 4
+      },
+      "source_stl_sha256": "7ea84f90d1f61c9f5eb62b3422d79c39ebfbf3fe4be5856f024515fbfcf06d2a",
+      "raw_trials_sha256": "aa4e8203d7325d6b60e64cfc3de1154de4951b370bf8b504e73b77f5a347ab58",
+      "path": "Rk3a/README.md",
+      "catalogue": "Rk3a/poses.json"
+    },
+    {
+      "workpiece": "Rk4i",
+      "trials": 100,
+      "settled": 100,
+      "poses": 19,
+      "status_counts": {
+        "settled": 100
+      },
+      "source_stl_sha256": "fc3c92557fa2d2f186ac63153a578dd4ce7ad1778c7feef4dd7d5c4340371c48",
+      "raw_trials_sha256": "ec0d5dc61a8105beb14273f6eba950b437e1f1c9e0526b1fdbd00b16c2970fbf",
+      "path": "Rk4i/README.md",
+      "catalogue": "Rk4i/poses.json"
+    },
+    {
+      "workpiece": "Rl1a",
+      "trials": 100,
+      "settled": 95,
+      "poses": 5,
+      "status_counts": {
+        "settled": 95,
+        "unsettled": 5
+      },
+      "source_stl_sha256": "c1c451567811fd06e5ff20ff1d1636c5c9e6edf195ed7188dfda97a20023b99b",
+      "raw_trials_sha256": "b408fbeac90f75d1f99a2848f5fec8e436b5d452ff8d4685a5c92416ccf11ee9",
+      "path": "Rl1a/README.md",
+      "catalogue": "Rl1a/poses.json"
+    },
+    {
+      "workpiece": "Rl2i",
+      "trials": 100,
+      "settled": 99,
+      "poses": 9,
+      "status_counts": {
+        "settled": 99,
+        "unsettled": 1
+      },
+      "source_stl_sha256": "3d54a53a22845fa6f361763dbe039032f99677e0cd3ee3213c42473f04eb0027",
+      "raw_trials_sha256": "7ec6fad5f1d57499c63f3b1bc1ab7cb795c027b459d74037d348486a6d35e0a6",
+      "path": "Rl2i/README.md",
+      "catalogue": "Rl2i/poses.json"
+    },
+    {
+      "workpiece": "Rl3a",
+      "trials": 100,
+      "settled": 100,
+      "poses": 9,
+      "status_counts": {
+        "settled": 100
+      },
+      "source_stl_sha256": "cfc3d8844e367f6562947b8a0d61f2ab13522a5aebcaa64a8fbefe031ab18e99",
+      "raw_trials_sha256": "d64a78e5b9e8f4a80ad0ed3b4f0068f8b1995af07fd76fb3515f9e022e393086",
+      "path": "Rl3a/README.md",
+      "catalogue": "Rl3a/poses.json"
+    },
+    {
+      "workpiece": "Rl4i",
+      "trials": 100,
+      "settled": 100,
+      "poses": 9,
+      "status_counts": {
+        "settled": 100
+      },
+      "source_stl_sha256": "977b2c33073387038aab03ffdba82772b574768a9e50e6df26fa90f3c40124a8",
+      "raw_trials_sha256": "67f28cfa5bb2b4aa9c8fb5f9a7de9376050e7a67142f027a330ba011a743836a",
+      "path": "Rl4i/README.md",
+      "catalogue": "Rl4i/poses.json"
+    }
+  ],
+  "independent_verification_passed": true
+}

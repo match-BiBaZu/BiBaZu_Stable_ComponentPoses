@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "workpiece": "Ql4i",
+  "phase": "moving",
+  "catalog_path": "C:\\Users\\Shieff\\Documents\\Codex\\2026-11-06\\cou\\outputs\\impulse-test-39-20261208\\references\\Ql4i\\poses.json",
+  "catalog_sha256": "6143b8095fa754f3f6cae2230ea7666112abf4488ba77547e4d6e1eeea1d244d",
+  "mesh_path": "C:\\Users\\Shieff\\Documents\\DropSim\\src\\dashas_drop_sim\\assets\\catalog\\Ql4i.STL",
+  "mesh_sha256": "56d6ffc478806601b41f53c949e98b922b4b0e8bcadb1e8b6b62deeeea417ae5",
+  "recognition": {
+    "ambiguity_margin_deg": 1.0,
+    "continuous_axis_part": null,
+    "quaternion_order": "xyzw",
+    "rotation": "part_to_chute",
+    "symmetry_available": true,
+    "symmetry_composition": "q_part_to_chute * q_symmetry_part",
+    "symmetry_quaternions_xyzw": [
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "symmetry_symbol": "C1",
+    "tolerance_deg": 5.0
+  },
+  "pose_display_ids": {
+    "Ql4i_0013": 0,
+    "Ql4i_0012": 1,
+    "Ql4i_0021": 2,
+    "Ql4i_0020": 3,
+    "Ql4i_0007": 4,
+    "Ql4i_0008": 5,
+    "Ql4i_0005": 6,
+    "Ql4i_0004": 7,
+    "Ql4i_0002": 8,
+    "Ql4i_0011": 9,
+    "Ql4i_0003": 10,
+    "Ql4i_0024": 11,
+    "Ql4i_0023": 12,
+    "Ql4i_0001": 13,
+    "Ql4i_0022": 14,
+    "Ql4i_0014": 15,
+    "Ql4i_0015": 16,
+    "Ql4i_0016": 17,
+    "Ql4i_0018": 18,
+    "Ql4i_0019": 19,
+    "Ql4i_0017": 20,
+    "Ql4i_0009": 21,
+    "Ql4i_0010": 22,
+    "Ql4i_0006": 23
+  },
+  "reference_kind": "published_10000_moving_catalogue_anchors",
+  "source_path": "C:\\Users\\Shieff\\.codex\\worktrees\\impulse-test\\BiBaZu_Stable_ComponentPoses\\Ql4i\\catalogue\\grouped_10000\\moving\\catalogue.json",
+  "source_hashes": {
+    "published_catalogue": "990cc1de96a4e20f823f527e63aaf80ee512bf2d6d8b47e356d516990e42e4a0"
+  },
+  "published_repository": "match-BiBaZu/BiBaZu_Stable_ComponentPoses",
+  "published_revision": "b045887db591ff969b182d4a4ab1e9e14f11ab30",
+  "baseline": {
+    "kind": "historical_10000_drop_descriptive_baseline",
+    "sample_size": 10000,
+    "paired": false,
+    "folder": "C:\\Users\\Shieff\\Documents\\Codex\\2026-11-06\\cou\\outputs\\impulse-test-39-20261208\\references\\Ql4i\\baseline",
+    "source_path": "C:\\Users\\Shieff\\.codex\\worktrees\\impulse-test\\BiBaZu_Stable_ComponentPoses\\Ql4i\\simulations\\20261110_10000\\100mm_s",
+    "files_sha256": {
+      "config.json": "2e016bf0f6de7d463bb47c546eb248752370fe1072973d84649ce7247f8650a3",
+      "manifest.json": "32a51510d9b1a0fef9702afdac463709a923cfb04d24153ff709ec783de4c3f5",
+      "summary.json": "e5c7c751c98ee03929855ef2e2b57d806f9764801dfb02da92ca74a7b3f3def5",
+      "files.sha256.json": "e27729b70bffc36d45e8a23c2b039b182fbe218d9ac99b604ab34a1c4e0dcaef"
+    },
+    "config_path": "C:\\Users\\Shieff\\Documents\\Codex\\2026-11-06\\cou\\outputs\\impulse-test-39-20261208\\references\\Ql4i\\baseline\\config.json",
+    "manifest_path": "C:\\Users\\Shieff\\Documents\\Codex\\2026-11-06\\cou\\outputs\\impulse-test-39-20261208\\references\\Ql4i\\baseline\\manifest.json",
+    "summary_path": "C:\\Users\\Shieff\\Documents\\Codex\\2026-11-06\\cou\\outputs\\impulse-test-39-20261208\\references\\Ql4i\\baseline\\summary.json",
+    "trials_path": null,
+    "settled_trials": 10000,
+    "status_counts": {
+      "settled": 10000
+    },
+    "recorded_physical_settings_match": true,
+    "physical_setting_differences": {},
+    "separate_post_exit_observation": true,
+    "raw_simulator_revision": "72b1ba08aa9b317804cd60e1e2ae6e636910f3fd",
+    "comparison_note": "Historical 10,000-drop moving baseline is descriptive, not paired to the new 100 drops. Recorded physical parameters are checked; software revision differs and exact physics parity is not claimed. Post-exit braking, when enabled, is a separate observation."
+  },
+  "note": "Published moving pose ranks and saved quaternions are frozen; these are reference annotations, not the new run grouping or ranking."
+}
