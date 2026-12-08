@@ -1,0 +1,6 @@
+﻿case,angle_deg,strength_fraction,baseline_settled,candidate_settled,settlement_change_pp,max_pose_change_pp,strict_order_reversals,frequent_poses_lost,failed_other_guards,passed_without_order
+a000_s055,0.0,0.55,99,65,-34,8,6,P011; P004; P007; P002; P006; P013,settlement; per_pose_incidence; frequent_pose_coverage,False
+a015_s055,15.0,0.55,99,59,-40,11,4,P011; P002; P006; P013,settlement; per_pose_incidence; frequent_pose_coverage,False
+a030_s055,30.0,0.55,99,64,-35,10,2,P008; P002; P006; P013,settlement; per_pose_incidence; frequent_pose_coverage,False
+a000_s060,0.0,0.6,99,51,-48,13,10,P004; P002; P009; P013,settlement; per_pose_incidence; frequent_pose_coverage,False
+a045_s057p5,45.0,0.575,99,63,-36,12,4,P011; P002; P006; P013,settlement; per_pose_incidence; frequent_pose_coverage,False

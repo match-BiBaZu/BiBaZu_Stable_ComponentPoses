@@ -2,7 +2,7 @@
   "schema_version": 1,
   "workpiece": "Rf2i",
   "phase": "moving",
-  "catalog_path": "C:\\Users\\Shieff\\Documents\\Codex\\2026-11-06\\cou\\outputs\\impulse-test-39-20261208\\references\\Rf2i\\poses.json",
+  "catalog_path": "C:\\Users\\Shieff\\Documents\\Codex\\2026-11-06\\cou\\outputs\\impulse-test-39-confirmation-20261208\\references\\Rf2i\\poses.json",
   "catalog_sha256": "180600d3dd8c667a192953e9771b3f28634a9101ff0c5f233a37b269f8360740",
   "mesh_path": "C:\\Users\\Shieff\\Documents\\DropSim\\src\\dashas_drop_sim\\assets\\catalog\\Rf2i.STL",
   "mesh_sha256": "6611ee5b1d11672c0e8f6c8ff459428f914cc1e24fa7c903522aeb21ce449668",
@@ -57,7 +57,7 @@
     "kind": "historical_10000_drop_descriptive_baseline",
     "sample_size": 10000,
     "paired": false,
-    "folder": "C:\\Users\\Shieff\\Documents\\Codex\\2026-11-06\\cou\\outputs\\impulse-test-39-20261208\\references\\Rf2i\\baseline",
+    "folder": "C:\\Users\\Shieff\\Documents\\Codex\\2026-11-06\\cou\\outputs\\impulse-test-39-confirmation-20261208\\references\\Rf2i\\baseline",
     "source_path": "C:\\Users\\Shieff\\.codex\\worktrees\\impulse-test\\BiBaZu_Stable_ComponentPoses\\Rf2i\\simulations\\20261110_10000\\100mm_s",
     "files_sha256": {
       "config.json": "b37c9f94da0b082a3ce36abdb21498ddcf9880a01e5a6791c2e678438008161a",
@@ -65,9 +65,9 @@
       "summary.json": "7f00d3a319e894747f9c51a50ec8a024a1a011aeae95f26c75ab37811a0bfce1",
       "files.sha256.json": "5d14ddf9132bcea59a61f1d9c635c2e1a3dc1730dc6b244c61d4c51f3cf89e10"
     },
-    "config_path": "C:\\Users\\Shieff\\Documents\\Codex\\2026-11-06\\cou\\outputs\\impulse-test-39-20261208\\references\\Rf2i\\baseline\\config.json",
-    "manifest_path": "C:\\Users\\Shieff\\Documents\\Codex\\2026-11-06\\cou\\outputs\\impulse-test-39-20261208\\references\\Rf2i\\baseline\\manifest.json",
-    "summary_path": "C:\\Users\\Shieff\\Documents\\Codex\\2026-11-06\\cou\\outputs\\impulse-test-39-20261208\\references\\Rf2i\\baseline\\summary.json",
+    "config_path": "C:\\Users\\Shieff\\Documents\\Codex\\2026-11-06\\cou\\outputs\\impulse-test-39-confirmation-20261208\\references\\Rf2i\\baseline\\config.json",
+    "manifest_path": "C:\\Users\\Shieff\\Documents\\Codex\\2026-11-06\\cou\\outputs\\impulse-test-39-confirmation-20261208\\references\\Rf2i\\baseline\\manifest.json",
+    "summary_path": "C:\\Users\\Shieff\\Documents\\Codex\\2026-11-06\\cou\\outputs\\impulse-test-39-confirmation-20261208\\references\\Rf2i\\baseline\\summary.json",
     "trials_path": null,
     "settled_trials": 9999,
     "status_counts": {

@@ -53,3 +53,7 @@ Total statuses: `{'settled': 3564, 'unsettled': 336}`. Every run retains 100 uni
 [Raw audit](verification.json) · [Summary CSV](summary.csv) · [Fixed-reference pose counts](fixed_pose_counts.csv).
 
 A reduction in total settlement may intentionally reject rotating target orientations and must be assessed pose by pose. These counts do not establish zero physical likelihood for an unobserved pose. Existing published catalogues and simulator defaults were not replaced by the validation batch.
+
+## Fresh confirmation replay
+
+All 3,900 primary outcomes, delivered impulse events, complete raw records and motion diagnostics exactly reproduce the previous identical-settings native batch. Every decompressed motion trace and raw JSONL file is identical to its prior counterpart. These are newly executed deterministic-seed confirmation runs, not 3,900 additional independent initial conditions. Known pose-frequency and settlement preservation failures remain; publication does not imply that this setting preserves every old workpiece distribution.

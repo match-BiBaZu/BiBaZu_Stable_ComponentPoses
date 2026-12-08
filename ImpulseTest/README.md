@@ -1,5 +1,9 @@
 # ImpulseTest: full-transport longitudinal impulses
 
+**Latest snapshot: fresh same-seed confirmation.** All 39 workpieces were rerun for 100 drops each using the selected 55% longitudinal full-transport profile. The setting is a compromise and still fails some old-pose preservation checks; this publication does not claim otherwise. The retained [all-workpiece individual-pose check](selection/first100_workpiece_check.csv) shows, among the 37 untuned parts, 14 with strict rank reversals, 17 with tie changes only, five with no matched-pair order changes and one noncomparable part. This is separate from the fixed Qk1a group-order comparison.
+
+[Selection and known limitations](selection/README.md) · [Previous immutable snapshot](archive/README.md) · [Fresh execution record](confirmation_execution.json)
+
 **39 workpieces × 100 moving-belt drops = 3,900 new primary trials.** All workpieces use the same 55% longitudinal impulse strength throughout transport. This experimental branch preserves the existing benchmark catalogues and adds this separate dataset.
 
 Across all 3,900 trials, **3564 settled**. Every recorded status remains in the raw data. Incidence uses all 100 trials per workpiece; additional stability assessments were not performed. Display pose IDs start at 0 and are ranked independently by observed incidence within each workpiece. Fixed historical comparison IDs are retained separately.

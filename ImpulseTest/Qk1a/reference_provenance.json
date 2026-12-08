@@ -2,7 +2,7 @@
   "schema_version": 1,
   "workpiece": "Qk1a",
   "phase": "moving",
-  "catalog_path": "C:\\Users\\Shieff\\Documents\\Codex\\2026-11-06\\cou\\outputs\\impulse-test-39-20261208\\references\\Qk1a\\poses.json",
+  "catalog_path": "C:\\Users\\Shieff\\Documents\\Codex\\2026-11-06\\cou\\outputs\\impulse-test-39-confirmation-20261208\\references\\Qk1a\\poses.json",
   "catalog_sha256": "d1fd5817f0d5e6c7f388c61af57c66dab65ccbd9e8ff4dafce3e7f73e0eb9cde",
   "mesh_path": "C:\\Users\\Shieff\\Documents\\DropSim\\src\\dashas_drop_sim\\assets\\catalog\\Qk1a.STL",
   "mesh_sha256": "d9ecf28b323ede64356d933d0f7b91f69848c4f6ba34b742888bbbc1c90461f0",
@@ -77,7 +77,7 @@
     "kind": "paired_100_drop_original_baseline",
     "sample_size": 100,
     "paired": true,
-    "folder": "C:\\Users\\Shieff\\Documents\\Codex\\2026-11-06\\cou\\outputs\\impulse-test-39-20261208\\references\\Qk1a\\baseline",
+    "folder": "C:\\Users\\Shieff\\Documents\\Codex\\2026-11-06\\cou\\outputs\\impulse-test-39-confirmation-20261208\\references\\Qk1a\\baseline",
     "source_path": "C:\\Users\\Shieff\\Documents\\Codex\\2026-11-06\\cou\\outputs\\disturbance-tuning-20261207\\runs\\Qk1a\\baseline_1s",
     "files_sha256": {
       "trials.jsonl": "a91480e4d6b4e2b516f59fef54b972c4497a9bbdc0b6d7d416ad446349778678",
@@ -86,10 +86,10 @@
       "manifest.json": "bcb71a418b40055b46d56a9e9cfaaa01ff111ea1714f16739149e57c5427308b",
       "summary.json": "0bf95f2547b1f4e1ab91c709e728c04cf333272b6bfca7fb7de5926063c6f365"
     },
-    "config_path": "C:\\Users\\Shieff\\Documents\\Codex\\2026-11-06\\cou\\outputs\\impulse-test-39-20261208\\references\\Qk1a\\baseline\\config.json",
-    "manifest_path": "C:\\Users\\Shieff\\Documents\\Codex\\2026-11-06\\cou\\outputs\\impulse-test-39-20261208\\references\\Qk1a\\baseline\\manifest.json",
-    "summary_path": "C:\\Users\\Shieff\\Documents\\Codex\\2026-11-06\\cou\\outputs\\impulse-test-39-20261208\\references\\Qk1a\\baseline\\summary.json",
-    "trials_path": "C:\\Users\\Shieff\\Documents\\Codex\\2026-11-06\\cou\\outputs\\impulse-test-39-20261208\\references\\Qk1a\\baseline\\trials.jsonl",
+    "config_path": "C:\\Users\\Shieff\\Documents\\Codex\\2026-11-06\\cou\\outputs\\impulse-test-39-confirmation-20261208\\references\\Qk1a\\baseline\\config.json",
+    "manifest_path": "C:\\Users\\Shieff\\Documents\\Codex\\2026-11-06\\cou\\outputs\\impulse-test-39-confirmation-20261208\\references\\Qk1a\\baseline\\manifest.json",
+    "summary_path": "C:\\Users\\Shieff\\Documents\\Codex\\2026-11-06\\cou\\outputs\\impulse-test-39-confirmation-20261208\\references\\Qk1a\\baseline\\summary.json",
+    "trials_path": "C:\\Users\\Shieff\\Documents\\Codex\\2026-11-06\\cou\\outputs\\impulse-test-39-confirmation-20261208\\references\\Qk1a\\baseline\\trials.jsonl",
     "settled_trials": 99,
     "status_counts": {
       "settled": 99,
