@@ -1,0 +1,18 @@
+{
+  "workpiece": "Kl1i",
+  "trials": 10000,
+  "status_counts": {
+    "settled": 9466,
+    "unsettled": 534
+  },
+  "settled": 9466,
+  "published_first_100_comparison": {
+    "cohort_trials": 100,
+    "matching_status": 100,
+    "matching_final_orientation": 100,
+    "matching_catalogue_pose": 100
+  },
+  "simulation_seconds": 833.34,
+  "archive_sha256": "379df34031348e67ccaeeecfccd0658f39010c8c9fb97aa752581f573a15c0f8",
+  "archive_bytes": 107055504
+}
