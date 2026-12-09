@@ -1,0 +1,18 @@
+{
+  "workpiece": "Qf1i",
+  "trials": 10000,
+  "status_counts": {
+    "settled": 9984,
+    "unsettled": 16
+  },
+  "settled": 9984,
+  "published_first_100_comparison": {
+    "cohort_trials": 100,
+    "matching_status": 100,
+    "matching_final_orientation": 100,
+    "matching_catalogue_pose": 100
+  },
+  "simulation_seconds": 1371.56,
+  "archive_sha256": "089ae33dd2e8d1e742fb56d891c389834aac07c23f1b1b065ee47f5697a17432",
+  "archive_bytes": 101997640
+}
