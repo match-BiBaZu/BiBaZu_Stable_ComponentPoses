@@ -1,0 +1,232 @@
+{
+  "model": "observed-seated-geodesic-basins-v1",
+  "barrier_mm": 0.5,
+  "max_angle_deg": 60,
+  "sampling_step_deg": 0.1,
+  "paths": [
+    {
+      "source": "Rf3a_0001",
+      "target": "Rf3a_0002",
+      "angle_deg": 90.05626104406919,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rf3a_0001",
+      "target": "Rf3a_0003",
+      "angle_deg": 90.00131337427067,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rf3a_0001",
+      "target": "Rf3a_0004",
+      "angle_deg": 119.9817342764699,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rf3a_0001",
+      "target": "Rf3a_0005",
+      "angle_deg": 110.03979849128544,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rf3a_0001",
+      "target": "Rf3a_0006",
+      "angle_deg": 161.66840271235083,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rf3a_0001",
+      "target": "Rf3a_0007",
+      "angle_deg": 167.05567342295072,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rf3a_0001",
+      "target": "Rf3a_0008",
+      "angle_deg": 90.0008928854557,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rf3a_0002",
+      "target": "Rf3a_0003",
+      "angle_deg": 120.02718716461956,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rf3a_0002",
+      "target": "Rf3a_0004",
+      "angle_deg": 108.3512961412272,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rf3a_0002",
+      "target": "Rf3a_0005",
+      "angle_deg": 89.99069582506745,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rf3a_0002",
+      "target": "Rf3a_0006",
+      "angle_deg": 89.94796801391757,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rf3a_0002",
+      "target": "Rf3a_0007",
+      "angle_deg": 119.96509897204974,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rf3a_0002",
+      "target": "Rf3a_0008",
+      "angle_deg": 161.64935756159986,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rf3a_0003",
+      "target": "Rf3a_0004",
+      "angle_deg": 89.99581933964156,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rf3a_0003",
+      "target": "Rf3a_0005",
+      "angle_deg": 89.99552515327294,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rf3a_0003",
+      "target": "Rf3a_0006",
+      "angle_deg": 167.0635886296443,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rf3a_0003",
+      "target": "Rf3a_0007",
+      "angle_deg": 161.65855635077304,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rf3a_0003",
+      "target": "Rf3a_0008",
+      "angle_deg": 110.04711576081701,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rf3a_0004",
+      "target": "Rf3a_0005",
+      "angle_deg": 161.6580298809017,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rf3a_0004",
+      "target": "Rf3a_0006",
+      "angle_deg": 120.00604957683836,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rf3a_0004",
+      "target": "Rf3a_0007",
+      "angle_deg": 90.00673821946091,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rf3a_0004",
+      "target": "Rf3a_0008",
+      "angle_deg": 89.99935373992996,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rf3a_0005",
+      "target": "Rf3a_0006",
+      "angle_deg": 110.04335848637768,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rf3a_0005",
+      "target": "Rf3a_0007",
+      "angle_deg": 90.00192066613201,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rf3a_0005",
+      "target": "Rf3a_0008",
+      "angle_deg": 71.6586826811415,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rf3a_0006",
+      "target": "Rf3a_0007",
+      "angle_deg": 90.00046985953365,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rf3a_0006",
+      "target": "Rf3a_0008",
+      "angle_deg": 89.99488040938311,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rf3a_0007",
+      "target": "Rf3a_0008",
+      "angle_deg": 110.02536446010323,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    }
+  ],
+  "groups": [
+    [
+      "Rf3a_0001"
+    ],
+    [
+      "Rf3a_0002"
+    ],
+    [
+      "Rf3a_0003"
+    ],
+    [
+      "Rf3a_0004"
+    ],
+    [
+      "Rf3a_0005"
+    ],
+    [
+      "Rf3a_0006"
+    ],
+    [
+      "Rf3a_0007"
+    ],
+    [
+      "Rf3a_0008"
+    ]
+  ],
+  "review": [],
+  "interpretation": "Sampled seated shortest-rotation paths; barriers are geometric estimates, not minimum-action proofs."
+}

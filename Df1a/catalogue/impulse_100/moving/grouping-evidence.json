@@ -1,0 +1,97 @@
+{
+  "model": "observed-seated-geodesic-basins-v1",
+  "barrier_mm": 0.5,
+  "max_angle_deg": 60,
+  "sampling_step_deg": 0.1,
+  "paths": [
+    {
+      "source": "Df1a_0001",
+      "target": "Df1a_0002",
+      "angle_deg": 90.00167699212193,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Df1a_0001",
+      "target": "Df1a_0003",
+      "angle_deg": 179.99118577627596,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Df1a_0001",
+      "target": "Df1a_0004",
+      "angle_deg": 62.1099242861701,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Df1a_0001",
+      "target": "Df1a_0005",
+      "angle_deg": 104.4741113999406,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Df1a_0002",
+      "target": "Df1a_0003",
+      "angle_deg": 104.47331540980396,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Df1a_0002",
+      "target": "Df1a_0004",
+      "angle_deg": 134.8764881733335,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Df1a_0002",
+      "target": "Df1a_0005",
+      "angle_deg": 179.98552036244507,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Df1a_0003",
+      "target": "Df1a_0004",
+      "angle_deg": 124.63750875310181,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Df1a_0003",
+      "target": "Df1a_0005",
+      "angle_deg": 89.9929033001101,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Df1a_0004",
+      "target": "Df1a_0005",
+      "angle_deg": 51.117455931816416,
+      "forward_barrier_mm": 0.7847079684605021,
+      "reverse_barrier_mm": 8.574050819105349
+    }
+  ],
+  "groups": [
+    [
+      "Df1a_0001"
+    ],
+    [
+      "Df1a_0002"
+    ],
+    [
+      "Df1a_0003"
+    ],
+    [
+      "Df1a_0004"
+    ],
+    [
+      "Df1a_0005"
+    ]
+  ],
+  "review": [],
+  "interpretation": "Sampled seated shortest-rotation paths; barriers are geometric estimates, not minimum-action proofs."
+}

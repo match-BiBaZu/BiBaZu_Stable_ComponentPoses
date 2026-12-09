@@ -1,0 +1,33 @@
+{
+  "passed": true,
+  "parts": 39,
+  "images": 492,
+  "comparison_sha256": "dc08689c22474ba7e93ddb2a692eacb37f5a1c9bdb557a2cc1fbeaa5fee5d984",
+  "image_manifest_sha256": "8ea76b5d3bc24bbe89dea2b4e2cb04d243cc2f6d834de05a181f9adebdb221ff",
+  "files": {
+    "index.html": {
+      "sha256": "6157ddcbf23e6204fd39b1b525ef2397fa34796e0e2210240d317bd55add7dea",
+      "bytes": 1535118,
+      "local_links_checked": 4
+    },
+    "full-report.html": {
+      "sha256": "02fad8af0dd50511e8879afb08bc96396381a4eff59b9982a73b0f1d566ea72a",
+      "bytes": 195990,
+      "local_links_checked": 618
+    },
+    "full-report-published.html": {
+      "sha256": "66b616514242123ade4aebf6ba9c0e219b72bdbd9f72ab2f062053bf7f9ad8b1",
+      "bytes": 280255,
+      "local_links_checked": 908
+    }
+  },
+  "primary_categories": {
+    "same_pair_order": 6,
+    "reversal": 14,
+    "ties_only": 18,
+    "insufficient": 1
+  },
+  "browser_validation": "Not performed by this offline builder; parent is checking actual interactions.",
+  "no_external_runtime_dependencies": true,
+  "raw_or_git_changes": false
+}

@@ -1,172 +1,118 @@
 # BiBaZu Stable Component Poses
 
-The catalogue covers **39 workpieces** and **780,000 simulated drops** across 78 completed runs. Each workpiece has 10,000 trials with the belt moving and 10,000 trials with the belt stationary from release.
+The current moving-belt catalogue covers **39 workpieces with 100 drops each**: **3,900 trials, 3,564 settled outcomes and 336 unsettled outcomes**. It contains **527 individual pose classes in 425 geometric groups**. The selected setting uses **55% longitudinal impulses throughout transport** with the conveyor running at **100 ±3 mm/s**.
 
-Moving outcomes are recorded at the virtual exit. Stationary outcomes are recorded after 10 s. The separate post-braking observations remain in the moving raw run archives.
+The stationary pages retain their published **10,000 stopped-from-release trials per workpiece**. The previous 10,000-drop moving catalogues and all original run archives remain available. Moving and stationary percentages therefore have different sample sizes and excitation settings.
 
-[Workpiece results](#workpieces) · [Grouping method](#catalogue-grouping) · [Simulator settings](#simulator-settings) · [Batch timings](#completed-batches-and-timings) · [Archive](#archive)
+[Workpiece index](#workpieces) · [Simulator settings](#simulator-settings) · [Grouping method](#catalogue-grouping) · [Illustrated old/new comparison](comparisons/impulse_100_20261208/README.md) · [Complete moving results](ImpulseTest/README.md) · [Archive](#archive)
 
-## Workpieces
-
-### Moving belt
-
-| Workpiece catalogue | Settled drops | Observed poses | Groups | Source run |
-| --- | ---: | ---: | ---: | --- |
-| [Df1a](Df1a/README.md#moving-belt) | 9,999 / 10,000 | 10 | 10 | [Results and validation](Df1a/simulations/20261107_10000/100mm_s/README.md) |
-| [Df2i](Df2i/README.md#moving-belt) | 9,999 / 10,000 | 11 | 11 | [Results and validation](Df2i/simulations/20261110_10000/100mm_s/README.md) |
-| [Df4a](Df4a/README.md#moving-belt) | 10,000 / 10,000 | 18 | 18 | [Results and validation](Df4a/simulations/20261110_10000/100mm_s/README.md) |
-| [Dk1i](Dk1i/README.md#moving-belt) | 9,950 / 10,000 | 8 | 6 | [Results and validation](Dk1i/simulations/20261107_10000/100mm_s/README.md) |
-| [Dk2a](Dk2a/README.md#moving-belt) | 9,998 / 10,000 | 18 | 12 | [Results and validation](Dk2a/simulations/20261110_10000/100mm_s/README.md) |
-| [Dk4i](Dk4i/README.md#moving-belt) | 9,906 / 10,000 | 24 | 18 | [Results and validation](Dk4i/simulations/20261110_10000/100mm_s/README.md) |
-| [Dl1a](Dl1a/README.md#moving-belt) | 10,000 / 10,000 | 16 | 6 | [Results and validation](Dl1a/simulations/20261107_10000/100mm_s/README.md) |
-| [Dl2i](Dl2i/README.md#moving-belt) | 9,999 / 10,000 | 12 | 9 | [Results and validation](Dl2i/simulations/20261110_10000/100mm_s/README.md) |
-| [Dl4a](Dl4a/README.md#moving-belt) | 9,999 / 10,000 | 24 | 18 | [Results and validation](Dl4a/simulations/20261110_10000/100mm_s/README.md) |
-| [Kf1i](Kf1i/README.md#moving-belt) | 9 / 10,000 | 2 | 2 | [Results and validation](Kf1i/simulations/20261107_10000/100mm_s/README.md) |
-| [Kf2a](Kf2a/README.md#moving-belt) | 8,763 / 10,000 | 52 | 9 | [Results and validation](Kf2a/simulations/20261110_10000/100mm_s/README.md) |
-| [Kf4i](Kf4i/README.md#moving-belt) | 8,997 / 10,000 | 98 | 7 | [Results and validation](Kf4i/simulations/20261110_10000/100mm_s/README.md) |
-| [Kk1a](Kk1a/README.md#moving-belt) | 8,201 / 10,000 | 6 | 6 | [Results and validation](Kk1a/simulations/20261107_10000/100mm_s/README.md) |
-| [Kk2i](Kk2i/README.md#moving-belt) | 9,385 / 10,000 | 64 | 7 | [Results and validation](Kk2i/simulations/20261110_10000/100mm_s/README.md) |
-| [Kk4a](Kk4a/README.md#moving-belt) | 9,988 / 10,000 | 190 | 8 | [Results and validation](Kk4a/simulations/20261110_10000/100mm_s/README.md) |
-| [Kl1i](Kl1i/README.md#moving-belt) | 9,999 / 10,000 | 6 | 6 | [Results and validation](Kl1i/simulations/20261107_10000/100mm_s/README.md) |
-| [Kl2a](Kl2a/README.md#moving-belt) | 9,994 / 10,000 | 53 | 6 | [Results and validation](Kl2a/simulations/20261110_10000/100mm_s/README.md) |
-| [Kl4i](Kl4i/README.md#moving-belt) | 9,939 / 10,000 | 87 | 8 | [Results and validation](Kl4i/simulations/20261110_10000/100mm_s/README.md) |
-| [Qf1i](Qf1i/README.md#moving-belt) | 9,991 / 10,000 | 6 | 6 | [Results and validation](Qf1i/simulations/20261107_10000/100mm_s/README.md) |
-| [Qf2a](Qf2a/README.md#moving-belt) | 9,997 / 10,000 | 12 | 12 | [Results and validation](Qf2a/simulations/20261110_10000/100mm_s/README.md) |
-| [Qf4i](Qf4i/README.md#moving-belt) | 9,997 / 10,000 | 21 | 21 | [Results and validation](Qf4i/simulations/20261110_10000/100mm_s/README.md) |
-| [Qk1a](Qk1a/README.md#moving-belt) | 9,953 / 10,000 | 21 | 8 | [Results and validation](Qk1a/simulations/20261107_10000/100mm_s/README.md) |
-| [Qk2i](Qk2i/README.md#moving-belt) | 9,998 / 10,000 | 19 | 19 | [Results and validation](Qk2i/simulations/20261110_10000/100mm_s/README.md) |
-| [Qk4a](Qk4a/README.md#moving-belt) | 9,993 / 10,000 | 27 | 27 | [Results and validation](Qk4a/simulations/20261110_10000/100mm_s/README.md) |
-| [Ql1i](Ql1i/README.md#moving-belt) | 9,992 / 10,000 | 6 | 6 | [Results and validation](Ql1i/simulations/20261107_10000/100mm_s/README.md) |
-| [Ql2a](Ql2a/README.md#moving-belt) | 9,997 / 10,000 | 14 | 14 | [Results and validation](Ql2a/simulations/20261110_10000/100mm_s/README.md) |
-| [Ql4i](Ql4i/README.md#moving-belt) | 10,000 / 10,000 | 24 | 24 | [Results and validation](Ql4i/simulations/20261110_10000/100mm_s/README.md) |
-| [Rf1a](Rf1a/README.md#moving-belt) | 10,000 / 10,000 | 23 | 21 | [Results and validation](Rf1a/simulations/20261107_10000/100mm_s/README.md) |
-| [Rf2i](Rf2i/README.md#moving-belt) | 9,999 / 10,000 | 14 | 14 | [Results and validation](Rf2i/simulations/20261110_10000/100mm_s/README.md) |
-| [Rf3a](Rf3a/README.md#moving-belt) | 10,000 / 10,000 | 16 | 14 | [Results and validation](Rf3a/simulations/20261110_10000/100mm_s/README.md) |
-| [Rf4i](Rf4i/README.md#moving-belt) | 10,000 / 10,000 | 20 | 20 | [Results and validation](Rf4i/simulations/20261110_10000/100mm_s/README.md) |
-| [Rk1a](Rk1a/README.md#moving-belt) | 9,998 / 10,000 | 42 | 34 | [Results and validation](Rk1a/simulations/20261107_10000/100mm_s/README.md) |
-| [Rk2i](Rk2i/README.md#moving-belt) | 9,997 / 10,000 | 12 | 12 | [Results and validation](Rk2i/simulations/20261110_10000/100mm_s/README.md) |
-| [Rk3a](Rk3a/README.md#moving-belt) | 9,995 / 10,000 | 21 | 17 | [Results and validation](Rk3a/simulations/20261110_10000/100mm_s/README.md) |
-| [Rk4i](Rk4i/README.md#moving-belt) | 9,996 / 10,000 | 24 | 24 | [Results and validation](Rk4i/simulations/20261110_10000/100mm_s/README.md) |
-| [Rl1a](Rl1a/README.md#moving-belt) | 9,996 / 10,000 | 31 | 27 | [Results and validation](Rl1a/simulations/20261107_10000/100mm_s/README.md) |
-| [Rl2i](Rl2i/README.md#moving-belt) | 9,985 / 10,000 | 12 | 12 | [Results and validation](Rl2i/simulations/20261110_10000/100mm_s/README.md) |
-| [Rl3a](Rl3a/README.md#moving-belt) | 10,000 / 10,000 | 20 | 15 | [Results and validation](Rl3a/simulations/20261110_10000/100mm_s/README.md) |
-| [Rl4i](Rl4i/README.md#moving-belt) | 10,000 / 10,000 | 22 | 21 | [Results and validation](Rl4i/simulations/20261110_10000/100mm_s/README.md) |
-
-### Stationary belt
-
-| Workpiece catalogue | Settled drops | Observed poses | Groups | Source run |
-| --- | ---: | ---: | ---: | --- |
-| [Df1a](Df1a/README.md#stationary-belt) | 9,975 / 10,000 | 13 | 10 | [Results and validation](Df1a/simulations/20261107_10000/static/README.md) |
-| [Df2i](Df2i/README.md#stationary-belt) | 9,998 / 10,000 | 16 | 12 | [Results and validation](Df2i/simulations/20261110_10000/static/README.md) |
-| [Df4a](Df4a/README.md#stationary-belt) | 9,998 / 10,000 | 20 | 20 | [Results and validation](Df4a/simulations/20261110_10000/static/README.md) |
-| [Dk1i](Dk1i/README.md#stationary-belt) | 10,000 / 10,000 | 32 | 21 | [Results and validation](Dk1i/simulations/20261107_10000/static/README.md) |
-| [Dk2a](Dk2a/README.md#stationary-belt) | 9,962 / 10,000 | 47 | 41 | [Results and validation](Dk2a/simulations/20261110_10000/static/README.md) |
-| [Dk4i](Dk4i/README.md#stationary-belt) | 9,995 / 10,000 | 53 | 39 | [Results and validation](Dk4i/simulations/20261110_10000/static/README.md) |
-| [Dl1a](Dl1a/README.md#stationary-belt) | 9,992 / 10,000 | 28 | 6 | [Results and validation](Dl1a/simulations/20261107_10000/static/README.md) |
-| [Dl2i](Dl2i/README.md#stationary-belt) | 10,000 / 10,000 | 13 | 9 | [Results and validation](Dl2i/simulations/20261110_10000/static/README.md) |
-| [Dl4a](Dl4a/README.md#stationary-belt) | 9,999 / 10,000 | 30 | 18 | [Results and validation](Dl4a/simulations/20261110_10000/static/README.md) |
-| [Kf1i](Kf1i/README.md#stationary-belt) | 10,000 / 10,000 | 9 | 6 | [Results and validation](Kf1i/simulations/20261107_10000/static/README.md) |
-| [Kf2a](Kf2a/README.md#stationary-belt) | 9,936 / 10,000 | 120 | 49 | [Results and validation](Kf2a/simulations/20261110_10000/static/README.md) |
-| [Kf4i](Kf4i/README.md#stationary-belt) | 8,982 / 10,000 | 209 | 19 | [Results and validation](Kf4i/simulations/20261110_10000/static/README.md) |
-| [Kk1a](Kk1a/README.md#stationary-belt) | 9,676 / 10,000 | 15 | 14 | [Results and validation](Kk1a/simulations/20261107_10000/static/README.md) |
-| [Kk2i](Kk2i/README.md#stationary-belt) | 9,978 / 10,000 | 134 | 17 | [Results and validation](Kk2i/simulations/20261110_10000/static/README.md) |
-| [Kk4a](Kk4a/README.md#stationary-belt) | 9,995 / 10,000 | 242 | 12 | [Results and validation](Kk4a/simulations/20261110_10000/static/README.md) |
-| [Kl1i](Kl1i/README.md#stationary-belt) | 9,997 / 10,000 | 7 | 6 | [Results and validation](Kl1i/simulations/20261107_10000/static/README.md) |
-| [Kl2a](Kl2a/README.md#stationary-belt) | 9,989 / 10,000 | 79 | 16 | [Results and validation](Kl2a/simulations/20261110_10000/static/README.md) |
-| [Kl4i](Kl4i/README.md#stationary-belt) | 9,995 / 10,000 | 174 | 39 | [Results and validation](Kl4i/simulations/20261110_10000/static/README.md) |
-| [Qf1i](Qf1i/README.md#stationary-belt) | 9,943 / 10,000 | 10 | 6 | [Results and validation](Qf1i/simulations/20261107_10000/static/README.md) |
-| [Qf2a](Qf2a/README.md#stationary-belt) | 9,971 / 10,000 | 29 | 22 | [Results and validation](Qf2a/simulations/20261110_10000/static/README.md) |
-| [Qf4i](Qf4i/README.md#stationary-belt) | 9,994 / 10,000 | 29 | 29 | [Results and validation](Qf4i/simulations/20261110_10000/static/README.md) |
-| [Qk1a](Qk1a/README.md#stationary-belt) | 9,899 / 10,000 | 75 | 41 | [Results and validation](Qk1a/simulations/20261107_10000/static/README.md) |
-| [Qk2i](Qk2i/README.md#stationary-belt) | 9,977 / 10,000 | 46 | 34 | [Results and validation](Qk2i/simulations/20261110_10000/static/README.md) |
-| [Qk4a](Qk4a/README.md#stationary-belt) | 9,984 / 10,000 | 46 | 40 | [Results and validation](Qk4a/simulations/20261110_10000/static/README.md) |
-| [Ql1i](Ql1i/README.md#stationary-belt) | 9,995 / 10,000 | 7 | 6 | [Results and validation](Ql1i/simulations/20261107_10000/static/README.md) |
-| [Ql2a](Ql2a/README.md#stationary-belt) | 9,997 / 10,000 | 22 | 18 | [Results and validation](Ql2a/simulations/20261110_10000/static/README.md) |
-| [Ql4i](Ql4i/README.md#stationary-belt) | 9,997 / 10,000 | 40 | 26 | [Results and validation](Ql4i/simulations/20261110_10000/static/README.md) |
-| [Rf1a](Rf1a/README.md#stationary-belt) | 9,988 / 10,000 | 33 | 27 | [Results and validation](Rf1a/simulations/20261107_10000/static/README.md) |
-| [Rf2i](Rf2i/README.md#stationary-belt) | 9,989 / 10,000 | 26 | 17 | [Results and validation](Rf2i/simulations/20261110_10000/static/README.md) |
-| [Rf3a](Rf3a/README.md#stationary-belt) | 9,993 / 10,000 | 17 | 15 | [Results and validation](Rf3a/simulations/20261110_10000/static/README.md) |
-| [Rf4i](Rf4i/README.md#stationary-belt) | 9,995 / 10,000 | 26 | 25 | [Results and validation](Rf4i/simulations/20261110_10000/static/README.md) |
-| [Rk1a](Rk1a/README.md#stationary-belt) | 9,970 / 10,000 | 107 | 89 | [Results and validation](Rk1a/simulations/20261107_10000/static/README.md) |
-| [Rk2i](Rk2i/README.md#stationary-belt) | 9,985 / 10,000 | 24 | 18 | [Results and validation](Rk2i/simulations/20261110_10000/static/README.md) |
-| [Rk3a](Rk3a/README.md#stationary-belt) | 9,975 / 10,000 | 48 | 29 | [Results and validation](Rk3a/simulations/20261110_10000/static/README.md) |
-| [Rk4i](Rk4i/README.md#stationary-belt) | 9,965 / 10,000 | 63 | 43 | [Results and validation](Rk4i/simulations/20261110_10000/static/README.md) |
-| [Rl1a](Rl1a/README.md#stationary-belt) | 9,994 / 10,000 | 46 | 39 | [Results and validation](Rl1a/simulations/20261107_10000/static/README.md) |
-| [Rl2i](Rl2i/README.md#stationary-belt) | 9,995 / 10,000 | 27 | 12 | [Results and validation](Rl2i/simulations/20261110_10000/static/README.md) |
-| [Rl3a](Rl3a/README.md#stationary-belt) | 9,997 / 10,000 | 30 | 15 | [Results and validation](Rl3a/simulations/20261110_10000/static/README.md) |
-| [Rl4i](Rl4i/README.md#stationary-belt) | 9,999 / 10,000 | 29 | 24 | [Results and validation](Rl4i/simulations/20261110_10000/static/README.md) |
-
-## Catalogue grouping
-
-Each belt condition is processed independently from its saved trial outcomes. Pose recognition accounts for the recorded workpiece symmetry with a 5° tolerance and a 1° ambiguity margin. The seated tipping-barrier method uses directed absorption with a 0.5 mm equivalent lift threshold, a 60° whole-group diameter limit, and 0.1° path sampling. Kf2a, Kf4i and Kl4i use persistent seated-energy minima with a 60° local path limit. Kk2i, Kk4a and Kl2a use the [published rounded support-family rules](https://github.com/match-BiBaZu/BiBaZu_Stable_ComponentPoses/blob/e121b95f71fb07bf8fad76ed4091d9c3b5e1b3b1/README.md#current-rounded-support-family-refinement).
-
-Pose ranks follow individual incidence and group ranks follow combined incidence. Ties follow the source pose IDs. The denominator includes all 10,000 trials for each condition, and the results include groups below 1%. The case catalogue JSON records the original pose IDs, group memberships and run provenance. The adjacent evidence file records the grouping analysis. [Simulator and grouping code](https://github.com/match-BiBaZu/BiBaZu_PoseFindingDropSim)
+This selected setting reduces the rounded-part target incidences but changes some other pose frequencies and settlement rates. The [recorded selection and comparisons](ImpulseTest/selection/README.md) retain those differences. The confirmation uses the same seed cohort as the earlier 55% run and reproduces its outcomes; it is a repeatability check rather than an independent holdout sample.
 
 ## Simulator settings
 
-| Parameter | Shared 10,000-drop benchmark setting |
-| --- | --- |
-| Trials per workpiece and condition | 10,000 |
-| Random seed | 42 |
-| Worker processes per run | 24 |
-| Chute geometry | 45° transverse tilt, 0° longitudinal inclination, 500 mm configured length |
-| Initial orientation | Uniform random orientation in 3D |
-| Release height | 100 mm with 0 mm spread |
-| Lateral release offset | 0 mm with 0 mm spread |
-| Workpiece density | 1.15 g/cm³, uniform |
-| Moving belt | 100 ± 3 mm/s with 0.2 s between speed targets |
-| Stationary belt | 0 mm/s from release, with no speed variation |
-| Moving outcome | Virtual exit with the belt running. The final 0.5 s window checks contact support, orientation and transverse motion. |
-| Stationary outcome | At 10 s. The final 0.5 s window checks contact support, orientation and motion in all three axes. |
-| Separate post-exit observation | Moving series only. 0.2 s braking ramp, then 2 s with the belt stopped. |
-| Friction cone | Elliptic |
-| PE mesh belt sliding friction | 0.10 |
-| PTFE wall sliding friction | 0.05 |
-| Torsional and rolling friction parameters | 5 mm torsional, 0.1 mm rolling |
-| Contact time constant | 5 ms |
-| Contact damping ratio | 0.19 |
-| Integration time step | 1 ms |
-| Surface excitation | `weight_impulse` for the first 1 s |
-| Impulse magnitude | 49.05 mm/s equivalent free-body velocity change |
-| Mean impulse interval | 0.2 s |
-| Trial grouping and additional stability tests | Disabled in all 78 saved benchmark runs |
+The [simulator repository](https://github.com/match-BiBaZu/BiBaZu_PoseFindingDropSim) provides the implementation and the portable [100-drop moving validation configuration](https://github.com/match-BiBaZu/BiBaZu_PoseFindingDropSim/blob/main/configs/impulse39-100.json). The full recorded configurations accompany every source run. This table describes the displayed moving and stationary series.
 
-The belt and wall coefficients describe effective contact in the simulation. The PE/plastic example in the Habasit guide supports 0.10 as a nominal starting value for the belt. The archived configurations identify the geometry and full parameter set for each run. [Habasit engineering guide, p. 94](https://rodavigo.net/catalogos/HABASIT/Bandas%20modulares%20HABASITLINK/HABASIT%2004%20Gu%C3%ADa%20Ingenier%C3%ADa%20HabasitLINK.pdf#page=94) · [Original run plan](timing/20261107_10000/run_plan.json) · [Extension run plan](timing/20261110_10000/run_plan.json)
+| Parameter | Current moving catalogue | Retained stationary catalogue |
+| --- | --- | --- |
+| Workpieces / trials per workpiece | 39 / 100 | 39 / 10,000 |
+| Random seed / worker processes | 42 / 4 | 42 / 24 |
+| Chute geometry | 45° transverse tilt, 0° longitudinal inclination, 500 mm configured length | Same |
+| Initial orientation | Uniform random orientation in 3D | Same |
+| Release height / spread | 100 mm / 0 mm | Same |
+| Lateral release offset / spread | 0 mm / 0 mm | Same |
+| Workpiece density | 1.15 g/cm³, uniform | Same |
+| Belt operation | 100 ±3 mm/s, with 0.2 s between speed targets | 0 mm/s from release; variation disabled |
+| Primary observation | Virtual exit while the belt runs | 10 s stationary observation |
+| Final rest window | Existing 0.5 s moving settlement check: support, orientation and transverse motion | Existing final 0.5 s check, including position and filtered speed in all three axes |
+| Separate post-exit braking observation | Disabled | Not applicable |
+| Friction cone | Elliptic | Same |
+| PE mesh belt sliding friction | 0.10 | Same |
+| PTFE wall sliding friction | 0.05 | Same |
+| Torsional / rolling friction parameters | 5 mm / 0.1 mm | Same |
+| Contact time constant / damping ratio | 5 ms / 0.19 | Same |
+| Integration time step | 1 ms | Same |
+| Surface excitation | Native `weight_impulse`, longitudinal chute +X | Same impulse model |
+| Impulse magnitude | 26.9775 mm/s equivalent free-body velocity change, 55% of 49.05 mm/s | 49.05 mm/s equivalent free-body velocity change |
+| Excitation window | Entire transport (`roughness_active_duration_s = 0`) | First 1 s |
+| Mean impulse interval | 0.2 s | Same |
+| Contact selection | Existing loaded belt/wall contact selection | Same |
+| Grouping during drops / extra stability trials | Disabled / disabled | Disabled / disabled |
+| Catalogue pose recognition | Recorded symmetry, 5° tolerance, 1° ambiguity margin | Retained recorded recognition |
+| Catalogue group classification | Current automatic geometry-derived rounded support families, with seated tipping-barrier fallback | Original recorded grouping retained |
+| Seated tipping-barrier branch | 0.5 mm equivalent lift, 60° whole-group diameter, 0.1° path sampling | See each archived grouping record |
+| Rounded support-family branch | Axis and significant geometric support features; axial clocking excluded; no energy-lift barrier claimed | See each archived grouping record |
+| Pose / group numbering | P000 / G0 first, descending individual / combined incidence; deterministic source-ID ties | Existing condition-specific numbering |
 
-The original benchmark used a Beckhoff C6043 with an Intel Core i9-13900E, 32 GB RAM, and Windows 11 IoT Enterprise LTSC 24H2. The timing log records 24 logical CPUs, Python 3.12.13, MuJoCo 3.14.0, CoACD 1.0.14, NumPy 2.5.3, SciPy 1.18.1, trimesh 5.1.0, and `bibazu-chute-pose` 0.1.0. [Simulator repository](https://github.com/match-BiBaZu/BiBaZu_PoseFindingDropSim) · [Simulator revision](https://github.com/match-BiBaZu/BiBaZu_PoseFindingDropSim/commit/72b1ba08aa9b317804cd60e1e2ae6e636910f3fd)
+The friction values represent effective prototype contact. The PE/plastic example in the [Habasit engineering guide, p. 94](https://rodavigo.net/catalogos/HABASIT/Bandas%20modulares%20HABASITLINK/HABASIT%2004%20Gu%C3%ADa%20Ingenier%C3%ADa%20HabasitLINK.pdf#page=94) is the retained reference for the nominal belt coefficient. The recorded configurations identify the exact settings used, rather than treating a tabulated material coefficient as a measured fit.
 
-## Completed batches and timings
+## Workpieces
 
-Both batches used the same archived simulator settings, revision, and dependency fingerprint. Times below are the sums of the measured simulation-call wall times, rounded to the nearest second. They include geometry and symmetry preparation, worker startup, physics, and raw result writing; validation, compression, and publishing are excluded.
+Each linked workpiece page shows pose and group membership with 3D thumbnails. The pose/group columns below list individual classes followed by geometric groups. All percentages use every trial in the relevant series, including unsettled outcomes.
 
-| Batch | Workpieces | Runs | Drops | Simulation wall time | Records |
-| --- | ---: | ---: | ---: | --- | --- |
-| Original paper study (`20261107_10000`) | 12 | 24 | 240,000 | 12 h 46 min 42 s | [Plan](timing/20261107_10000/run_plan.json) · [Timings](timing/20261107_10000/run_timings.md) · [Validation](timing/20261107_10000/batch_validation.json) |
-| Remaining-workpiece extension (`20261110_10000`) | 27 | 54 | 540,000 | 42 h 30 min 01 s | [Plan](timing/20261110_10000/run_plan.json) · [Timings](timing/20261110_10000/status.json) · [Validation](timing/20261110_10000/batch_validation.json) |
-| **Total** | **39** | **78** | **780,000** | **55 h 16 min 43 s** | Both batches |
+| Workpiece | Moving settled / 100 | Moving poses / groups | Stationary settled / 10,000 | Stationary poses / groups | Recorded results |
+| --- | ---: | ---: | ---: | ---: | --- |
+| [Df1a](Df1a/README.md) | 100 | 5 / 5 | 9,975 | 13 / 10 | [Moving 100](ImpulseTest/Df1a/README.md) · [Static 10k](Df1a/simulations/20261107_10000/static/README.md) · [Old moving 10k](Df1a/simulations/20261107_10000/100mm_s/README.md) |
+| [Df2i](Df2i/README.md) | 100 | 6 / 6 | 9,998 | 16 / 12 | [Moving 100](ImpulseTest/Df2i/README.md) · [Static 10k](Df2i/simulations/20261110_10000/static/README.md) · [Old moving 10k](Df2i/simulations/20261110_10000/100mm_s/README.md) |
+| [Df4a](Df4a/README.md) | 99 | 12 / 12 | 9,998 | 20 / 20 | [Moving 100](ImpulseTest/Df4a/README.md) · [Static 10k](Df4a/simulations/20261110_10000/static/README.md) · [Old moving 10k](Df4a/simulations/20261110_10000/100mm_s/README.md) |
+| [Dk1i](Dk1i/README.md) | 100 | 8 / 6 | 10,000 | 32 / 21 | [Moving 100](ImpulseTest/Dk1i/README.md) · [Static 10k](Dk1i/simulations/20261107_10000/static/README.md) · [Old moving 10k](Dk1i/simulations/20261107_10000/100mm_s/README.md) |
+| [Dk2a](Dk2a/README.md) | 94 | 12 / 10 | 9,962 | 47 / 41 | [Moving 100](ImpulseTest/Dk2a/README.md) · [Static 10k](Dk2a/simulations/20261110_10000/static/README.md) · [Old moving 10k](Dk2a/simulations/20261110_10000/100mm_s/README.md) |
+| [Dk4i](Dk4i/README.md) | 98 | 23 / 17 | 9,995 | 53 / 39 | [Moving 100](ImpulseTest/Dk4i/README.md) · [Static 10k](Dk4i/simulations/20261110_10000/static/README.md) · [Old moving 10k](Dk4i/simulations/20261110_10000/100mm_s/README.md) |
+| [Dl1a](Dl1a/README.md) | 99 | 7 / 5 | 9,992 | 28 / 6 | [Moving 100](ImpulseTest/Dl1a/README.md) · [Static 10k](Dl1a/simulations/20261107_10000/static/README.md) · [Old moving 10k](Dl1a/simulations/20261107_10000/100mm_s/README.md) |
+| [Dl2i](Dl2i/README.md) | 100 | 7 / 4 | 10,000 | 13 / 9 | [Moving 100](ImpulseTest/Dl2i/README.md) · [Static 10k](Dl2i/simulations/20261110_10000/static/README.md) · [Old moving 10k](Dl2i/simulations/20261110_10000/100mm_s/README.md) |
+| [Dl4a](Dl4a/README.md) | 99 | 10 / 8 | 9,999 | 30 / 18 | [Moving 100](ImpulseTest/Dl4a/README.md) · [Static 10k](Dl4a/simulations/20261110_10000/static/README.md) · [Old moving 10k](Dl4a/simulations/20261110_10000/100mm_s/README.md) |
+| [Kf1i](Kf1i/README.md) | 6 | 2 / 2 | 10,000 | 9 / 6 | [Moving 100](ImpulseTest/Kf1i/README.md) · [Static 10k](Kf1i/simulations/20261107_10000/static/README.md) · [Old moving 10k](Kf1i/simulations/20261107_10000/100mm_s/README.md) |
+| [Kf2a](Kf2a/README.md) | 78 | 31 / 23 | 9,936 | 120 / 49 | [Moving 100](ImpulseTest/Kf2a/README.md) · [Static 10k](Kf2a/simulations/20261110_10000/static/README.md) · [Old moving 10k](Kf2a/simulations/20261110_10000/100mm_s/README.md) |
+| [Kf4i](Kf4i/README.md) | 52 | 23 / 17 | 8,982 | 209 / 19 | [Moving 100](ImpulseTest/Kf4i/README.md) · [Static 10k](Kf4i/simulations/20261110_10000/static/README.md) · [Old moving 10k](Kf4i/simulations/20261110_10000/100mm_s/README.md) |
+| [Kk1a](Kk1a/README.md) | 51 | 3 / 3 | 9,676 | 15 / 14 | [Moving 100](ImpulseTest/Kk1a/README.md) · [Static 10k](Kk1a/simulations/20261107_10000/static/README.md) · [Old moving 10k](Kk1a/simulations/20261107_10000/100mm_s/README.md) |
+| [Kk2i](Kk2i/README.md) | 72 | 24 / 24 | 9,978 | 134 / 17 | [Moving 100](ImpulseTest/Kk2i/README.md) · [Static 10k](Kk2i/simulations/20261110_10000/static/README.md) · [Old moving 10k](Kk2i/simulations/20261110_10000/100mm_s/README.md) |
+| [Kk4a](Kk4a/README.md) | 79 | 65 / 4 | 9,995 | 242 / 12 | [Moving 100](ImpulseTest/Kk4a/README.md) · [Static 10k](Kk4a/simulations/20261110_10000/static/README.md) · [Old moving 10k](Kk4a/simulations/20261110_10000/100mm_s/README.md) |
+| [Kl1i](Kl1i/README.md) | 94 | 3 / 3 | 9,997 | 7 / 6 | [Moving 100](ImpulseTest/Kl1i/README.md) · [Static 10k](Kl1i/simulations/20261107_10000/static/README.md) · [Old moving 10k](Kl1i/simulations/20261107_10000/100mm_s/README.md) |
+| [Kl2a](Kl2a/README.md) | 99 | 20 / 20 | 9,989 | 79 / 16 | [Moving 100](ImpulseTest/Kl2a/README.md) · [Static 10k](Kl2a/simulations/20261110_10000/static/README.md) · [Old moving 10k](Kl2a/simulations/20261110_10000/100mm_s/README.md) |
+| [Kl4i](Kl4i/README.md) | 94 | 15 / 15 | 9,995 | 174 / 39 | [Moving 100](ImpulseTest/Kl4i/README.md) · [Static 10k](Kl4i/simulations/20261110_10000/static/README.md) · [Old moving 10k](Kl4i/simulations/20261110_10000/100mm_s/README.md) |
+| [Qf1i](Qf1i/README.md) | 100 | 4 / 4 | 9,943 | 10 / 6 | [Moving 100](ImpulseTest/Qf1i/README.md) · [Static 10k](Qf1i/simulations/20261107_10000/static/README.md) · [Old moving 10k](Qf1i/simulations/20261107_10000/100mm_s/README.md) |
+| [Qf2a](Qf2a/README.md) | 100 | 10 / 10 | 9,971 | 29 / 22 | [Moving 100](ImpulseTest/Qf2a/README.md) · [Static 10k](Qf2a/simulations/20261110_10000/static/README.md) · [Old moving 10k](Qf2a/simulations/20261110_10000/100mm_s/README.md) |
+| [Qf4i](Qf4i/README.md) | 100 | 16 / 16 | 9,994 | 29 / 29 | [Moving 100](ImpulseTest/Qf4i/README.md) · [Static 10k](Qf4i/simulations/20261110_10000/static/README.md) · [Old moving 10k](Qf4i/simulations/20261110_10000/100mm_s/README.md) |
+| [Qk1a](Qk1a/README.md) | 65 | 11 / 6 | 9,899 | 75 / 41 | [Moving 100](ImpulseTest/Qk1a/README.md) · [Static 10k](Qk1a/simulations/20261107_10000/static/README.md) · [Old moving 10k](Qk1a/simulations/20261107_10000/100mm_s/README.md) |
+| [Qk2i](Qk2i/README.md) | 99 | 15 / 15 | 9,977 | 46 / 34 | [Moving 100](ImpulseTest/Qk2i/README.md) · [Static 10k](Qk2i/simulations/20261110_10000/static/README.md) · [Old moving 10k](Qk2i/simulations/20261110_10000/100mm_s/README.md) |
+| [Qk4a](Qk4a/README.md) | 100 | 21 / 21 | 9,984 | 46 / 40 | [Moving 100](ImpulseTest/Qk4a/README.md) · [Static 10k](Qk4a/simulations/20261110_10000/static/README.md) · [Old moving 10k](Qk4a/simulations/20261110_10000/100mm_s/README.md) |
+| [Ql1i](Ql1i/README.md) | 100 | 5 / 5 | 9,995 | 7 / 6 | [Moving 100](ImpulseTest/Ql1i/README.md) · [Static 10k](Ql1i/simulations/20261107_10000/static/README.md) · [Old moving 10k](Ql1i/simulations/20261107_10000/100mm_s/README.md) |
+| [Ql2a](Ql2a/README.md) | 99 | 8 / 8 | 9,997 | 22 / 18 | [Moving 100](ImpulseTest/Ql2a/README.md) · [Static 10k](Ql2a/simulations/20261110_10000/static/README.md) · [Old moving 10k](Ql2a/simulations/20261110_10000/100mm_s/README.md) |
+| [Ql4i](Ql4i/README.md) | 100 | 11 / 11 | 9,997 | 40 / 26 | [Moving 100](ImpulseTest/Ql4i/README.md) · [Static 10k](Ql4i/simulations/20261110_10000/static/README.md) · [Old moving 10k](Ql4i/simulations/20261110_10000/100mm_s/README.md) |
+| [Rf1a](Rf1a/README.md) | 100 | 16 / 14 | 9,988 | 33 / 27 | [Moving 100](ImpulseTest/Rf1a/README.md) · [Static 10k](Rf1a/simulations/20261107_10000/static/README.md) · [Old moving 10k](Rf1a/simulations/20261107_10000/100mm_s/README.md) |
+| [Rf2i](Rf2i/README.md) | 100 | 10 / 10 | 9,989 | 26 / 17 | [Moving 100](ImpulseTest/Rf2i/README.md) · [Static 10k](Rf2i/simulations/20261110_10000/static/README.md) · [Old moving 10k](Rf2i/simulations/20261110_10000/100mm_s/README.md) |
+| [Rf3a](Rf3a/README.md) | 100 | 8 / 8 | 9,993 | 17 / 15 | [Moving 100](ImpulseTest/Rf3a/README.md) · [Static 10k](Rf3a/simulations/20261110_10000/static/README.md) · [Old moving 10k](Rf3a/simulations/20261110_10000/100mm_s/README.md) |
+| [Rf4i](Rf4i/README.md) | 100 | 16 / 16 | 9,995 | 26 / 25 | [Moving 100](ImpulseTest/Rf4i/README.md) · [Static 10k](Rf4i/simulations/20261110_10000/static/README.md) · [Old moving 10k](Rf4i/simulations/20261110_10000/100mm_s/README.md) |
+| [Rk1a](Rk1a/README.md) | 97 | 22 / 22 | 9,970 | 107 / 89 | [Moving 100](ImpulseTest/Rk1a/README.md) · [Static 10k](Rk1a/simulations/20261107_10000/static/README.md) · [Old moving 10k](Rk1a/simulations/20261107_10000/100mm_s/README.md) |
+| [Rk2i](Rk2i/README.md) | 100 | 12 / 12 | 9,985 | 24 / 18 | [Moving 100](ImpulseTest/Rk2i/README.md) · [Static 10k](Rk2i/simulations/20261110_10000/static/README.md) · [Old moving 10k](Rk2i/simulations/20261110_10000/100mm_s/README.md) |
+| [Rk3a](Rk3a/README.md) | 96 | 15 / 12 | 9,975 | 48 / 29 | [Moving 100](ImpulseTest/Rk3a/README.md) · [Static 10k](Rk3a/simulations/20261110_10000/static/README.md) · [Old moving 10k](Rk3a/simulations/20261110_10000/100mm_s/README.md) |
+| [Rk4i](Rk4i/README.md) | 100 | 19 / 19 | 9,965 | 63 / 43 | [Moving 100](ImpulseTest/Rk4i/README.md) · [Static 10k](Rk4i/simulations/20261110_10000/static/README.md) · [Old moving 10k](Rk4i/simulations/20261110_10000/100mm_s/README.md) |
+| [Rl1a](Rl1a/README.md) | 95 | 5 / 5 | 9,994 | 46 / 39 | [Moving 100](ImpulseTest/Rl1a/README.md) · [Static 10k](Rl1a/simulations/20261107_10000/static/README.md) · [Old moving 10k](Rl1a/simulations/20261107_10000/100mm_s/README.md) |
+| [Rl2i](Rl2i/README.md) | 99 | 9 / 9 | 9,995 | 27 / 12 | [Moving 100](ImpulseTest/Rl2i/README.md) · [Static 10k](Rl2i/simulations/20261110_10000/static/README.md) · [Old moving 10k](Rl2i/simulations/20261110_10000/100mm_s/README.md) |
+| [Rl3a](Rl3a/README.md) | 100 | 9 / 9 | 9,997 | 30 / 15 | [Moving 100](ImpulseTest/Rl3a/README.md) · [Static 10k](Rl3a/simulations/20261110_10000/static/README.md) · [Old moving 10k](Rl3a/simulations/20261110_10000/100mm_s/README.md) |
+| [Rl4i](Rl4i/README.md) | 100 | 9 / 9 | 9,999 | 29 / 24 | [Moving 100](ImpulseTest/Rl4i/README.md) · [Static 10k](Rl4i/simulations/20261110_10000/static/README.md) · [Old moving 10k](Rl4i/simulations/20261110_10000/100mm_s/README.md) |
+
+[Machine-readable active catalogue index](main_catalogue_index.json).
+
+**Df1a model versions:** the active moving list uses the updated [STL](Df1a/Df1a.stl). Its retained static and old moving results use the [archived benchmark STL](models/benchmark_10000/Df1a.stl). The legacy STEP and pose registry remain historical inputs and are identified on the workpiece page.
+
+## Catalogue grouping
+
+The simulator classifies saved individual orientations before the catalogue is displayed. Every source pose, measured quaternion, trial membership and outcome count is retained. The current automatic procedure identifies rounded geometry from its main geometric features and uses axis/support-family equivalence without treating axial clocking as a different support pose. Other geometry uses directed seated tipping-barrier absorption with the recorded 0.5 mm / 60° / 0.1° settings. Each new catalogue stores the actual model name and its grouping evidence; the energy barrier is not asserted for the rounded support-family branch.
+
+Individual pose IDs rank individual incidence, and group IDs rank summed member incidence. Neither ranking is a disturbance-retention or physical stability score. Low-incidence classes remain visible. Groups were calculated from the saved 100-drop results, with no new drop or disturbance trials for this publication. The stationary catalogues retain their original group assignments.
+
+## Software, hardware and timings
+
+The moving source runs used simulator revision [`58e4b5e`](https://github.com/match-BiBaZu/BiBaZu_PoseFindingDropSim/commit/58e4b5ee54b564be6450cc51d1443f7f0a409d56), MuJoCo 3.14.0, CoACD 1.0.14, NumPy 2.5.3, SciPy 1.18.1, trimesh 5.1.0 and `bibazu-chute-pose` 0.1.0. The local 39-part confirmation recorded **13 min 06 s** from batch start to completion with four workers; its per-run timers sum to **12 min 52 s**. The [execution record](ImpulseTest/provenance/run_index.json) preserves the timestamps and per-workpiece timings. The latter exclude outer reference preparation and diagnostic comparisons.
+
+The archived 10,000-drop benchmark used a **Beckhoff C6043**, **Intel Core i9-13900E**, **32 GB RAM**, and **Windows 11 IoT Enterprise LTSC 24H2**, with Python 3.12.13 and 24 recorded logical CPUs. Its original 12-workpiece batch comprises 240,000 trials and measured **12 h 46 min 42 s** of simulation-call wall time; the 27-workpiece extension comprises 540,000 trials and measured **42 h 30 min 01 s**. The combined archived benchmark is 780,000 trials and **55 h 16 min 43 s**. These archived call timings include geometry/symmetry preparation, worker startup, physics and result writing, with separate moving-run braking observations; validation, compression and publication are excluded. [Original timing records](timing/20261107_10000/run_timings.md) · [Extension timing records](timing/20261110_10000/status.json).
 
 ## Run files
 
-Each condition folder contains a lossless `simulation_results.tar.xz` archive and the following records:
+The current moving result folders contain the native configuration, manifest, summary, original CSV/JSONL trials, impulse histories and motion traces. The active catalogue adds complete source-pose records, frequency numbering, group memberships, grouping evidence, PNG previews and SHA256 checksums. The [verification record](ImpulseTest/provenance/verification.json) reconciles all 3,900 trials. Source outcomes and archived configuration bytes have not been rewritten for this catalogue update.
 
-| File | Contents |
-| --- | --- |
-| `summary.json` | Compact outcome counts; the full per-trial frequency summary is inside the archive. |
-| `config.json` | Run settings with a relative path to the workpiece STL. |
-| `manifest.json` | Simulator revision, dependency versions, geometry hashes, and model details. |
-| `execution.json` | Original configuration, settings signature, simulation wall time, and reference comparison. |
-| `validation.json` | Checks of trial counts and IDs, deterministic seeds, outcomes, and finite normalized orientations. |
-| `archive_contents.sha256.json` | SHA-256 checksums of every original file inside the archive. |
-| `files.sha256.json` | SHA-256 checksums of the published files, including the archive and README. |
-
-The archive preserves the CSV/JSONL trial records, individual settled orientations, roughness events, original configuration, full summary, and post-braking observations where recorded. With grouping disabled, each settled trial keeps its own orientation and trial ID; frequency rows represent individual trials rather than grouped pose classes. Incidence uses all completed trials as the denominator, including unsettled outcomes.
-
-Extract an archive with:
-
-```powershell
-python -m tarfile -e simulation_results.tar.xz extracted
-```
+Historical condition folders retain their lossless `simulation_results.tar.xz`, configuration, manifest, execution/validation records and checksums. The archives preserve raw trial records, orientations, roughness events and post-braking observations where recorded. Extract them with `python -m tarfile -e simulation_results.tar.xz extracted`.
 
 ## Archive
 
-[Archived runs, pilot validation, and superseded catalogues](https://github.com/match-BiBaZu/BiBaZu_Stable_ComponentPoses/tree/e121b95f71fb07bf8fad76ed4091d9c3b5e1b3b1).
+[Previous main catalogue snapshot](https://github.com/match-BiBaZu/BiBaZu_Stable_ComponentPoses/tree/b045887db591ff969b182d4a4ab1e9e14f11ab30) · [Previous ImpulseTest output snapshot](ImpulseTest/archive/README.md) · [Earlier runs and superseded catalogues](https://github.com/match-BiBaZu/BiBaZu_Stable_ComponentPoses/tree/e121b95f71fb07bf8fad76ed4091d9c3b5e1b3b1).

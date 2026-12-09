@@ -1,0 +1,289 @@
+{
+  "schema_version": 1,
+  "workpiece": "Kf1i",
+  "condition": "moving",
+  "total_trials": 100,
+  "completed_trials": 100,
+  "settled_trials": 6,
+  "unsettled_trials": 94,
+  "status_counts": {
+    "unsettled": 94,
+    "settled": 6
+  },
+  "geometry": {
+    "source_model_name": "Kf1i.STL",
+    "stl_sha256": "e87f5f88d802f8a85a2dee6c85f5306b1dd690860ddf9bb587ec1561e0e4097a",
+    "center_mass_source_mm": [
+      40.00055248762783,
+      39.9999989145617,
+      3.8333523463682333
+    ]
+  },
+  "recognition": {
+    "quaternion_order": "xyzw",
+    "rotation": "part_to_chute",
+    "symmetry_available": true,
+    "symmetry_symbol": "Cinf",
+    "symmetry_quaternions_xyzw": [
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "continuous_axis_part": [
+      -1.6066156482937966e-06,
+      6.935608753977363e-10,
+      0.9999999999987095
+    ],
+    "tolerance_deg": 5.0,
+    "ambiguity_margin_deg": 1.0,
+    "symmetry_composition": "q_part_to_chute * q_symmetry_part"
+  },
+  "model": "geometry-rounded-support-families-v1",
+  "source": {
+    "result_commit": "1cb9d2f652430f8ee38bc7e6edc9c016ed70208c",
+    "result_path": "ImpulseTest/Kf1i",
+    "simulator_revision": "58e4b5ee54b564be6450cc51d1443f7f0a409d56",
+    "grouping_source_base_revision": "58e4b5ee54b564be6450cc51d1443f7f0a409d56",
+    "grouping_modules_sha256": {
+      "grouping.py": "8f4fd784599af1c30419cfb329435e9aef1d6578529b1405ed8b8ce0cc6025fc",
+      "rounded_grouping.py": "28691cffbeb3cc1d061be2b1473ccf3c5eb5f26b64707bfb3ebac202b8227af2",
+      "round_geometry.py": "742e9df8b3e37b84cc1cebcecb614ef0f3fac28902195b00b0e1ad372b25da4c",
+      "pose_matching.py": "148565c16bac921df0277bc1c4903cb740a7b4c85f297397dbbd8c4b3af9f866",
+      "contact_families.py": "b0d620f5d61b9378068fc927c5348b53d93d3884beb858b6fa3b171e7d6e1ae2",
+      "physics.py": "d7af8d040b3b6cd6a97d232094f5cb7b20aff9887e483fa63407e1b82e9450ec"
+    },
+    "builder_sha256": "9decc4a1340d809640ed7e1dcf847a4ad74ba795951b0af97820a648cc885a6f",
+    "mesh_path": "Kf1i/Kf1i.stl",
+    "mesh_sha256": "e87f5f88d802f8a85a2dee6c85f5306b1dd690860ddf9bb587ec1561e0e4097a",
+    "raw_trials_path": "ImpulseTest/Kf1i/raw/trials.jsonl.gz",
+    "raw_trials_sha256": "29ed1e74521ce5062f5efad2ec042e8cb3f5472688dd260bbc20ad05e3306650",
+    "source_poses_sha256": "a8923b815cea6cd0c7e8ad662149b24b967246917b742e64f0fdb6e155148a9d",
+    "config_sha256": "0dd6d8e80cd0fca5a7847d7aef8400a0a5a60948f523aae48ac0071e5856b5f2",
+    "manifest_sha256": "120973d4180e6464eeb8790e70b10f0dd4cc014c5174dd82f7afacd293997f2a"
+  },
+  "settings": {
+    "recognition": {
+      "quaternion_order": "xyzw",
+      "rotation": "part_to_chute",
+      "symmetry_available": true,
+      "symmetry_symbol": "Cinf",
+      "symmetry_quaternions_xyzw": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "continuous_axis_part": [
+        -1.6066156482937966e-06,
+        6.935608753977363e-10,
+        0.9999999999987095
+      ],
+      "tolerance_deg": 5.0,
+      "ambiguity_margin_deg": 1.0,
+      "symmetry_composition": "q_part_to_chute * q_symmetry_part"
+    },
+    "grouping": {
+      "barrier_mm": 0.5,
+      "max_angle_deg": 60,
+      "step_deg": 0.1
+    },
+    "grouping_selection": "auto: geometry-derived rounded support families or seated tipping basins",
+    "transverse_angle_deg": 45.0,
+    "longitudinal_angle_deg": 0.0,
+    "frequency_cutoff_applied": false,
+    "disturbance_assessment_performed": false,
+    "observation": "transport_exit",
+    "energy_barrier_applied": false
+  },
+  "source_drop_group_poses": false,
+  "grouping_postprocessing": true,
+  "additional_drop_trials": 0,
+  "additional_disturbance_trials": 0,
+  "groups": [
+    {
+      "id": "G0",
+      "rank": 1,
+      "count": 5,
+      "incidence_percent": 5.0,
+      "members": [
+        "Kf1i_0001"
+      ]
+    },
+    {
+      "id": "G1",
+      "rank": 2,
+      "count": 1,
+      "incidence_percent": 1.0,
+      "members": [
+        "Kf1i_0002"
+      ]
+    }
+  ],
+  "poses": [
+    {
+      "id": "Kf1i_0001",
+      "quaternion_xyzw": [
+        -2.6741871334834414e-05,
+        4.483285126657966e-06,
+        -0.254951511007397,
+        -0.9669538387636805
+      ],
+      "position_com_chute_mm": [
+        459.5598375338011,
+        39.982886869356875,
+        3.8307480958631617
+      ],
+      "reference_quaternions_xyzw": [
+        [
+          -4.770583997160127e-05,
+          3.6271295269507675e-06,
+          -0.6571431687523984,
+          0.7537657815747898
+        ],
+        [
+          -2.6741871334834414e-05,
+          4.483285126657966e-06,
+          -0.254951511007397,
+          -0.9669538387636805
+        ],
+        [
+          -1.2183935366172351e-06,
+          1.2128275582168337e-06,
+          0.6860925521803011,
+          -0.7275142677911998
+        ],
+        [
+          1.6001189856007514e-05,
+          7.041017369757707e-06,
+          -0.9118285143221587,
+          -0.4105712607616747
+        ],
+        [
+          4.705784650232969e-05,
+          -4.573766474558205e-06,
+          -0.8229796880017324,
+          0.5680707974374418
+        ]
+      ],
+      "representative_trial": 21,
+      "count": 5,
+      "trial_ids": [
+        21,
+        37,
+        39,
+        42,
+        69
+      ],
+      "source_trial": 21,
+      "display_pose_id": 0,
+      "label": "P000",
+      "incidence_percent": 5.0,
+      "denominator": 100,
+      "ci95_percent": [
+        2.154367915436796,
+        11.175046923191912
+      ],
+      "transform_chute_from_source_mm": [
+        [
+          0.8699994540298908,
+          -0.49305268477418934,
+          4.965501480974794e-06,
+          444.4814665299435
+        ],
+        [
+          0.4930526842946236,
+          0.869999452639835,
+          -5.400235092052201e-05,
+          -14.539263059160078
+        ],
+        [
+          2.230602053495093e-05,
+          4.9430269651248256e-05,
+          0.9999999985295451,
+          -0.005473708745894701
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "image": "images/P000_Kf1i_0001.png",
+      "image_sha256": "faafb9bdc440b4413dc09a78837ae02c5f68b5f188fc60957218ffa896395199",
+      "rank": 1,
+      "group_id": "G0"
+    },
+    {
+      "id": "Kf1i_0002",
+      "quaternion_xyzw": [
+        0.5843947036309078,
+        0.8114695498446508,
+        -1.6460878624613429e-06,
+        6.352443954332765e-06
+      ],
+      "position_com_chute_mm": [
+        460.43866156858934,
+        39.979088360312716,
+        6.167305229439828
+      ],
+      "reference_quaternions_xyzw": [
+        [
+          0.5843947036309078,
+          0.8114695498446508,
+          -1.6460878624613429e-06,
+          6.352443954332765e-06
+        ]
+      ],
+      "representative_trial": 97,
+      "count": 1,
+      "trial_ids": [
+        97
+      ],
+      "source_trial": 97,
+      "display_pose_id": 1,
+      "label": "P001",
+      "incidence_percent": 1.0,
+      "denominator": 100,
+      "ci95_percent": [
+        0.17674320641406505,
+        5.4486196178705315
+      ],
+      "transform_chute_from_source_mm": [
+        [
+          -0.3169656606555797,
+          0.9484370141948552,
+          8.385699615004503e-06,
+          435.17995143075285
+        ],
+        [
+          0.9484370141530284,
+          0.31696566073086757,
+          -1.0096169557560995e-05,
+          -10.637503588537292
+        ],
+        [
+          -1.2233559729138626e-05,
+          4.753168850535998e-06,
+          -0.9999999999138738,
+          10.000956797877102
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "image": "images/P001_Kf1i_0002.png",
+      "image_sha256": "2d037a152dcc5d86a7f4aa5d38924817be005413e203bc357407bbb1cc917328",
+      "rank": 2,
+      "group_id": "G1"
+    }
+  ]
+}

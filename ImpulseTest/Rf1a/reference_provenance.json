@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "workpiece": "Rf1a",
+  "phase": "moving",
+  "catalog_path": "C:\\Users\\Shieff\\Documents\\Codex\\2026-11-06\\cou\\outputs\\impulse-test-39-confirmation-20261208\\references\\Rf1a\\poses.json",
+  "catalog_sha256": "f5528621fb5f18bdfa895f944ee6777318ae786266c688bc5b4514a353057726",
+  "mesh_path": "C:\\Users\\Shieff\\Documents\\DropSim\\src\\dashas_drop_sim\\assets\\catalog\\Rf1a.STL",
+  "mesh_sha256": "130bda10a9a24b2a8f263fb49c875733e7d544ed293922498c5c415fd3dfea39",
+  "recognition": {
+    "ambiguity_margin_deg": 1.0,
+    "continuous_axis_part": null,
+    "quaternion_order": "xyzw",
+    "rotation": "part_to_chute",
+    "symmetry_available": true,
+    "symmetry_composition": "q_part_to_chute * q_symmetry_part",
+    "symmetry_quaternions_xyzw": [
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        -5.915498790490512e-10,
+        9.305700654493877e-11,
+        1.0,
+        -6.123233995736766e-17
+      ]
+    ],
+    "symmetry_symbol": "C2",
+    "tolerance_deg": 5.0
+  },
+  "pose_display_ids": {
+    "Rf1a_0009": 0,
+    "Rf1a_0017": 1,
+    "Rf1a_0004": 2,
+    "Rf1a_0016": 3,
+    "Rf1a_0022": 4,
+    "Rf1a_0023": 5,
+    "Rf1a_0018": 6,
+    "Rf1a_0021": 7,
+    "Rf1a_0001": 8,
+    "Rf1a_0020": 9,
+    "Rf1a_0005": 10,
+    "Rf1a_0008": 11,
+    "Rf1a_0003": 12,
+    "Rf1a_0012": 13,
+    "Rf1a_0013": 14,
+    "Rf1a_0002": 15,
+    "Rf1a_0015": 16,
+    "Rf1a_0019": 17,
+    "Rf1a_0010": 18,
+    "Rf1a_0006": 19,
+    "Rf1a_0007": 20,
+    "Rf1a_0011": 21,
+    "Rf1a_0014": 22
+  },
+  "reference_kind": "prior_fixed_100_drop_study_references",
+  "source_path": "C:\\Users\\Shieff\\Documents\\Codex\\2026-11-06\\cou\\outputs\\disturbance-tuning-20261207\\references\\Rf1a\\poses.json",
+  "source_hashes": {
+    "prior_reference_metadata": "13d9726ff8394a6f8758c16d499333981e143d3cf780d436c1465c615f3a3bf6",
+    "prior_observed_catalogue": "f5528621fb5f18bdfa895f944ee6777318ae786266c688bc5b4514a353057726"
+  },
+  "published_repository": "match-BiBaZu/BiBaZu_Stable_ComponentPoses",
+  "published_revision": "b045887db591ff969b182d4a4ab1e9e14f11ab30",
+  "baseline": {
+    "kind": "paired_100_drop_original_baseline",
+    "sample_size": 100,
+    "paired": true,
+    "folder": "C:\\Users\\Shieff\\Documents\\Codex\\2026-11-06\\cou\\outputs\\impulse-test-39-confirmation-20261208\\references\\Rf1a\\baseline",
+    "source_path": "C:\\Users\\Shieff\\Documents\\Codex\\2026-11-06\\cou\\outputs\\disturbance-tuning-20261207\\runs\\Rf1a\\baseline_1s",
+    "files_sha256": {
+      "trials.jsonl": "01f5573596a3cee1a1217ed0a2d9837d511d61294c48b8ecebf0d1e717c9ea25",
+      "trials.csv": "9f7a270845ea4494220f36f17608601e3019e42bc55c78995831260c747c4a98",
+      "config.json": "5be4110b7132c40afb9e08a027c3a92f0d7cbc8b1954c041b1c189105a0b29ee",
+      "manifest.json": "4d43748008d0fa8d03c6434f2195a1b11d385c679b4c716b1d369f6ea870a205",
+      "summary.json": "6bee8da776bebb8d4127610419431a25336f424b0abfd631fb80621cac26ebc9"
+    },
+    "config_path": "C:\\Users\\Shieff\\Documents\\Codex\\2026-11-06\\cou\\outputs\\impulse-test-39-confirmation-20261208\\references\\Rf1a\\baseline\\config.json",
+    "manifest_path": "C:\\Users\\Shieff\\Documents\\Codex\\2026-11-06\\cou\\outputs\\impulse-test-39-confirmation-20261208\\references\\Rf1a\\baseline\\manifest.json",
+    "summary_path": "C:\\Users\\Shieff\\Documents\\Codex\\2026-11-06\\cou\\outputs\\impulse-test-39-confirmation-20261208\\references\\Rf1a\\baseline\\summary.json",
+    "trials_path": "C:\\Users\\Shieff\\Documents\\Codex\\2026-11-06\\cou\\outputs\\impulse-test-39-confirmation-20261208\\references\\Rf1a\\baseline\\trials.jsonl",
+    "settled_trials": 100,
+    "status_counts": {
+      "settled": 100
+    },
+    "recorded_physical_settings_match": true,
+    "physical_setting_differences": {},
+    "separate_post_exit_observation": false,
+    "raw_simulator_revision": null,
+    "comparison_note": "Paired 100-drop baseline uses the same trial IDs/seeds and matching mesh; compare releases and belt schedules in the raw audit."
+  },
+  "note": "Prior fixed study labels are preserved; updated Df1a uses its compatible updated-mesh reference. No ranking is recomputed."
+}
