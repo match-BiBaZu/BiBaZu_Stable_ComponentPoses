@@ -1,0 +1,18 @@
+{
+  "workpiece": "Dl1a",
+  "trials": 10000,
+  "status_counts": {
+    "settled": 9922,
+    "unsettled": 78
+  },
+  "settled": 9922,
+  "published_first_100_comparison": {
+    "cohort_trials": 100,
+    "matching_status": 100,
+    "matching_final_orientation": 100,
+    "matching_catalogue_pose": 100
+  },
+  "simulation_seconds": 2110.66,
+  "archive_sha256": "da866959513a5a6e52aa3b36dfc7afc8db90006995a614941a53b3fd6d90f215",
+  "archive_bytes": 104765280
+}
