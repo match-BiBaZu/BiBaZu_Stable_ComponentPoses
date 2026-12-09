@@ -1,0 +1,18 @@
+{
+  "workpiece": "Rf1a",
+  "trials": 10000,
+  "status_counts": {
+    "settled": 9960,
+    "unsettled": 40
+  },
+  "settled": 9960,
+  "published_first_100_comparison": {
+    "cohort_trials": 100,
+    "matching_status": 100,
+    "matching_final_orientation": 100,
+    "matching_catalogue_pose": 100
+  },
+  "simulation_seconds": 790.62,
+  "archive_sha256": "a5d02d523fcbb01187ab39d2556367be1945cf760f4095026043b531a131b715",
+  "archive_bytes": 107481716
+}
