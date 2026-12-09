@@ -1,0 +1,18 @@
+{
+  "workpiece": "Kf2a",
+  "trials": 10000,
+  "status_counts": {
+    "settled": 7269,
+    "unsettled": 2731
+  },
+  "settled": 7269,
+  "published_first_100_comparison": {
+    "cohort_trials": 100,
+    "matching_status": 100,
+    "matching_final_orientation": 100,
+    "matching_catalogue_pose": 100
+  },
+  "simulation_seconds": 5540.55,
+  "archive_sha256": "529077bbbd394884377ed5f5d7f1953336cd00353fdf87c899868bc100611df8",
+  "archive_bytes": 101880388
+}
