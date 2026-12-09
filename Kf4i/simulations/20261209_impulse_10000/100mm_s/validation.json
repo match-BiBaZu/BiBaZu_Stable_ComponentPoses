@@ -1,0 +1,19 @@
+{
+  "workpiece": "Kf4i",
+  "trials": 10000,
+  "status_counts": {
+    "settled": 5714,
+    "unsettled": 4285,
+    "stalled": 1
+  },
+  "settled": 5714,
+  "published_first_100_comparison": {
+    "cohort_trials": 100,
+    "matching_status": 100,
+    "matching_final_orientation": 100,
+    "matching_catalogue_pose": 100
+  },
+  "simulation_seconds": 3143.14,
+  "archive_sha256": "529d1f05587700eb7200cdb5e266e2d30fb1fb04a4ca4f734adaa90a8101f177",
+  "archive_bytes": 103422692
+}
