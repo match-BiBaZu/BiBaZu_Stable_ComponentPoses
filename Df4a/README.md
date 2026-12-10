@@ -28,7 +28,7 @@ Each condition has its own pose ranks (`P000` first) and group IDs (`G0` first),
 | P013<br><code>Df4a_0014</code> | G13 | [<img src="catalogue/impulse_10000/moving/images/P013_Df4a_0014.png" width="180" alt="P013">](catalogue/impulse_10000/moving/images/P013_Df4a_0014.png) | 1 | 0.01% | 1 | 0.01% |
 | P014<br><code>Df4a_0015</code> | G14 | [<img src="catalogue/impulse_10000/moving/images/P014_Df4a_0015.png" width="180" alt="P014">](catalogue/impulse_10000/moving/images/P014_Df4a_0015.png) | 1 | 0.01% | 1 | 0.01% |
 
-[Active moving catalogue](catalogue/impulse_10000/moving/README.md) · [Verified 10,000-drop run](simulations/20261209_impulse_10000/100mm_s/README.md) · [Previous 100-drop run](../ImpulseTest/Df4a/README.md)
+[Active moving catalogue](catalogue/impulse_10000/moving/README.md) · [Verified 10,000-drop run](simulations/20261209_impulse_10000/100mm_s/README.md) · [Previous 100-drop run](https://github.com/match-BiBaZu/BiBaZu_Stable_ComponentPoses/blob/09b8ba302330c297faa02d8be8b73246a5328377/Df4a/README.md)
 
 [Previous 10,000-drop moving catalogue](catalogue/grouped_10000/moving/catalogue.json) · [Previous moving pose page](https://github.com/match-BiBaZu/BiBaZu_Stable_ComponentPoses/blob/b045887db591ff969b182d4a4ab1e9e14f11ab30/Df4a/README.md#moving-belt) · [Original moving source run](simulations/20261110_10000/100mm_s/README.md)
 
@@ -63,7 +63,7 @@ Outcomes from the archived run: settled stationary 9,998, unsettled stationary 2
 
 ## Data and source runs
 
-- **Current moving belt (100 drops)** · [Catalogue JSON](catalogue/impulse_100/moving/catalogue.json) · [Grouping evidence](catalogue/impulse_100/moving/grouping-evidence.json) · [Checksums](catalogue/impulse_100/moving/files.sha256.json) · [Source results](../ImpulseTest/Df4a/README.md) · [Raw trials](../ImpulseTest/Df4a/raw/trials.jsonl.gz)
+- **Current moving belt (100 drops)** · [Catalogue JSON](catalogue/impulse_100/moving/catalogue.json) · [Grouping evidence](catalogue/impulse_100/moving/grouping-evidence.json) · [Checksums](catalogue/impulse_100/moving/files.sha256.json) · [Source results](https://github.com/match-BiBaZu/BiBaZu_Stable_ComponentPoses/blob/09b8ba302330c297faa02d8be8b73246a5328377/Df4a/README.md) · [Raw trials](https://github.com/match-BiBaZu/BiBaZu_Stable_ComponentPoses/blob/09b8ba302330c297faa02d8be8b73246a5328377/Df4a/raw/trials.jsonl.gz)
 - **Stationary belt (10,000 drops, unchanged)** · [Catalogue JSON](catalogue/grouped_10000/stationary/catalogue.json) · [Grouping evidence](catalogue/grouped_10000/stationary/grouping-evidence.json) · [Checksums](catalogue/grouped_10000/stationary/files.sha256.json) · [Source run](simulations/20261110_10000/static/README.md) · [Raw run archive](simulations/20261110_10000/static/simulation_results.tar.xz)
 - **Archived moving belt (10,000 drops)** · [Catalogue JSON](catalogue/grouped_10000/moving/catalogue.json) · [Grouping evidence](catalogue/grouped_10000/moving/grouping-evidence.json) · [Checksums](catalogue/grouped_10000/moving/files.sha256.json) · [Source run](simulations/20261110_10000/100mm_s/README.md) · [Raw run archive](simulations/20261110_10000/100mm_s/simulation_results.tar.xz)
 - [Original physical-reference group annotations](https://github.com/match-BiBaZu/BiBaZu_Stable_ComponentPoses/blob/0cc7a4a95c9fd472c379700ffded127e32022233/Df4a/README.md#geometric-pose-groups-from-the-10000-drop-paper-runs)

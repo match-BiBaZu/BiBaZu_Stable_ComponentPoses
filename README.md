@@ -6,7 +6,7 @@ The current moving-belt catalogue covers **39 workpieces with 10,000 drops each*
 
 [Workpieces](#workpieces) · [Simulator settings](#simulator-settings) · [Grouping](#catalogue-grouping) · [Run validation](timing/20261209_impulse_10000/batch_validation.json) · [Archive](#archive)
 
-The 100-drop study established the settings for the new moving runs. Seed 42 reproduces the original first 100 trial inputs per workpiece and adds 9,900 more trials. [100-drop study](ImpulseTest/README.md) · [Impulse selection and comparisons](ImpulseTest/selection/README.md)
+The 100-drop study established the settings for the new moving runs. Seed 42 reproduces the original first 100 trial inputs per workpiece and adds 9,900 more trials. [100-drop study](https://github.com/match-BiBaZu/BiBaZu_Stable_ComponentPoses/blob/09b8ba302330c297faa02d8be8b73246a5328377/README.md) · [Impulse selection and comparisons](https://github.com/match-BiBaZu/BiBaZu_Stable_ComponentPoses/blob/09b8ba302330c297faa02d8be8b73246a5328377/selection/README.md)
 
 ## Simulator settings
 
@@ -123,6 +123,6 @@ The moving run folders contain settings, checksums, validation and compressed na
 
 ## Archive
 
-[Previous main catalogue snapshot](https://github.com/match-BiBaZu/BiBaZu_Stable_ComponentPoses/tree/b045887db591ff969b182d4a4ab1e9e14f11ab30) · [Previous ImpulseTest output snapshot](ImpulseTest/archive/README.md) · [Earlier runs and superseded catalogues](https://github.com/match-BiBaZu/BiBaZu_Stable_ComponentPoses/tree/e121b95f71fb07bf8fad76ed4091d9c3b5e1b3b1).
+[Previous main catalogue snapshot](https://github.com/match-BiBaZu/BiBaZu_Stable_ComponentPoses/tree/b045887db591ff969b182d4a4ab1e9e14f11ab30) · [Previous ImpulseTest output snapshot](https://github.com/match-BiBaZu/BiBaZu_Stable_ComponentPoses/blob/09b8ba302330c297faa02d8be8b73246a5328377/archive/README.md) · [Earlier runs and superseded catalogues](https://github.com/match-BiBaZu/BiBaZu_Stable_ComponentPoses/tree/e121b95f71fb07bf8fad76ed4091d9c3b5e1b3b1).
 
-[100-drop catalogue snapshot](https://github.com/match-BiBaZu/BiBaZu_Stable_ComponentPoses/tree/37258791c28013ef76321456770de902edf7ae43) · [100-drop runs](ImpulseTest/README.md)
+[100-drop catalogue snapshot](https://github.com/match-BiBaZu/BiBaZu_Stable_ComponentPoses/tree/37258791c28013ef76321456770de902edf7ae43) · [100-drop runs](https://github.com/match-BiBaZu/BiBaZu_Stable_ComponentPoses/blob/09b8ba302330c297faa02d8be8b73246a5328377/README.md)
