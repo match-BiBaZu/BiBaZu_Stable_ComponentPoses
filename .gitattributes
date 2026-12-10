@@ -6,9 +6,6 @@ Kf1i/** -text
 */catalogue/grouped_10000/**/grouping-evidence.json -diff
 */catalogue/grouped_10000/**/catalogue.json -diff
 
-# Keep exact ImpulseTest output and checksum bytes.
-ImpulseTest/** -text
-
 # Preserve current 100-drop catalogues and versioned Df1a model bytes.
 */catalogue/impulse_100/** -text
 Df1a/Df1a.stl -text

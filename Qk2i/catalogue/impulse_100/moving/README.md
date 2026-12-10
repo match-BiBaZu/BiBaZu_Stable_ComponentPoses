@@ -6,4 +6,4 @@ The original drop execution was ungrouped. These group labels are postprocessing
 
 [Workpiece pose page](../../../README.md) · [Catalogue](catalogue.json) · [Exact native source poses](source_poses.json) · [Grouping evidence](grouping-evidence.json) · [Memberships](group_memberships.csv) · [Pose numbering](pose_numbering.csv) · [Every trial](trial_groups.csv) · [Checksums](files.sha256.json)
 
-[Verified source output](../../../../ImpulseTest/Qk2i/README.md) · [Original moving benchmark](../../grouped_10000/moving/catalogue.json) · [Retained stationary benchmark](../../grouped_10000/stationary/catalogue.json)
+[Verified source output](https://github.com/match-BiBaZu/BiBaZu_Stable_ComponentPoses/blob/09b8ba302330c297faa02d8be8b73246a5328377/Qk2i/README.md) · [Original moving benchmark](../../grouped_10000/moving/catalogue.json) · [Retained stationary benchmark](../../grouped_10000/stationary/catalogue.json)
