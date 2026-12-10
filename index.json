@@ -1,2102 +1,549 @@
 {
   "schema_version": 1,
+  "study": "ImpulseTest",
+  "primary_trials": 3900,
+  "settings": {
+    "belt_speed_mm_s": 100,
+    "belt_speed_variation_mm_s": 3,
+    "impulse_delta_v_mm_s": 26.9775,
+    "impulse_direction": "chute +X",
+    "impulse_active_window": "entire transport",
+    "group_poses": false
+  },
   "workpieces": [
     {
       "workpiece": "Df1a",
-      "status": "complete",
-      "grouped_10000_catalogues": {
-        "moving": {
-          "path": "Df1a/catalogue/grouped_10000/moving/catalogue.json",
-          "trials": 10000,
-          "settled": 9999,
-          "poses": 10,
-          "groups": 10,
-          "grouping_model": "observed-seated-geodesic-basins-v1"
-        },
-        "stationary": {
-          "path": "Df1a/catalogue/grouped_10000/stationary/catalogue.json",
-          "trials": 10000,
-          "settled": 9975,
-          "poses": 13,
-          "groups": 10,
-          "grouping_model": "observed-seated-geodesic-basins-v1"
-        }
+      "trials": 100,
+      "settled": 100,
+      "poses": 5,
+      "status_counts": {
+        "settled": 100
       },
-      "ungrouped_10000_simulations": {
-        "100mm_s": {
-          "belt_mode": "running",
-          "belt_speed_mm_s": 100.0,
-          "belt_speed_variation_mm_s": 3.0,
-          "group_poses": false,
-          "path": "Df1a/simulations/20261107_10000/100mm_s",
-          "settled": 9999,
-          "signature": "93dcf93eb45cf6078755fd9d43145b87a5c0ceaebfd57ffbb74001fc93221eba",
-          "simulator_commit": "72b1ba08aa9b317804cd60e1e2ae6e636910f3fd",
-          "status_counts": {
-            "settled": 9999,
-            "unsettled": 1
-          },
-          "trials": 10000
-        },
-        "static": {
-          "belt_mode": "stopped",
-          "belt_speed_mm_s": 0.0,
-          "belt_speed_variation_mm_s": 0.0,
-          "group_poses": false,
-          "path": "Df1a/simulations/20261107_10000/static",
-          "settled": 9975,
-          "signature": "08ce9d7d6205c1ad118ef9b957a1c9a6a7a0583d61533dc2aa8165ffe9e4796c",
-          "simulator_commit": "72b1ba08aa9b317804cd60e1e2ae6e636910f3fd",
-          "status_counts": {
-            "settled_stationary": 9975,
-            "unsettled_stationary": 25
-          },
-          "trials": 10000
-        }
-      }
+      "source_stl_sha256": "a6775bc318480498f453913e46f3700d8a6e67e96b406bee34865dd91d9527d6",
+      "raw_trials_sha256": "878b932a41d1ffeb2d0ddf2071112a436efaad2070e9cf68c143fe5903cc2d38",
+      "path": "Df1a/README.md",
+      "catalogue": "Df1a/poses.json"
     },
     {
       "workpiece": "Df2i",
-      "status": "complete",
-      "grouped_10000_catalogues": {
-        "moving": {
-          "path": "Df2i/catalogue/grouped_10000/moving/catalogue.json",
-          "trials": 10000,
-          "settled": 9999,
-          "poses": 11,
-          "groups": 11,
-          "grouping_model": "observed-seated-geodesic-basins-v1"
-        },
-        "stationary": {
-          "path": "Df2i/catalogue/grouped_10000/stationary/catalogue.json",
-          "trials": 10000,
-          "settled": 9998,
-          "poses": 16,
-          "groups": 12,
-          "grouping_model": "observed-seated-geodesic-basins-v1"
-        }
+      "trials": 100,
+      "settled": 100,
+      "poses": 6,
+      "status_counts": {
+        "settled": 100
       },
-      "ungrouped_10000_simulations": {
-        "100mm_s": {
-          "belt_mode": "running",
-          "belt_speed_mm_s": 100.0,
-          "belt_speed_variation_mm_s": 3.0,
-          "group_poses": false,
-          "path": "Df2i/simulations/20261110_10000/100mm_s",
-          "settled": 9999,
-          "signature": "2d04d6d148ae0c4d28c162ed6416b7ab21b3ccd2ab9610bd69bd07d79981f219",
-          "simulator_commit": "72b1ba08aa9b317804cd60e1e2ae6e636910f3fd",
-          "status_counts": {
-            "settled": 9999,
-            "unsettled": 1
-          },
-          "trials": 10000
-        },
-        "static": {
-          "belt_mode": "stopped",
-          "belt_speed_mm_s": 0.0,
-          "belt_speed_variation_mm_s": 0.0,
-          "group_poses": false,
-          "path": "Df2i/simulations/20261110_10000/static",
-          "settled": 9998,
-          "signature": "057522936ed830b682bd512817a19b99b0c0ca42476a1f54b7d7ee85fb3807e0",
-          "simulator_commit": "72b1ba08aa9b317804cd60e1e2ae6e636910f3fd",
-          "status_counts": {
-            "settled_stationary": 9998,
-            "unsettled_stationary": 2
-          },
-          "trials": 10000
-        }
-      }
+      "source_stl_sha256": "3aa35f1bb2b117bf8205d9c424b9058933d67212a3bbd8bd73249bc82122142d",
+      "raw_trials_sha256": "1e6ce3f91c9f459b4ed5f04ae73a4958254c5777d95204e68453ddcdd9dce56f",
+      "path": "Df2i/README.md",
+      "catalogue": "Df2i/poses.json"
     },
     {
       "workpiece": "Df4a",
-      "status": "complete",
-      "grouped_10000_catalogues": {
-        "moving": {
-          "path": "Df4a/catalogue/grouped_10000/moving/catalogue.json",
-          "trials": 10000,
-          "settled": 10000,
-          "poses": 18,
-          "groups": 18,
-          "grouping_model": "observed-seated-geodesic-basins-v1"
-        },
-        "stationary": {
-          "path": "Df4a/catalogue/grouped_10000/stationary/catalogue.json",
-          "trials": 10000,
-          "settled": 9998,
-          "poses": 20,
-          "groups": 20,
-          "grouping_model": "observed-seated-geodesic-basins-v1"
-        }
+      "trials": 100,
+      "settled": 99,
+      "poses": 12,
+      "status_counts": {
+        "settled": 99,
+        "unsettled": 1
       },
-      "ungrouped_10000_simulations": {
-        "100mm_s": {
-          "belt_mode": "running",
-          "belt_speed_mm_s": 100.0,
-          "belt_speed_variation_mm_s": 3.0,
-          "group_poses": false,
-          "path": "Df4a/simulations/20261110_10000/100mm_s",
-          "settled": 10000,
-          "signature": "2acba897df6e213d6cd2ab93e973767a523a9b0324bec51d98c7baa17c850bf7",
-          "simulator_commit": "72b1ba08aa9b317804cd60e1e2ae6e636910f3fd",
-          "status_counts": {
-            "settled": 10000
-          },
-          "trials": 10000
-        },
-        "static": {
-          "belt_mode": "stopped",
-          "belt_speed_mm_s": 0.0,
-          "belt_speed_variation_mm_s": 0.0,
-          "group_poses": false,
-          "path": "Df4a/simulations/20261110_10000/static",
-          "settled": 9998,
-          "signature": "f5d4d8428b5c0a50a2f12392e60ed4c9aa84e4f831c819042b774d1afc9079b0",
-          "simulator_commit": "72b1ba08aa9b317804cd60e1e2ae6e636910f3fd",
-          "status_counts": {
-            "settled_stationary": 9998,
-            "unsettled_stationary": 2
-          },
-          "trials": 10000
-        }
-      }
+      "source_stl_sha256": "63441ecf57824628fdda55716ecbd09f4328256e13419d76b622c545dfa5f702",
+      "raw_trials_sha256": "d059cd918d63d30b6fb9dbfd275e8be92472cb0e1f560b74438db6ed71affaf0",
+      "path": "Df4a/README.md",
+      "catalogue": "Df4a/poses.json"
     },
     {
       "workpiece": "Dk1i",
-      "status": "complete",
-      "grouped_10000_catalogues": {
-        "moving": {
-          "path": "Dk1i/catalogue/grouped_10000/moving/catalogue.json",
-          "trials": 10000,
-          "settled": 9950,
-          "poses": 8,
-          "groups": 6,
-          "grouping_model": "observed-seated-geodesic-basins-v1"
-        },
-        "stationary": {
-          "path": "Dk1i/catalogue/grouped_10000/stationary/catalogue.json",
-          "trials": 10000,
-          "settled": 10000,
-          "poses": 32,
-          "groups": 21,
-          "grouping_model": "observed-seated-geodesic-basins-v1"
-        }
+      "trials": 100,
+      "settled": 100,
+      "poses": 8,
+      "status_counts": {
+        "settled": 100
       },
-      "ungrouped_10000_simulations": {
-        "100mm_s": {
-          "belt_mode": "running",
-          "belt_speed_mm_s": 100.0,
-          "belt_speed_variation_mm_s": 3.0,
-          "group_poses": false,
-          "path": "Dk1i/simulations/20261107_10000/100mm_s",
-          "settled": 9950,
-          "signature": "3e16f680a9c380ef4096e12b306ebd7be50bf014047c00cc61bd492b32b42fef",
-          "simulator_commit": "72b1ba08aa9b317804cd60e1e2ae6e636910f3fd",
-          "status_counts": {
-            "settled": 9950,
-            "unsettled": 50
-          },
-          "trials": 10000
-        },
-        "static": {
-          "belt_mode": "stopped",
-          "belt_speed_mm_s": 0.0,
-          "belt_speed_variation_mm_s": 0.0,
-          "group_poses": false,
-          "path": "Dk1i/simulations/20261107_10000/static",
-          "settled": 10000,
-          "signature": "e62d4132c313151553ad73d71d21cce1b08cf43c2ffb7b2406146ba32ca28cda",
-          "simulator_commit": "72b1ba08aa9b317804cd60e1e2ae6e636910f3fd",
-          "status_counts": {
-            "settled_stationary": 10000
-          },
-          "trials": 10000
-        }
-      }
+      "source_stl_sha256": "3da2610e5110cf3be1897606d191a245f3ffab9e33fad9130fea6cab1fc17c48",
+      "raw_trials_sha256": "cc787eea6db15b2392d1eeda59074a408d3c86bd38a439078eb33adee4b55b0f",
+      "path": "Dk1i/README.md",
+      "catalogue": "Dk1i/poses.json"
     },
     {
       "workpiece": "Dk2a",
-      "status": "complete",
-      "grouped_10000_catalogues": {
-        "moving": {
-          "path": "Dk2a/catalogue/grouped_10000/moving/catalogue.json",
-          "trials": 10000,
-          "settled": 9998,
-          "poses": 18,
-          "groups": 12,
-          "grouping_model": "observed-seated-geodesic-basins-v1"
-        },
-        "stationary": {
-          "path": "Dk2a/catalogue/grouped_10000/stationary/catalogue.json",
-          "trials": 10000,
-          "settled": 9962,
-          "poses": 47,
-          "groups": 41,
-          "grouping_model": "observed-seated-geodesic-basins-v1"
-        }
+      "trials": 100,
+      "settled": 94,
+      "poses": 12,
+      "status_counts": {
+        "settled": 94,
+        "unsettled": 6
       },
-      "ungrouped_10000_simulations": {
-        "100mm_s": {
-          "belt_mode": "running",
-          "belt_speed_mm_s": 100.0,
-          "belt_speed_variation_mm_s": 3.0,
-          "group_poses": false,
-          "path": "Dk2a/simulations/20261110_10000/100mm_s",
-          "settled": 9998,
-          "signature": "93aaa822fe4c0dbde78edf8c69945da208956b6b02fb32d45aec254fec264920",
-          "simulator_commit": "72b1ba08aa9b317804cd60e1e2ae6e636910f3fd",
-          "status_counts": {
-            "settled": 9998,
-            "unsettled": 2
-          },
-          "trials": 10000
-        },
-        "static": {
-          "belt_mode": "stopped",
-          "belt_speed_mm_s": 0.0,
-          "belt_speed_variation_mm_s": 0.0,
-          "group_poses": false,
-          "path": "Dk2a/simulations/20261110_10000/static",
-          "settled": 9962,
-          "signature": "b410cbe7f05444ba5c9140cff44a868b864c87cd8be9279ad697d405134d0233",
-          "simulator_commit": "72b1ba08aa9b317804cd60e1e2ae6e636910f3fd",
-          "status_counts": {
-            "settled_stationary": 9962,
-            "unsettled_stationary": 38
-          },
-          "trials": 10000
-        }
-      }
+      "source_stl_sha256": "225bb021851adb82cfac72f2c21daa43a04aa807b319f636eb577d6d295a2ceb",
+      "raw_trials_sha256": "39a9e923a89199f05b54094e18733bad52eab6ae4628bd9243d6da95f8d0e5f7",
+      "path": "Dk2a/README.md",
+      "catalogue": "Dk2a/poses.json"
     },
     {
       "workpiece": "Dk4i",
-      "status": "complete",
-      "grouped_10000_catalogues": {
-        "moving": {
-          "path": "Dk4i/catalogue/grouped_10000/moving/catalogue.json",
-          "trials": 10000,
-          "settled": 9906,
-          "poses": 24,
-          "groups": 18,
-          "grouping_model": "observed-seated-geodesic-basins-v1"
-        },
-        "stationary": {
-          "path": "Dk4i/catalogue/grouped_10000/stationary/catalogue.json",
-          "trials": 10000,
-          "settled": 9995,
-          "poses": 53,
-          "groups": 39,
-          "grouping_model": "observed-seated-geodesic-basins-v1"
-        }
+      "trials": 100,
+      "settled": 98,
+      "poses": 23,
+      "status_counts": {
+        "settled": 98,
+        "unsettled": 2
       },
-      "ungrouped_10000_simulations": {
-        "100mm_s": {
-          "belt_mode": "running",
-          "belt_speed_mm_s": 100.0,
-          "belt_speed_variation_mm_s": 3.0,
-          "group_poses": false,
-          "path": "Dk4i/simulations/20261110_10000/100mm_s",
-          "settled": 9906,
-          "signature": "2b7e36af6d4ae686e8176a6dbd0e735b0890997546d08c4046c53351bb67a513",
-          "simulator_commit": "72b1ba08aa9b317804cd60e1e2ae6e636910f3fd",
-          "status_counts": {
-            "settled": 9906,
-            "unsettled": 94
-          },
-          "trials": 10000
-        },
-        "static": {
-          "belt_mode": "stopped",
-          "belt_speed_mm_s": 0.0,
-          "belt_speed_variation_mm_s": 0.0,
-          "group_poses": false,
-          "path": "Dk4i/simulations/20261110_10000/static",
-          "settled": 9995,
-          "signature": "fd32af5a8e6abb2d6200a843ebeae4ff180229cd38b0ce90ffc78e00066603ab",
-          "simulator_commit": "72b1ba08aa9b317804cd60e1e2ae6e636910f3fd",
-          "status_counts": {
-            "settled_stationary": 9995,
-            "unsettled_stationary": 5
-          },
-          "trials": 10000
-        }
-      }
+      "source_stl_sha256": "1a348103b8f27c47280a9ad2b4777e54d9fb3437fad8361da993f90b87c4f8cb",
+      "raw_trials_sha256": "cb55e64c356eec92cfc99fb77ab671fcee0ab7fdab1c6ac8a4d54e8b12670702",
+      "path": "Dk4i/README.md",
+      "catalogue": "Dk4i/poses.json"
     },
     {
       "workpiece": "Dl1a",
-      "status": "complete",
-      "grouped_10000_catalogues": {
-        "moving": {
-          "path": "Dl1a/catalogue/grouped_10000/moving/catalogue.json",
-          "trials": 10000,
-          "settled": 10000,
-          "poses": 16,
-          "groups": 6,
-          "grouping_model": "observed-seated-geodesic-basins-v1"
-        },
-        "stationary": {
-          "path": "Dl1a/catalogue/grouped_10000/stationary/catalogue.json",
-          "trials": 10000,
-          "settled": 9992,
-          "poses": 28,
-          "groups": 6,
-          "grouping_model": "observed-seated-geodesic-basins-v1"
-        }
+      "trials": 100,
+      "settled": 99,
+      "poses": 7,
+      "status_counts": {
+        "settled": 99,
+        "unsettled": 1
       },
-      "ungrouped_10000_simulations": {
-        "100mm_s": {
-          "belt_mode": "running",
-          "belt_speed_mm_s": 100.0,
-          "belt_speed_variation_mm_s": 3.0,
-          "group_poses": false,
-          "path": "Dl1a/simulations/20261107_10000/100mm_s",
-          "settled": 10000,
-          "signature": "0ba69d2b6b17b894aa3cb9ddbc59227e5eb0d7c16caa8ad2326a117c6fed3024",
-          "simulator_commit": "72b1ba08aa9b317804cd60e1e2ae6e636910f3fd",
-          "status_counts": {
-            "settled": 10000
-          },
-          "trials": 10000
-        },
-        "static": {
-          "belt_mode": "stopped",
-          "belt_speed_mm_s": 0.0,
-          "belt_speed_variation_mm_s": 0.0,
-          "group_poses": false,
-          "path": "Dl1a/simulations/20261107_10000/static",
-          "settled": 9992,
-          "signature": "0c93922772321038e017e50a2b3a40ddfabff9dfb74580104886f23efc897180",
-          "simulator_commit": "72b1ba08aa9b317804cd60e1e2ae6e636910f3fd",
-          "status_counts": {
-            "settled_stationary": 9992,
-            "unsettled_stationary": 8
-          },
-          "trials": 10000
-        }
-      }
+      "source_stl_sha256": "17a85e9638816fb25c36ddd65da6c4c9718db6d924b8d7ed5c3aec96d7a0f030",
+      "raw_trials_sha256": "128c03e334f3c07186ef7be720b000dfd4317e48b725e7c773d7716332bbb793",
+      "path": "Dl1a/README.md",
+      "catalogue": "Dl1a/poses.json"
     },
     {
       "workpiece": "Dl2i",
-      "status": "complete",
-      "grouped_10000_catalogues": {
-        "moving": {
-          "path": "Dl2i/catalogue/grouped_10000/moving/catalogue.json",
-          "trials": 10000,
-          "settled": 9999,
-          "poses": 12,
-          "groups": 9,
-          "grouping_model": "observed-seated-geodesic-basins-v1"
-        },
-        "stationary": {
-          "path": "Dl2i/catalogue/grouped_10000/stationary/catalogue.json",
-          "trials": 10000,
-          "settled": 10000,
-          "poses": 13,
-          "groups": 9,
-          "grouping_model": "observed-seated-geodesic-basins-v1"
-        }
+      "trials": 100,
+      "settled": 100,
+      "poses": 7,
+      "status_counts": {
+        "settled": 100
       },
-      "ungrouped_10000_simulations": {
-        "100mm_s": {
-          "belt_mode": "running",
-          "belt_speed_mm_s": 100.0,
-          "belt_speed_variation_mm_s": 3.0,
-          "group_poses": false,
-          "path": "Dl2i/simulations/20261110_10000/100mm_s",
-          "settled": 9999,
-          "signature": "0ec0239af09edcc04e12a868a6c617c2453bad32838fc6a726e2b4274136bfd4",
-          "simulator_commit": "72b1ba08aa9b317804cd60e1e2ae6e636910f3fd",
-          "status_counts": {
-            "settled": 9999,
-            "unsettled": 1
-          },
-          "trials": 10000
-        },
-        "static": {
-          "belt_mode": "stopped",
-          "belt_speed_mm_s": 0.0,
-          "belt_speed_variation_mm_s": 0.0,
-          "group_poses": false,
-          "path": "Dl2i/simulations/20261110_10000/static",
-          "settled": 10000,
-          "signature": "39a6f67eb43f78904cf1f73c40436c572a43787d0ef6c326e914b0f4c98c1915",
-          "simulator_commit": "72b1ba08aa9b317804cd60e1e2ae6e636910f3fd",
-          "status_counts": {
-            "settled_stationary": 10000
-          },
-          "trials": 10000
-        }
-      }
+      "source_stl_sha256": "5226f9340d3759acf29a9ea31944d9550e4c5c05b0151288b463071cd7473adc",
+      "raw_trials_sha256": "3ff4b799b5a3c1c81aa223e6814e5e7cc460e0c6382d8e6be84234b8052e5e73",
+      "path": "Dl2i/README.md",
+      "catalogue": "Dl2i/poses.json"
     },
     {
       "workpiece": "Dl4a",
-      "status": "complete",
-      "grouped_10000_catalogues": {
-        "moving": {
-          "path": "Dl4a/catalogue/grouped_10000/moving/catalogue.json",
-          "trials": 10000,
-          "settled": 9999,
-          "poses": 24,
-          "groups": 18,
-          "grouping_model": "observed-seated-geodesic-basins-v1"
-        },
-        "stationary": {
-          "path": "Dl4a/catalogue/grouped_10000/stationary/catalogue.json",
-          "trials": 10000,
-          "settled": 9999,
-          "poses": 30,
-          "groups": 18,
-          "grouping_model": "observed-seated-geodesic-basins-v1"
-        }
+      "trials": 100,
+      "settled": 99,
+      "poses": 10,
+      "status_counts": {
+        "settled": 99,
+        "unsettled": 1
       },
-      "ungrouped_10000_simulations": {
-        "100mm_s": {
-          "belt_mode": "running",
-          "belt_speed_mm_s": 100.0,
-          "belt_speed_variation_mm_s": 3.0,
-          "group_poses": false,
-          "path": "Dl4a/simulations/20261110_10000/100mm_s",
-          "settled": 9999,
-          "signature": "8118917c1891c3e1131c20571e51990ecb7e63436110e0d0f0f3707bcdd04bc9",
-          "simulator_commit": "72b1ba08aa9b317804cd60e1e2ae6e636910f3fd",
-          "status_counts": {
-            "settled": 9999,
-            "unsettled": 1
-          },
-          "trials": 10000
-        },
-        "static": {
-          "belt_mode": "stopped",
-          "belt_speed_mm_s": 0.0,
-          "belt_speed_variation_mm_s": 0.0,
-          "group_poses": false,
-          "path": "Dl4a/simulations/20261110_10000/static",
-          "settled": 9999,
-          "signature": "d802044c6bc179d244ec121054aa624a9a7822a9e732432caf3d49a668d68a27",
-          "simulator_commit": "72b1ba08aa9b317804cd60e1e2ae6e636910f3fd",
-          "status_counts": {
-            "settled_stationary": 9999,
-            "unsettled_stationary": 1
-          },
-          "trials": 10000
-        }
-      }
+      "source_stl_sha256": "fd5e0f229cfe03b51b99337a49e6f0c30bfdfed5fab5d49ae2e33f649e164545",
+      "raw_trials_sha256": "bce82a534a6d0b8ceaa9868d4994adc31a43e06216f99ab86f4eb5729cb24e54",
+      "path": "Dl4a/README.md",
+      "catalogue": "Dl4a/poses.json"
     },
     {
       "workpiece": "Kf1i",
-      "status": "complete",
-      "grouped_10000_catalogues": {
-        "moving": {
-          "path": "Kf1i/catalogue/grouped_10000/moving/catalogue.json",
-          "trials": 10000,
-          "settled": 9,
-          "poses": 2,
-          "groups": 2,
-          "grouping_model": "observed-seated-geodesic-basins-v1"
-        },
-        "stationary": {
-          "path": "Kf1i/catalogue/grouped_10000/stationary/catalogue.json",
-          "trials": 10000,
-          "settled": 10000,
-          "poses": 9,
-          "groups": 6,
-          "grouping_model": "observed-seated-geodesic-basins-v1"
-        }
+      "trials": 100,
+      "settled": 6,
+      "poses": 2,
+      "status_counts": {
+        "unsettled": 94,
+        "settled": 6
       },
-      "ungrouped_10000_simulations": {
-        "100mm_s": {
-          "belt_mode": "running",
-          "belt_speed_mm_s": 100.0,
-          "belt_speed_variation_mm_s": 3.0,
-          "group_poses": false,
-          "path": "Kf1i/simulations/20261107_10000/100mm_s",
-          "settled": 9,
-          "signature": "4d30216b3beb976386b8192f9d53f3d831aa07144de7072094567f3442010dbd",
-          "simulator_commit": "72b1ba08aa9b317804cd60e1e2ae6e636910f3fd",
-          "status_counts": {
-            "settled": 9,
-            "unsettled": 9991
-          },
-          "trials": 10000
-        },
-        "static": {
-          "belt_mode": "stopped",
-          "belt_speed_mm_s": 0.0,
-          "belt_speed_variation_mm_s": 0.0,
-          "group_poses": false,
-          "path": "Kf1i/simulations/20261107_10000/static",
-          "settled": 10000,
-          "signature": "817d35152b59140abe1559ca5159dc3c38e52146fbf73662197e1ddbe16f6628",
-          "simulator_commit": "72b1ba08aa9b317804cd60e1e2ae6e636910f3fd",
-          "status_counts": {
-            "settled_stationary": 10000
-          },
-          "trials": 10000
-        }
-      }
+      "source_stl_sha256": "e87f5f88d802f8a85a2dee6c85f5306b1dd690860ddf9bb587ec1561e0e4097a",
+      "raw_trials_sha256": "29ed1e74521ce5062f5efad2ec042e8cb3f5472688dd260bbc20ad05e3306650",
+      "path": "Kf1i/README.md",
+      "catalogue": "Kf1i/poses.json"
     },
     {
       "workpiece": "Kf2a",
-      "status": "complete",
-      "grouped_10000_catalogues": {
-        "moving": {
-          "path": "Kf2a/catalogue/grouped_10000/moving/catalogue.json",
-          "trials": 10000,
-          "settled": 8763,
-          "poses": 52,
-          "groups": 9,
-          "grouping_model": "scoped-persistent-seated-energy-basins-v2"
-        },
-        "stationary": {
-          "path": "Kf2a/catalogue/grouped_10000/stationary/catalogue.json",
-          "trials": 10000,
-          "settled": 9936,
-          "poses": 120,
-          "groups": 49,
-          "grouping_model": "scoped-persistent-seated-energy-basins-v2"
-        }
+      "trials": 100,
+      "settled": 78,
+      "poses": 31,
+      "status_counts": {
+        "settled": 78,
+        "unsettled": 22
       },
-      "ungrouped_10000_simulations": {
-        "100mm_s": {
-          "belt_mode": "running",
-          "belt_speed_mm_s": 100.0,
-          "belt_speed_variation_mm_s": 3.0,
-          "group_poses": false,
-          "path": "Kf2a/simulations/20261110_10000/100mm_s",
-          "settled": 8763,
-          "signature": "def1822bf1921b83dd27e9a7871abd71b83fab5d121dc21be8eff11b9ca6380e",
-          "simulator_commit": "72b1ba08aa9b317804cd60e1e2ae6e636910f3fd",
-          "status_counts": {
-            "settled": 8763,
-            "unsettled": 1237
-          },
-          "trials": 10000
-        },
-        "static": {
-          "belt_mode": "stopped",
-          "belt_speed_mm_s": 0.0,
-          "belt_speed_variation_mm_s": 0.0,
-          "group_poses": false,
-          "path": "Kf2a/simulations/20261110_10000/static",
-          "settled": 9936,
-          "signature": "33d7b7566f3dbbf5436706912389257392cf42c7ee1e587b29ab05a1a51b41a0",
-          "simulator_commit": "72b1ba08aa9b317804cd60e1e2ae6e636910f3fd",
-          "status_counts": {
-            "settled_stationary": 9936,
-            "unsettled_stationary": 64
-          },
-          "trials": 10000
-        }
-      }
+      "source_stl_sha256": "cd1bb04dda24ff3aa100827f1042e6abb2459c6bd1301fba1be041b49d1ab30c",
+      "raw_trials_sha256": "5ceee42a7d4c76a317c08e18c544eb433fe9f5fec5d3e292395f4bd525666869",
+      "path": "Kf2a/README.md",
+      "catalogue": "Kf2a/poses.json"
     },
     {
       "workpiece": "Kf4i",
-      "status": "complete",
-      "grouped_10000_catalogues": {
-        "moving": {
-          "path": "Kf4i/catalogue/grouped_10000/moving/catalogue.json",
-          "trials": 10000,
-          "settled": 8997,
-          "poses": 98,
-          "groups": 7,
-          "grouping_model": "scoped-persistent-seated-energy-basins-v2"
-        },
-        "stationary": {
-          "path": "Kf4i/catalogue/grouped_10000/stationary/catalogue.json",
-          "trials": 10000,
-          "settled": 8982,
-          "poses": 209,
-          "groups": 19,
-          "grouping_model": "scoped-persistent-seated-energy-basins-v2"
-        }
+      "trials": 100,
+      "settled": 52,
+      "poses": 23,
+      "status_counts": {
+        "settled": 52,
+        "unsettled": 48
       },
-      "ungrouped_10000_simulations": {
-        "100mm_s": {
-          "belt_mode": "running",
-          "belt_speed_mm_s": 100.0,
-          "belt_speed_variation_mm_s": 3.0,
-          "group_poses": false,
-          "path": "Kf4i/simulations/20261110_10000/100mm_s",
-          "settled": 8997,
-          "signature": "a36b698e39eb3463836842d654f79c44aa1bbffe4aa499745969e3de39743868",
-          "simulator_commit": "72b1ba08aa9b317804cd60e1e2ae6e636910f3fd",
-          "status_counts": {
-            "settled": 8997,
-            "stalled": 1,
-            "unsettled": 1002
-          },
-          "trials": 10000
-        },
-        "static": {
-          "belt_mode": "stopped",
-          "belt_speed_mm_s": 0.0,
-          "belt_speed_variation_mm_s": 0.0,
-          "group_poses": false,
-          "path": "Kf4i/simulations/20261110_10000/static",
-          "settled": 8982,
-          "signature": "cf37d6525316f3e273ac564be361474a9989c8c4545570e89e6cab866f64d8cd",
-          "simulator_commit": "72b1ba08aa9b317804cd60e1e2ae6e636910f3fd",
-          "status_counts": {
-            "settled_stationary": 8982,
-            "unsettled_stationary": 1018
-          },
-          "trials": 10000
-        }
-      }
+      "source_stl_sha256": "56720a15e28abcf47d6705716e1033a8146c4970e212b7d3f3cd2f33ab3e64ca",
+      "raw_trials_sha256": "cf69fe3d91ee68bbf7f24f73f71bcce29e8440fc4ccb8e424f3c0ca67ccbb819",
+      "path": "Kf4i/README.md",
+      "catalogue": "Kf4i/poses.json"
     },
     {
       "workpiece": "Kk1a",
-      "status": "complete",
-      "grouped_10000_catalogues": {
-        "moving": {
-          "path": "Kk1a/catalogue/grouped_10000/moving/catalogue.json",
-          "trials": 10000,
-          "settled": 8201,
-          "poses": 6,
-          "groups": 6,
-          "grouping_model": "observed-seated-geodesic-basins-v1"
-        },
-        "stationary": {
-          "path": "Kk1a/catalogue/grouped_10000/stationary/catalogue.json",
-          "trials": 10000,
-          "settled": 9676,
-          "poses": 15,
-          "groups": 14,
-          "grouping_model": "observed-seated-geodesic-basins-v1"
-        }
+      "trials": 100,
+      "settled": 51,
+      "poses": 3,
+      "status_counts": {
+        "unsettled": 49,
+        "settled": 51
       },
-      "ungrouped_10000_simulations": {
-        "100mm_s": {
-          "belt_mode": "running",
-          "belt_speed_mm_s": 100.0,
-          "belt_speed_variation_mm_s": 3.0,
-          "group_poses": false,
-          "path": "Kk1a/simulations/20261107_10000/100mm_s",
-          "settled": 8201,
-          "signature": "2190ef802caa83565e208fa9d947abaf7c2f60a2f20ba6a7c3913bbd22eac3f4",
-          "simulator_commit": "72b1ba08aa9b317804cd60e1e2ae6e636910f3fd",
-          "status_counts": {
-            "settled": 8201,
-            "unsettled": 1799
-          },
-          "trials": 10000
-        },
-        "static": {
-          "belt_mode": "stopped",
-          "belt_speed_mm_s": 0.0,
-          "belt_speed_variation_mm_s": 0.0,
-          "group_poses": false,
-          "path": "Kk1a/simulations/20261107_10000/static",
-          "settled": 9676,
-          "signature": "e34fb7e7740f8d24f45f17507cb7ce1b9867d3e23908cd5ff4454876130bcea3",
-          "simulator_commit": "72b1ba08aa9b317804cd60e1e2ae6e636910f3fd",
-          "status_counts": {
-            "settled_stationary": 9676,
-            "unsettled_stationary": 324
-          },
-          "trials": 10000
-        }
-      }
+      "source_stl_sha256": "b8417afd1da3e03481f282abec1b30b43f3d1e7e8f4d93d07a58f8c92ef2669b",
+      "raw_trials_sha256": "f40aa19db7e2b93963a88c0d31937d736ad8dc90a24d150644acefdd666e0588",
+      "path": "Kk1a/README.md",
+      "catalogue": "Kk1a/poses.json"
     },
     {
       "workpiece": "Kk2i",
-      "status": "complete",
-      "grouped_10000_catalogues": {
-        "moving": {
-          "path": "Kk2i/catalogue/grouped_10000/moving/catalogue.json",
-          "trials": 10000,
-          "settled": 9385,
-          "poses": 64,
-          "groups": 7,
-          "grouping_model": "scoped-rounded-support-families-v3"
-        },
-        "stationary": {
-          "path": "Kk2i/catalogue/grouped_10000/stationary/catalogue.json",
-          "trials": 10000,
-          "settled": 9978,
-          "poses": 134,
-          "groups": 17,
-          "grouping_model": "scoped-rounded-support-families-v3"
-        }
+      "trials": 100,
+      "settled": 72,
+      "poses": 24,
+      "status_counts": {
+        "settled": 72,
+        "unsettled": 28
       },
-      "ungrouped_10000_simulations": {
-        "100mm_s": {
-          "belt_mode": "running",
-          "belt_speed_mm_s": 100.0,
-          "belt_speed_variation_mm_s": 3.0,
-          "group_poses": false,
-          "path": "Kk2i/simulations/20261110_10000/100mm_s",
-          "settled": 9385,
-          "signature": "bfe1e1b3b0738e036f265992abb2cfbab538a55f3a790b3b0e99d483de2d892f",
-          "simulator_commit": "72b1ba08aa9b317804cd60e1e2ae6e636910f3fd",
-          "status_counts": {
-            "settled": 9385,
-            "unsettled": 615
-          },
-          "trials": 10000
-        },
-        "static": {
-          "belt_mode": "stopped",
-          "belt_speed_mm_s": 0.0,
-          "belt_speed_variation_mm_s": 0.0,
-          "group_poses": false,
-          "path": "Kk2i/simulations/20261110_10000/static",
-          "settled": 9978,
-          "signature": "d73b559f23ee19a8b2b9f2bc57063e39c66ca8016afbb60a4dfd9c69d85f64c8",
-          "simulator_commit": "72b1ba08aa9b317804cd60e1e2ae6e636910f3fd",
-          "status_counts": {
-            "settled_stationary": 9978,
-            "unsettled_stationary": 22
-          },
-          "trials": 10000
-        }
-      }
+      "source_stl_sha256": "ec6ebb3923fcab8e0a02546aac25cb13f893584b551a81ced4315e1059195ef7",
+      "raw_trials_sha256": "fde583fd7cac98f9e673dbc5334609403dffe337f50c2fe89cad9be97e61bf92",
+      "path": "Kk2i/README.md",
+      "catalogue": "Kk2i/poses.json"
     },
     {
       "workpiece": "Kk4a",
-      "status": "complete",
-      "grouped_10000_catalogues": {
-        "moving": {
-          "path": "Kk4a/catalogue/grouped_10000/moving/catalogue.json",
-          "trials": 10000,
-          "settled": 9988,
-          "poses": 190,
-          "groups": 8,
-          "grouping_model": "scoped-rounded-support-families-v3"
-        },
-        "stationary": {
-          "path": "Kk4a/catalogue/grouped_10000/stationary/catalogue.json",
-          "trials": 10000,
-          "settled": 9995,
-          "poses": 242,
-          "groups": 12,
-          "grouping_model": "scoped-rounded-support-families-v3"
-        }
+      "trials": 100,
+      "settled": 79,
+      "poses": 65,
+      "status_counts": {
+        "settled": 79,
+        "unsettled": 21
       },
-      "ungrouped_10000_simulations": {
-        "100mm_s": {
-          "belt_mode": "running",
-          "belt_speed_mm_s": 100.0,
-          "belt_speed_variation_mm_s": 3.0,
-          "group_poses": false,
-          "path": "Kk4a/simulations/20261110_10000/100mm_s",
-          "settled": 9988,
-          "signature": "10719b26df41958e09f3d27682bb8743ac016b1738f06539c051d9dd436a27b6",
-          "simulator_commit": "72b1ba08aa9b317804cd60e1e2ae6e636910f3fd",
-          "status_counts": {
-            "settled": 9988,
-            "unsettled": 12
-          },
-          "trials": 10000
-        },
-        "static": {
-          "belt_mode": "stopped",
-          "belt_speed_mm_s": 0.0,
-          "belt_speed_variation_mm_s": 0.0,
-          "group_poses": false,
-          "path": "Kk4a/simulations/20261110_10000/static",
-          "settled": 9995,
-          "signature": "99b9e2af1af56686e71ef9ce46e34eb4de839b30e03863c87db7c8b04fa9ce3f",
-          "simulator_commit": "72b1ba08aa9b317804cd60e1e2ae6e636910f3fd",
-          "status_counts": {
-            "settled_stationary": 9995,
-            "unsettled_stationary": 5
-          },
-          "trials": 10000
-        }
-      }
+      "source_stl_sha256": "8b9e742443c8153aca1f5afd3e68562d5cecd7ac9af010f2ede3b0162fa200c1",
+      "raw_trials_sha256": "3222e342c5c9f05bf92471c238336f06ec16e9d55143b9401d8ed717d4e26469",
+      "path": "Kk4a/README.md",
+      "catalogue": "Kk4a/poses.json"
     },
     {
       "workpiece": "Kl1i",
-      "status": "complete",
-      "grouped_10000_catalogues": {
-        "moving": {
-          "path": "Kl1i/catalogue/grouped_10000/moving/catalogue.json",
-          "trials": 10000,
-          "settled": 9999,
-          "poses": 6,
-          "groups": 6,
-          "grouping_model": "observed-seated-geodesic-basins-v1"
-        },
-        "stationary": {
-          "path": "Kl1i/catalogue/grouped_10000/stationary/catalogue.json",
-          "trials": 10000,
-          "settled": 9997,
-          "poses": 7,
-          "groups": 6,
-          "grouping_model": "observed-seated-geodesic-basins-v1"
-        }
+      "trials": 100,
+      "settled": 94,
+      "poses": 3,
+      "status_counts": {
+        "settled": 94,
+        "unsettled": 6
       },
-      "ungrouped_10000_simulations": {
-        "100mm_s": {
-          "belt_mode": "running",
-          "belt_speed_mm_s": 100.0,
-          "belt_speed_variation_mm_s": 3.0,
-          "group_poses": false,
-          "path": "Kl1i/simulations/20261107_10000/100mm_s",
-          "settled": 9999,
-          "signature": "28354d8eaaadbc62936966d8524c37a924f5eca727b4af41816df7202d0e3661",
-          "simulator_commit": "72b1ba08aa9b317804cd60e1e2ae6e636910f3fd",
-          "status_counts": {
-            "settled": 9999,
-            "unsettled": 1
-          },
-          "trials": 10000
-        },
-        "static": {
-          "belt_mode": "stopped",
-          "belt_speed_mm_s": 0.0,
-          "belt_speed_variation_mm_s": 0.0,
-          "group_poses": false,
-          "path": "Kl1i/simulations/20261107_10000/static",
-          "settled": 9997,
-          "signature": "26071b20982eb4b6e3d7d1fa5ebbe413bff97eef736ad026b318c9a12227ece3",
-          "simulator_commit": "72b1ba08aa9b317804cd60e1e2ae6e636910f3fd",
-          "status_counts": {
-            "settled_stationary": 9997,
-            "unsettled_stationary": 3
-          },
-          "trials": 10000
-        }
-      }
+      "source_stl_sha256": "920ebed11289ff32d7dc0bab88a34e01e0fe5a57dd1fd4abc89360b83f595037",
+      "raw_trials_sha256": "09a043142aa13d08b08aaa499162bbe3a20858fc927f1dff0c6737ba591d9d89",
+      "path": "Kl1i/README.md",
+      "catalogue": "Kl1i/poses.json"
     },
     {
       "workpiece": "Kl2a",
-      "status": "complete",
-      "grouped_10000_catalogues": {
-        "moving": {
-          "path": "Kl2a/catalogue/grouped_10000/moving/catalogue.json",
-          "trials": 10000,
-          "settled": 9994,
-          "poses": 53,
-          "groups": 6,
-          "grouping_model": "scoped-rounded-support-families-v3"
-        },
-        "stationary": {
-          "path": "Kl2a/catalogue/grouped_10000/stationary/catalogue.json",
-          "trials": 10000,
-          "settled": 9989,
-          "poses": 79,
-          "groups": 16,
-          "grouping_model": "scoped-rounded-support-families-v3"
-        }
+      "trials": 100,
+      "settled": 99,
+      "poses": 20,
+      "status_counts": {
+        "settled": 99,
+        "unsettled": 1
       },
-      "ungrouped_10000_simulations": {
-        "100mm_s": {
-          "belt_mode": "running",
-          "belt_speed_mm_s": 100.0,
-          "belt_speed_variation_mm_s": 3.0,
-          "group_poses": false,
-          "path": "Kl2a/simulations/20261110_10000/100mm_s",
-          "settled": 9994,
-          "signature": "e16586de4963efdf016093dc6edfdb163f0e73f4097dd85759c8ff39520551ce",
-          "simulator_commit": "72b1ba08aa9b317804cd60e1e2ae6e636910f3fd",
-          "status_counts": {
-            "settled": 9994,
-            "unsettled": 6
-          },
-          "trials": 10000
-        },
-        "static": {
-          "belt_mode": "stopped",
-          "belt_speed_mm_s": 0.0,
-          "belt_speed_variation_mm_s": 0.0,
-          "group_poses": false,
-          "path": "Kl2a/simulations/20261110_10000/static",
-          "settled": 9989,
-          "signature": "3b1c33d828af013f44efe33763920f04cfe19f548a0e5ee8dc23b646aad2a9a5",
-          "simulator_commit": "72b1ba08aa9b317804cd60e1e2ae6e636910f3fd",
-          "status_counts": {
-            "settled_stationary": 9989,
-            "unsettled_stationary": 11
-          },
-          "trials": 10000
-        }
-      }
+      "source_stl_sha256": "f874e82aea3486c1887ad267db840f2cd2899527241407e5f142bc8bcf70a5fe",
+      "raw_trials_sha256": "753e164e911cb32658b81b8c44ab97b068696e8daeb96b7fabc6f3d13f9f5b1f",
+      "path": "Kl2a/README.md",
+      "catalogue": "Kl2a/poses.json"
     },
     {
       "workpiece": "Kl4i",
-      "status": "complete",
-      "grouped_10000_catalogues": {
-        "moving": {
-          "path": "Kl4i/catalogue/grouped_10000/moving/catalogue.json",
-          "trials": 10000,
-          "settled": 9939,
-          "poses": 87,
-          "groups": 8,
-          "grouping_model": "scoped-persistent-seated-energy-basins-v2"
-        },
-        "stationary": {
-          "path": "Kl4i/catalogue/grouped_10000/stationary/catalogue.json",
-          "trials": 10000,
-          "settled": 9995,
-          "poses": 174,
-          "groups": 39,
-          "grouping_model": "scoped-persistent-seated-energy-basins-v2"
-        }
+      "trials": 100,
+      "settled": 94,
+      "poses": 15,
+      "status_counts": {
+        "settled": 94,
+        "unsettled": 6
       },
-      "ungrouped_10000_simulations": {
-        "100mm_s": {
-          "belt_mode": "running",
-          "belt_speed_mm_s": 100.0,
-          "belt_speed_variation_mm_s": 3.0,
-          "group_poses": false,
-          "path": "Kl4i/simulations/20261110_10000/100mm_s",
-          "settled": 9939,
-          "signature": "f4fb12fcf8c39353354f94e63f06f61c3e3c3c8db05ab28d7905c1554844f3b2",
-          "simulator_commit": "72b1ba08aa9b317804cd60e1e2ae6e636910f3fd",
-          "status_counts": {
-            "settled": 9939,
-            "unsettled": 61
-          },
-          "trials": 10000
-        },
-        "static": {
-          "belt_mode": "stopped",
-          "belt_speed_mm_s": 0.0,
-          "belt_speed_variation_mm_s": 0.0,
-          "group_poses": false,
-          "path": "Kl4i/simulations/20261110_10000/static",
-          "settled": 9995,
-          "signature": "d7d282400a518ec17131f7a6bf46691c610207214e7a90c5dc993cdd128d164e",
-          "simulator_commit": "72b1ba08aa9b317804cd60e1e2ae6e636910f3fd",
-          "status_counts": {
-            "settled_stationary": 9995,
-            "unsettled_stationary": 5
-          },
-          "trials": 10000
-        }
-      }
+      "source_stl_sha256": "3b1586a009406e6108f590bbe6316004d9a6a18944d92b64d5f2e5acdff6e831",
+      "raw_trials_sha256": "80366096595d1a25e3d7d4c84c509c7a8baa7c822d9471e7f678cc4b67c9dde8",
+      "path": "Kl4i/README.md",
+      "catalogue": "Kl4i/poses.json"
     },
     {
       "workpiece": "Qf1i",
-      "status": "complete",
-      "grouped_10000_catalogues": {
-        "moving": {
-          "path": "Qf1i/catalogue/grouped_10000/moving/catalogue.json",
-          "trials": 10000,
-          "settled": 9991,
-          "poses": 6,
-          "groups": 6,
-          "grouping_model": "observed-seated-geodesic-basins-v1"
-        },
-        "stationary": {
-          "path": "Qf1i/catalogue/grouped_10000/stationary/catalogue.json",
-          "trials": 10000,
-          "settled": 9943,
-          "poses": 10,
-          "groups": 6,
-          "grouping_model": "observed-seated-geodesic-basins-v1"
-        }
+      "trials": 100,
+      "settled": 100,
+      "poses": 4,
+      "status_counts": {
+        "settled": 100
       },
-      "ungrouped_10000_simulations": {
-        "100mm_s": {
-          "belt_mode": "running",
-          "belt_speed_mm_s": 100.0,
-          "belt_speed_variation_mm_s": 3.0,
-          "group_poses": false,
-          "path": "Qf1i/simulations/20261107_10000/100mm_s",
-          "settled": 9991,
-          "signature": "bfe9c480fc1c47e395e8b9ff3b90b8adb4268d3d1de196c45391787ce7345b81",
-          "simulator_commit": "72b1ba08aa9b317804cd60e1e2ae6e636910f3fd",
-          "status_counts": {
-            "settled": 9991,
-            "unsettled": 9
-          },
-          "trials": 10000
-        },
-        "static": {
-          "belt_mode": "stopped",
-          "belt_speed_mm_s": 0.0,
-          "belt_speed_variation_mm_s": 0.0,
-          "group_poses": false,
-          "path": "Qf1i/simulations/20261107_10000/static",
-          "settled": 9943,
-          "signature": "8819e355400cca3800edbd2174043d55a2609184b893717a133ce26808cb29be",
-          "simulator_commit": "72b1ba08aa9b317804cd60e1e2ae6e636910f3fd",
-          "status_counts": {
-            "settled_stationary": 9943,
-            "unsettled_stationary": 57
-          },
-          "trials": 10000
-        }
-      }
+      "source_stl_sha256": "6c91ddc3f0da826cbbce9e657ee3fcc39f394adf7eaabd5bcde3419747008266",
+      "raw_trials_sha256": "b8e3c459ccb16b16ded3e9a2c3539b1d84592fb09afd2b0aaa871f47fe3341ce",
+      "path": "Qf1i/README.md",
+      "catalogue": "Qf1i/poses.json"
     },
     {
       "workpiece": "Qf2a",
-      "status": "complete",
-      "grouped_10000_catalogues": {
-        "moving": {
-          "path": "Qf2a/catalogue/grouped_10000/moving/catalogue.json",
-          "trials": 10000,
-          "settled": 9997,
-          "poses": 12,
-          "groups": 12,
-          "grouping_model": "observed-seated-geodesic-basins-v1"
-        },
-        "stationary": {
-          "path": "Qf2a/catalogue/grouped_10000/stationary/catalogue.json",
-          "trials": 10000,
-          "settled": 9971,
-          "poses": 29,
-          "groups": 22,
-          "grouping_model": "observed-seated-geodesic-basins-v1"
-        }
+      "trials": 100,
+      "settled": 100,
+      "poses": 10,
+      "status_counts": {
+        "settled": 100
       },
-      "ungrouped_10000_simulations": {
-        "100mm_s": {
-          "belt_mode": "running",
-          "belt_speed_mm_s": 100.0,
-          "belt_speed_variation_mm_s": 3.0,
-          "group_poses": false,
-          "path": "Qf2a/simulations/20261110_10000/100mm_s",
-          "settled": 9997,
-          "signature": "4b004bd182c5dae78a99f15d9a7da949ee24677487fdce96c5afd12e4d67993e",
-          "simulator_commit": "72b1ba08aa9b317804cd60e1e2ae6e636910f3fd",
-          "status_counts": {
-            "settled": 9997,
-            "stalled": 1,
-            "unsettled": 2
-          },
-          "trials": 10000
-        },
-        "static": {
-          "belt_mode": "stopped",
-          "belt_speed_mm_s": 0.0,
-          "belt_speed_variation_mm_s": 0.0,
-          "group_poses": false,
-          "path": "Qf2a/simulations/20261110_10000/static",
-          "settled": 9971,
-          "signature": "203a796d930868cbb2332c3b1bd524df061d7842f844579f2a3d0d8a4d2db1d4",
-          "simulator_commit": "72b1ba08aa9b317804cd60e1e2ae6e636910f3fd",
-          "status_counts": {
-            "settled_stationary": 9971,
-            "unsettled_stationary": 29
-          },
-          "trials": 10000
-        }
-      }
+      "source_stl_sha256": "b1f4448b82583ddeead119df5c4df5764268f553885e474d160a26f577c30219",
+      "raw_trials_sha256": "a36d66c3e4a6da23e079485e677760cc601f93ed990d44685ae7ad5032bcb243",
+      "path": "Qf2a/README.md",
+      "catalogue": "Qf2a/poses.json"
     },
     {
       "workpiece": "Qf4i",
-      "status": "complete",
-      "grouped_10000_catalogues": {
-        "moving": {
-          "path": "Qf4i/catalogue/grouped_10000/moving/catalogue.json",
-          "trials": 10000,
-          "settled": 9997,
-          "poses": 21,
-          "groups": 21,
-          "grouping_model": "observed-seated-geodesic-basins-v1"
-        },
-        "stationary": {
-          "path": "Qf4i/catalogue/grouped_10000/stationary/catalogue.json",
-          "trials": 10000,
-          "settled": 9994,
-          "poses": 29,
-          "groups": 29,
-          "grouping_model": "observed-seated-geodesic-basins-v1"
-        }
+      "trials": 100,
+      "settled": 100,
+      "poses": 16,
+      "status_counts": {
+        "settled": 100
       },
-      "ungrouped_10000_simulations": {
-        "100mm_s": {
-          "belt_mode": "running",
-          "belt_speed_mm_s": 100.0,
-          "belt_speed_variation_mm_s": 3.0,
-          "group_poses": false,
-          "path": "Qf4i/simulations/20261110_10000/100mm_s",
-          "settled": 9997,
-          "signature": "c5a8b6a9fad1853598f07597699e06d461de44d29d76acb44c9b65f314ad95ac",
-          "simulator_commit": "72b1ba08aa9b317804cd60e1e2ae6e636910f3fd",
-          "status_counts": {
-            "settled": 9997,
-            "unsettled": 3
-          },
-          "trials": 10000
-        },
-        "static": {
-          "belt_mode": "stopped",
-          "belt_speed_mm_s": 0.0,
-          "belt_speed_variation_mm_s": 0.0,
-          "group_poses": false,
-          "path": "Qf4i/simulations/20261110_10000/static",
-          "settled": 9994,
-          "signature": "4265ff14ecc738076abe76214fd80b07d3b039b8a600756649df0bdaa7da9210",
-          "simulator_commit": "72b1ba08aa9b317804cd60e1e2ae6e636910f3fd",
-          "status_counts": {
-            "settled_stationary": 9994,
-            "unsettled_stationary": 6
-          },
-          "trials": 10000
-        }
-      }
+      "source_stl_sha256": "0bd39cf417181214696cff701a76820a538e26db9131bf062df542ea143441a1",
+      "raw_trials_sha256": "b14e406122c1ddc60239b735a15d856acc4f2113ce9d85388e35e24e99e0177e",
+      "path": "Qf4i/README.md",
+      "catalogue": "Qf4i/poses.json"
     },
     {
       "workpiece": "Qk1a",
-      "status": "complete",
-      "grouped_10000_catalogues": {
-        "moving": {
-          "path": "Qk1a/catalogue/grouped_10000/moving/catalogue.json",
-          "trials": 10000,
-          "settled": 9953,
-          "poses": 21,
-          "groups": 8,
-          "grouping_model": "observed-seated-geodesic-basins-v1"
-        },
-        "stationary": {
-          "path": "Qk1a/catalogue/grouped_10000/stationary/catalogue.json",
-          "trials": 10000,
-          "settled": 9899,
-          "poses": 75,
-          "groups": 41,
-          "grouping_model": "observed-seated-geodesic-basins-v1"
-        }
+      "trials": 100,
+      "settled": 65,
+      "poses": 11,
+      "status_counts": {
+        "settled": 65,
+        "unsettled": 35
       },
-      "ungrouped_10000_simulations": {
-        "100mm_s": {
-          "belt_mode": "running",
-          "belt_speed_mm_s": 100.0,
-          "belt_speed_variation_mm_s": 3.0,
-          "group_poses": false,
-          "path": "Qk1a/simulations/20261107_10000/100mm_s",
-          "settled": 9953,
-          "signature": "d4d0194cefc714977ddd7abbdeaa1fe7d11efd161dd61c176756010c66fad28a",
-          "simulator_commit": "72b1ba08aa9b317804cd60e1e2ae6e636910f3fd",
-          "status_counts": {
-            "settled": 9953,
-            "unsettled": 47
-          },
-          "trials": 10000
-        },
-        "static": {
-          "belt_mode": "stopped",
-          "belt_speed_mm_s": 0.0,
-          "belt_speed_variation_mm_s": 0.0,
-          "group_poses": false,
-          "path": "Qk1a/simulations/20261107_10000/static",
-          "settled": 9899,
-          "signature": "0feb6302d744eb9889d7fd3d376baad734b8354e918080cfd0e9a0abd42e6cef",
-          "simulator_commit": "72b1ba08aa9b317804cd60e1e2ae6e636910f3fd",
-          "status_counts": {
-            "settled_stationary": 9899,
-            "unsettled_stationary": 101
-          },
-          "trials": 10000
-        }
-      }
+      "source_stl_sha256": "d9ecf28b323ede64356d933d0f7b91f69848c4f6ba34b742888bbbc1c90461f0",
+      "raw_trials_sha256": "034601f6c3141feed81b22d062fa1cd51f5bc5e099d9a3961ea7f482f61535fe",
+      "path": "Qk1a/README.md",
+      "catalogue": "Qk1a/poses.json"
     },
     {
       "workpiece": "Qk2i",
-      "status": "complete",
-      "grouped_10000_catalogues": {
-        "moving": {
-          "path": "Qk2i/catalogue/grouped_10000/moving/catalogue.json",
-          "trials": 10000,
-          "settled": 9998,
-          "poses": 19,
-          "groups": 19,
-          "grouping_model": "observed-seated-geodesic-basins-v1"
-        },
-        "stationary": {
-          "path": "Qk2i/catalogue/grouped_10000/stationary/catalogue.json",
-          "trials": 10000,
-          "settled": 9977,
-          "poses": 46,
-          "groups": 34,
-          "grouping_model": "observed-seated-geodesic-basins-v1"
-        }
+      "trials": 100,
+      "settled": 99,
+      "poses": 15,
+      "status_counts": {
+        "settled": 99,
+        "unsettled": 1
       },
-      "ungrouped_10000_simulations": {
-        "100mm_s": {
-          "belt_mode": "running",
-          "belt_speed_mm_s": 100.0,
-          "belt_speed_variation_mm_s": 3.0,
-          "group_poses": false,
-          "path": "Qk2i/simulations/20261110_10000/100mm_s",
-          "settled": 9998,
-          "signature": "526bfd0f69c8ecd5ef011da88f170eece36fde1bc14c0b06cffc8275aa270129",
-          "simulator_commit": "72b1ba08aa9b317804cd60e1e2ae6e636910f3fd",
-          "status_counts": {
-            "settled": 9998,
-            "unsettled": 2
-          },
-          "trials": 10000
-        },
-        "static": {
-          "belt_mode": "stopped",
-          "belt_speed_mm_s": 0.0,
-          "belt_speed_variation_mm_s": 0.0,
-          "group_poses": false,
-          "path": "Qk2i/simulations/20261110_10000/static",
-          "settled": 9977,
-          "signature": "b4baf47a211bf296136e8a2d49b5ddc35151e7bca7eaeea1722ca0aa232e76b2",
-          "simulator_commit": "72b1ba08aa9b317804cd60e1e2ae6e636910f3fd",
-          "status_counts": {
-            "settled_stationary": 9977,
-            "unsettled_stationary": 23
-          },
-          "trials": 10000
-        }
-      }
+      "source_stl_sha256": "1487c64a4824ec3e6d8fd7b49c590dec8ce4306d4761aaece9f2cd2f703891d8",
+      "raw_trials_sha256": "a768b0e5dd1518f30ff5a30c313ae67326d75c3467d55aea18aee6404e38adfc",
+      "path": "Qk2i/README.md",
+      "catalogue": "Qk2i/poses.json"
     },
     {
       "workpiece": "Qk4a",
-      "status": "complete",
-      "grouped_10000_catalogues": {
-        "moving": {
-          "path": "Qk4a/catalogue/grouped_10000/moving/catalogue.json",
-          "trials": 10000,
-          "settled": 9993,
-          "poses": 27,
-          "groups": 27,
-          "grouping_model": "observed-seated-geodesic-basins-v1"
-        },
-        "stationary": {
-          "path": "Qk4a/catalogue/grouped_10000/stationary/catalogue.json",
-          "trials": 10000,
-          "settled": 9984,
-          "poses": 46,
-          "groups": 40,
-          "grouping_model": "observed-seated-geodesic-basins-v1"
-        }
+      "trials": 100,
+      "settled": 100,
+      "poses": 21,
+      "status_counts": {
+        "settled": 100
       },
-      "ungrouped_10000_simulations": {
-        "100mm_s": {
-          "belt_mode": "running",
-          "belt_speed_mm_s": 100.0,
-          "belt_speed_variation_mm_s": 3.0,
-          "group_poses": false,
-          "path": "Qk4a/simulations/20261110_10000/100mm_s",
-          "settled": 9993,
-          "signature": "37678027c643942f4dba111f451dce8678b7110ce5219efc9c1277fd8fface93",
-          "simulator_commit": "72b1ba08aa9b317804cd60e1e2ae6e636910f3fd",
-          "status_counts": {
-            "settled": 9993,
-            "unsettled": 7
-          },
-          "trials": 10000
-        },
-        "static": {
-          "belt_mode": "stopped",
-          "belt_speed_mm_s": 0.0,
-          "belt_speed_variation_mm_s": 0.0,
-          "group_poses": false,
-          "path": "Qk4a/simulations/20261110_10000/static",
-          "settled": 9984,
-          "signature": "6f37c17ba99684711872f7a5660ad27fae8cb24cb7863fd51bdbf3e6c63020c7",
-          "simulator_commit": "72b1ba08aa9b317804cd60e1e2ae6e636910f3fd",
-          "status_counts": {
-            "settled_stationary": 9984,
-            "unsettled_stationary": 16
-          },
-          "trials": 10000
-        }
-      }
+      "source_stl_sha256": "c3ee67ba9661bbd25c956c3e6df148d1660d35c8134e8975088267d8f78fa686",
+      "raw_trials_sha256": "539f939a052281976fa3cd70f7bb15d834dafde98b9ec61a5068fc128a6c3eae",
+      "path": "Qk4a/README.md",
+      "catalogue": "Qk4a/poses.json"
     },
     {
       "workpiece": "Ql1i",
-      "status": "complete",
-      "grouped_10000_catalogues": {
-        "moving": {
-          "path": "Ql1i/catalogue/grouped_10000/moving/catalogue.json",
-          "trials": 10000,
-          "settled": 9992,
-          "poses": 6,
-          "groups": 6,
-          "grouping_model": "observed-seated-geodesic-basins-v1"
-        },
-        "stationary": {
-          "path": "Ql1i/catalogue/grouped_10000/stationary/catalogue.json",
-          "trials": 10000,
-          "settled": 9995,
-          "poses": 7,
-          "groups": 6,
-          "grouping_model": "observed-seated-geodesic-basins-v1"
-        }
+      "trials": 100,
+      "settled": 100,
+      "poses": 5,
+      "status_counts": {
+        "settled": 100
       },
-      "ungrouped_10000_simulations": {
-        "100mm_s": {
-          "belt_mode": "running",
-          "belt_speed_mm_s": 100.0,
-          "belt_speed_variation_mm_s": 3.0,
-          "group_poses": false,
-          "path": "Ql1i/simulations/20261107_10000/100mm_s",
-          "settled": 9992,
-          "signature": "aa611a9e42e07da40f8adb4f33fa1cd2e0fdcbc9201c1fb58864f4ea5fe8b71d",
-          "simulator_commit": "72b1ba08aa9b317804cd60e1e2ae6e636910f3fd",
-          "status_counts": {
-            "settled": 9992,
-            "unsettled": 8
-          },
-          "trials": 10000
-        },
-        "static": {
-          "belt_mode": "stopped",
-          "belt_speed_mm_s": 0.0,
-          "belt_speed_variation_mm_s": 0.0,
-          "group_poses": false,
-          "path": "Ql1i/simulations/20261107_10000/static",
-          "settled": 9995,
-          "signature": "84b7aa325e84824b8e8655e0096d80f0f7dc3d8bc942a3c3d47ad95e37117a33",
-          "simulator_commit": "72b1ba08aa9b317804cd60e1e2ae6e636910f3fd",
-          "status_counts": {
-            "settled_stationary": 9995,
-            "unsettled_stationary": 5
-          },
-          "trials": 10000
-        }
-      }
+      "source_stl_sha256": "987c1187181172a4bd0b02265dd90c29c95f9ec8839a0515d2fbd5cc2245544c",
+      "raw_trials_sha256": "ed019edd40f9a23197c3bbb15a526e0d0ed78c906dd155c236383776e31cb0ad",
+      "path": "Ql1i/README.md",
+      "catalogue": "Ql1i/poses.json"
     },
     {
       "workpiece": "Ql2a",
-      "status": "complete",
-      "grouped_10000_catalogues": {
-        "moving": {
-          "path": "Ql2a/catalogue/grouped_10000/moving/catalogue.json",
-          "trials": 10000,
-          "settled": 9997,
-          "poses": 14,
-          "groups": 14,
-          "grouping_model": "observed-seated-geodesic-basins-v1"
-        },
-        "stationary": {
-          "path": "Ql2a/catalogue/grouped_10000/stationary/catalogue.json",
-          "trials": 10000,
-          "settled": 9997,
-          "poses": 22,
-          "groups": 18,
-          "grouping_model": "observed-seated-geodesic-basins-v1"
-        }
+      "trials": 100,
+      "settled": 99,
+      "poses": 8,
+      "status_counts": {
+        "settled": 99,
+        "unsettled": 1
       },
-      "ungrouped_10000_simulations": {
-        "100mm_s": {
-          "belt_mode": "running",
-          "belt_speed_mm_s": 100.0,
-          "belt_speed_variation_mm_s": 3.0,
-          "group_poses": false,
-          "path": "Ql2a/simulations/20261110_10000/100mm_s",
-          "settled": 9997,
-          "signature": "b1a9b7034a077fdc41d2730ca3eff39eb93684d60d3db73a27b3215557875f95",
-          "simulator_commit": "72b1ba08aa9b317804cd60e1e2ae6e636910f3fd",
-          "status_counts": {
-            "settled": 9997,
-            "unsettled": 3
-          },
-          "trials": 10000
-        },
-        "static": {
-          "belt_mode": "stopped",
-          "belt_speed_mm_s": 0.0,
-          "belt_speed_variation_mm_s": 0.0,
-          "group_poses": false,
-          "path": "Ql2a/simulations/20261110_10000/static",
-          "settled": 9997,
-          "signature": "7f59e8b3ca29f1803ed7e9f8111bd70179ba948c2d7a1d9bb964851fdd352c9a",
-          "simulator_commit": "72b1ba08aa9b317804cd60e1e2ae6e636910f3fd",
-          "status_counts": {
-            "settled_stationary": 9997,
-            "unsettled_stationary": 3
-          },
-          "trials": 10000
-        }
-      }
+      "source_stl_sha256": "3b0433b3546a7c2f504684c37e04f9d5001fa445558a74228864cf17ec4725c4",
+      "raw_trials_sha256": "799e6e17e870f845af35e2205e98650e2647791e7d0d5e35d4b3c7d721579019",
+      "path": "Ql2a/README.md",
+      "catalogue": "Ql2a/poses.json"
     },
     {
       "workpiece": "Ql4i",
-      "status": "complete",
-      "grouped_10000_catalogues": {
-        "moving": {
-          "path": "Ql4i/catalogue/grouped_10000/moving/catalogue.json",
-          "trials": 10000,
-          "settled": 10000,
-          "poses": 24,
-          "groups": 24,
-          "grouping_model": "observed-seated-geodesic-basins-v1"
-        },
-        "stationary": {
-          "path": "Ql4i/catalogue/grouped_10000/stationary/catalogue.json",
-          "trials": 10000,
-          "settled": 9997,
-          "poses": 40,
-          "groups": 26,
-          "grouping_model": "observed-seated-geodesic-basins-v1"
-        }
+      "trials": 100,
+      "settled": 100,
+      "poses": 11,
+      "status_counts": {
+        "settled": 100
       },
-      "ungrouped_10000_simulations": {
-        "100mm_s": {
-          "belt_mode": "running",
-          "belt_speed_mm_s": 100.0,
-          "belt_speed_variation_mm_s": 3.0,
-          "group_poses": false,
-          "path": "Ql4i/simulations/20261110_10000/100mm_s",
-          "settled": 10000,
-          "signature": "72c881e25da41aa74e242fd0e7b0e1922cc81eb266df056fd2bc5efc56cc7b0f",
-          "simulator_commit": "72b1ba08aa9b317804cd60e1e2ae6e636910f3fd",
-          "status_counts": {
-            "settled": 10000
-          },
-          "trials": 10000
-        },
-        "static": {
-          "belt_mode": "stopped",
-          "belt_speed_mm_s": 0.0,
-          "belt_speed_variation_mm_s": 0.0,
-          "group_poses": false,
-          "path": "Ql4i/simulations/20261110_10000/static",
-          "settled": 9997,
-          "signature": "02c8aa56db068e19981527e5d336e24d0f3da68a8c58a5f79c2e2153d6344e95",
-          "simulator_commit": "72b1ba08aa9b317804cd60e1e2ae6e636910f3fd",
-          "status_counts": {
-            "settled_stationary": 9997,
-            "unsettled_stationary": 3
-          },
-          "trials": 10000
-        }
-      }
+      "source_stl_sha256": "56d6ffc478806601b41f53c949e98b922b4b0e8bcadb1e8b6b62deeeea417ae5",
+      "raw_trials_sha256": "df9ff53838421cb7ee8bd95286da5b8fbddf1736330b421841b3bb0b31df07c7",
+      "path": "Ql4i/README.md",
+      "catalogue": "Ql4i/poses.json"
     },
     {
       "workpiece": "Rf1a",
-      "status": "complete",
-      "grouped_10000_catalogues": {
-        "moving": {
-          "path": "Rf1a/catalogue/grouped_10000/moving/catalogue.json",
-          "trials": 10000,
-          "settled": 10000,
-          "poses": 23,
-          "groups": 21,
-          "grouping_model": "observed-seated-geodesic-basins-v1"
-        },
-        "stationary": {
-          "path": "Rf1a/catalogue/grouped_10000/stationary/catalogue.json",
-          "trials": 10000,
-          "settled": 9988,
-          "poses": 33,
-          "groups": 27,
-          "grouping_model": "observed-seated-geodesic-basins-v1"
-        }
+      "trials": 100,
+      "settled": 100,
+      "poses": 16,
+      "status_counts": {
+        "settled": 100
       },
-      "ungrouped_10000_simulations": {
-        "100mm_s": {
-          "belt_mode": "running",
-          "belt_speed_mm_s": 100.0,
-          "belt_speed_variation_mm_s": 3.0,
-          "group_poses": false,
-          "path": "Rf1a/simulations/20261107_10000/100mm_s",
-          "settled": 10000,
-          "signature": "468a335834510b3a041342d962774da95c9a486f8f078fee19d98a1e7e656b98",
-          "simulator_commit": "72b1ba08aa9b317804cd60e1e2ae6e636910f3fd",
-          "status_counts": {
-            "settled": 10000
-          },
-          "trials": 10000
-        },
-        "static": {
-          "belt_mode": "stopped",
-          "belt_speed_mm_s": 0.0,
-          "belt_speed_variation_mm_s": 0.0,
-          "group_poses": false,
-          "path": "Rf1a/simulations/20261107_10000/static",
-          "settled": 9988,
-          "signature": "733fc91bc07438f486842ee13860b0ccd8e94f0f8cf73f9b27c165b3041ba4be",
-          "simulator_commit": "72b1ba08aa9b317804cd60e1e2ae6e636910f3fd",
-          "status_counts": {
-            "settled_stationary": 9988,
-            "unsettled_stationary": 12
-          },
-          "trials": 10000
-        }
-      }
+      "source_stl_sha256": "130bda10a9a24b2a8f263fb49c875733e7d544ed293922498c5c415fd3dfea39",
+      "raw_trials_sha256": "45d5115641bfc69ebb8e666cd22e44e6883a7dfc152e0cf5f9104f1552c9cd65",
+      "path": "Rf1a/README.md",
+      "catalogue": "Rf1a/poses.json"
     },
     {
       "workpiece": "Rf2i",
-      "status": "complete",
-      "grouped_10000_catalogues": {
-        "moving": {
-          "path": "Rf2i/catalogue/grouped_10000/moving/catalogue.json",
-          "trials": 10000,
-          "settled": 9999,
-          "poses": 14,
-          "groups": 14,
-          "grouping_model": "observed-seated-geodesic-basins-v1"
-        },
-        "stationary": {
-          "path": "Rf2i/catalogue/grouped_10000/stationary/catalogue.json",
-          "trials": 10000,
-          "settled": 9989,
-          "poses": 26,
-          "groups": 17,
-          "grouping_model": "observed-seated-geodesic-basins-v1"
-        }
+      "trials": 100,
+      "settled": 100,
+      "poses": 10,
+      "status_counts": {
+        "settled": 100
       },
-      "ungrouped_10000_simulations": {
-        "100mm_s": {
-          "belt_mode": "running",
-          "belt_speed_mm_s": 100.0,
-          "belt_speed_variation_mm_s": 3.0,
-          "group_poses": false,
-          "path": "Rf2i/simulations/20261110_10000/100mm_s",
-          "settled": 9999,
-          "signature": "ec0235260bd1f363c70fad07ff757fad046e71c364bf9f7fcc35a567eb765f5a",
-          "simulator_commit": "72b1ba08aa9b317804cd60e1e2ae6e636910f3fd",
-          "status_counts": {
-            "settled": 9999,
-            "unsettled": 1
-          },
-          "trials": 10000
-        },
-        "static": {
-          "belt_mode": "stopped",
-          "belt_speed_mm_s": 0.0,
-          "belt_speed_variation_mm_s": 0.0,
-          "group_poses": false,
-          "path": "Rf2i/simulations/20261110_10000/static",
-          "settled": 9989,
-          "signature": "bae5325f1aa3d1d179b575f4a6c3517635ac8eece1d2b81bd770b6df3cea6604",
-          "simulator_commit": "72b1ba08aa9b317804cd60e1e2ae6e636910f3fd",
-          "status_counts": {
-            "settled_stationary": 9989,
-            "unsettled_stationary": 11
-          },
-          "trials": 10000
-        }
-      }
+      "source_stl_sha256": "6611ee5b1d11672c0e8f6c8ff459428f914cc1e24fa7c903522aeb21ce449668",
+      "raw_trials_sha256": "e928092b56b512668db9c6545df4fd45db8ac092fee23afdba92435ab9feef84",
+      "path": "Rf2i/README.md",
+      "catalogue": "Rf2i/poses.json"
     },
     {
       "workpiece": "Rf3a",
-      "status": "complete",
-      "grouped_10000_catalogues": {
-        "moving": {
-          "path": "Rf3a/catalogue/grouped_10000/moving/catalogue.json",
-          "trials": 10000,
-          "settled": 10000,
-          "poses": 16,
-          "groups": 14,
-          "grouping_model": "observed-seated-geodesic-basins-v1"
-        },
-        "stationary": {
-          "path": "Rf3a/catalogue/grouped_10000/stationary/catalogue.json",
-          "trials": 10000,
-          "settled": 9993,
-          "poses": 17,
-          "groups": 15,
-          "grouping_model": "observed-seated-geodesic-basins-v1"
-        }
+      "trials": 100,
+      "settled": 100,
+      "poses": 8,
+      "status_counts": {
+        "settled": 100
       },
-      "ungrouped_10000_simulations": {
-        "100mm_s": {
-          "belt_mode": "running",
-          "belt_speed_mm_s": 100.0,
-          "belt_speed_variation_mm_s": 3.0,
-          "group_poses": false,
-          "path": "Rf3a/simulations/20261110_10000/100mm_s",
-          "settled": 10000,
-          "signature": "7f0a8e75a82cd37fba58444859833a40e431db9308824d3658810e13ac493b14",
-          "simulator_commit": "72b1ba08aa9b317804cd60e1e2ae6e636910f3fd",
-          "status_counts": {
-            "settled": 10000
-          },
-          "trials": 10000
-        },
-        "static": {
-          "belt_mode": "stopped",
-          "belt_speed_mm_s": 0.0,
-          "belt_speed_variation_mm_s": 0.0,
-          "group_poses": false,
-          "path": "Rf3a/simulations/20261110_10000/static",
-          "settled": 9993,
-          "signature": "19c9df85f82382fd449a22e480b1898604272cfb79e6c5d89e043252ff8425f6",
-          "simulator_commit": "72b1ba08aa9b317804cd60e1e2ae6e636910f3fd",
-          "status_counts": {
-            "settled_stationary": 9993,
-            "unsettled_stationary": 7
-          },
-          "trials": 10000
-        }
-      }
+      "source_stl_sha256": "f1d0c3e35966ce3f2ab6a00848e0672eead5c3faed6ac3c2c71599e04328de18",
+      "raw_trials_sha256": "417a64f7ae79c945d1f6746545682d5e987a78b2b723e37d9bac7acc14ca2289",
+      "path": "Rf3a/README.md",
+      "catalogue": "Rf3a/poses.json"
     },
     {
       "workpiece": "Rf4i",
-      "status": "complete",
-      "grouped_10000_catalogues": {
-        "moving": {
-          "path": "Rf4i/catalogue/grouped_10000/moving/catalogue.json",
-          "trials": 10000,
-          "settled": 10000,
-          "poses": 20,
-          "groups": 20,
-          "grouping_model": "observed-seated-geodesic-basins-v1"
-        },
-        "stationary": {
-          "path": "Rf4i/catalogue/grouped_10000/stationary/catalogue.json",
-          "trials": 10000,
-          "settled": 9995,
-          "poses": 26,
-          "groups": 25,
-          "grouping_model": "observed-seated-geodesic-basins-v1"
-        }
+      "trials": 100,
+      "settled": 100,
+      "poses": 16,
+      "status_counts": {
+        "settled": 100
       },
-      "ungrouped_10000_simulations": {
-        "100mm_s": {
-          "belt_mode": "running",
-          "belt_speed_mm_s": 100.0,
-          "belt_speed_variation_mm_s": 3.0,
-          "group_poses": false,
-          "path": "Rf4i/simulations/20261110_10000/100mm_s",
-          "settled": 10000,
-          "signature": "f22508cbe46b294bb8bc1a26373b5a55c8f61da99cea2714bfd74eea1ac419df",
-          "simulator_commit": "72b1ba08aa9b317804cd60e1e2ae6e636910f3fd",
-          "status_counts": {
-            "settled": 10000
-          },
-          "trials": 10000
-        },
-        "static": {
-          "belt_mode": "stopped",
-          "belt_speed_mm_s": 0.0,
-          "belt_speed_variation_mm_s": 0.0,
-          "group_poses": false,
-          "path": "Rf4i/simulations/20261110_10000/static",
-          "settled": 9995,
-          "signature": "8a352d8860c668c3dc35702eecc451cd56f7edd23a3c9f37fbc60db4dda8aeac",
-          "simulator_commit": "72b1ba08aa9b317804cd60e1e2ae6e636910f3fd",
-          "status_counts": {
-            "settled_stationary": 9995,
-            "unsettled_stationary": 5
-          },
-          "trials": 10000
-        }
-      }
+      "source_stl_sha256": "32931a56610683b5008af43f249285b7020566283292fd1cde2bc0dda0fbab3d",
+      "raw_trials_sha256": "581806df85e72e0ac88c87f9e0d64c71ab4d3dfc23da2db1539073a38b28120b",
+      "path": "Rf4i/README.md",
+      "catalogue": "Rf4i/poses.json"
     },
     {
       "workpiece": "Rk1a",
-      "status": "complete",
-      "grouped_10000_catalogues": {
-        "moving": {
-          "path": "Rk1a/catalogue/grouped_10000/moving/catalogue.json",
-          "trials": 10000,
-          "settled": 9998,
-          "poses": 42,
-          "groups": 34,
-          "grouping_model": "observed-seated-geodesic-basins-v1"
-        },
-        "stationary": {
-          "path": "Rk1a/catalogue/grouped_10000/stationary/catalogue.json",
-          "trials": 10000,
-          "settled": 9970,
-          "poses": 107,
-          "groups": 89,
-          "grouping_model": "observed-seated-geodesic-basins-v1"
-        }
+      "trials": 100,
+      "settled": 97,
+      "poses": 22,
+      "status_counts": {
+        "settled": 97,
+        "unsettled": 3
       },
-      "ungrouped_10000_simulations": {
-        "100mm_s": {
-          "belt_mode": "running",
-          "belt_speed_mm_s": 100.0,
-          "belt_speed_variation_mm_s": 3.0,
-          "group_poses": false,
-          "path": "Rk1a/simulations/20261107_10000/100mm_s",
-          "settled": 9998,
-          "signature": "520f4368654373908732a3cee7e4aeab5896d86b11571722a35873f9a3a78edb",
-          "simulator_commit": "72b1ba08aa9b317804cd60e1e2ae6e636910f3fd",
-          "status_counts": {
-            "settled": 9998,
-            "unsettled": 2
-          },
-          "trials": 10000
-        },
-        "static": {
-          "belt_mode": "stopped",
-          "belt_speed_mm_s": 0.0,
-          "belt_speed_variation_mm_s": 0.0,
-          "group_poses": false,
-          "path": "Rk1a/simulations/20261107_10000/static",
-          "settled": 9970,
-          "signature": "df4c16a9dc0d43f191f271bdc169744c472347cad42d7625db52a9ea6dc84b72",
-          "simulator_commit": "72b1ba08aa9b317804cd60e1e2ae6e636910f3fd",
-          "status_counts": {
-            "settled_stationary": 9970,
-            "unsettled_stationary": 30
-          },
-          "trials": 10000
-        }
-      }
+      "source_stl_sha256": "f707cddf3a9c7e90a1dd8751982a4add17d0be28b4cdc8bab7eba04d9544ad0e",
+      "raw_trials_sha256": "61b26c11658c16404a33700e2ac6140d3a6cdcaf47bfb136f97f8ffb5576340d",
+      "path": "Rk1a/README.md",
+      "catalogue": "Rk1a/poses.json"
     },
     {
       "workpiece": "Rk2i",
-      "status": "complete",
-      "grouped_10000_catalogues": {
-        "moving": {
-          "path": "Rk2i/catalogue/grouped_10000/moving/catalogue.json",
-          "trials": 10000,
-          "settled": 9997,
-          "poses": 12,
-          "groups": 12,
-          "grouping_model": "observed-seated-geodesic-basins-v1"
-        },
-        "stationary": {
-          "path": "Rk2i/catalogue/grouped_10000/stationary/catalogue.json",
-          "trials": 10000,
-          "settled": 9985,
-          "poses": 24,
-          "groups": 18,
-          "grouping_model": "observed-seated-geodesic-basins-v1"
-        }
+      "trials": 100,
+      "settled": 100,
+      "poses": 12,
+      "status_counts": {
+        "settled": 100
       },
-      "ungrouped_10000_simulations": {
-        "100mm_s": {
-          "belt_mode": "running",
-          "belt_speed_mm_s": 100.0,
-          "belt_speed_variation_mm_s": 3.0,
-          "group_poses": false,
-          "path": "Rk2i/simulations/20261110_10000/100mm_s",
-          "settled": 9997,
-          "signature": "0660e46e4539070e1b48745d2e723984798dedaad64421785e37e4b7ad7309a5",
-          "simulator_commit": "72b1ba08aa9b317804cd60e1e2ae6e636910f3fd",
-          "status_counts": {
-            "settled": 9997,
-            "unsettled": 3
-          },
-          "trials": 10000
-        },
-        "static": {
-          "belt_mode": "stopped",
-          "belt_speed_mm_s": 0.0,
-          "belt_speed_variation_mm_s": 0.0,
-          "group_poses": false,
-          "path": "Rk2i/simulations/20261110_10000/static",
-          "settled": 9985,
-          "signature": "3be0f10f7d3c8c6a2350a1c0ed9f274d354f9c7ec428026c5effb8fe2d622bd1",
-          "simulator_commit": "72b1ba08aa9b317804cd60e1e2ae6e636910f3fd",
-          "status_counts": {
-            "settled_stationary": 9985,
-            "unsettled_stationary": 15
-          },
-          "trials": 10000
-        }
-      }
+      "source_stl_sha256": "a345b49394e9deaf218011ad521dcef7df5f00a42d9e35f938aa4789c6a7e9e4",
+      "raw_trials_sha256": "c573bef068e346a687ed420b4c42cc5832899842c2fc52859e328f11b9eff1fa",
+      "path": "Rk2i/README.md",
+      "catalogue": "Rk2i/poses.json"
     },
     {
       "workpiece": "Rk3a",
-      "status": "complete",
-      "grouped_10000_catalogues": {
-        "moving": {
-          "path": "Rk3a/catalogue/grouped_10000/moving/catalogue.json",
-          "trials": 10000,
-          "settled": 9995,
-          "poses": 21,
-          "groups": 17,
-          "grouping_model": "observed-seated-geodesic-basins-v1"
-        },
-        "stationary": {
-          "path": "Rk3a/catalogue/grouped_10000/stationary/catalogue.json",
-          "trials": 10000,
-          "settled": 9975,
-          "poses": 48,
-          "groups": 29,
-          "grouping_model": "observed-seated-geodesic-basins-v1"
-        }
+      "trials": 100,
+      "settled": 96,
+      "poses": 15,
+      "status_counts": {
+        "settled": 96,
+        "unsettled": 4
       },
-      "ungrouped_10000_simulations": {
-        "100mm_s": {
-          "belt_mode": "running",
-          "belt_speed_mm_s": 100.0,
-          "belt_speed_variation_mm_s": 3.0,
-          "group_poses": false,
-          "path": "Rk3a/simulations/20261110_10000/100mm_s",
-          "settled": 9995,
-          "signature": "d377bc4025749f7cbcf03bf1f4ef5169f1377acb7d9b919c3aafb8861d77cf0c",
-          "simulator_commit": "72b1ba08aa9b317804cd60e1e2ae6e636910f3fd",
-          "status_counts": {
-            "settled": 9995,
-            "unsettled": 5
-          },
-          "trials": 10000
-        },
-        "static": {
-          "belt_mode": "stopped",
-          "belt_speed_mm_s": 0.0,
-          "belt_speed_variation_mm_s": 0.0,
-          "group_poses": false,
-          "path": "Rk3a/simulations/20261110_10000/static",
-          "settled": 9975,
-          "signature": "2b0967294d7073b9f2a03b0c3ea286f44c66230f2e272f252d464660dd8d691e",
-          "simulator_commit": "72b1ba08aa9b317804cd60e1e2ae6e636910f3fd",
-          "status_counts": {
-            "settled_stationary": 9975,
-            "unsettled_stationary": 25
-          },
-          "trials": 10000
-        }
-      }
+      "source_stl_sha256": "7ea84f90d1f61c9f5eb62b3422d79c39ebfbf3fe4be5856f024515fbfcf06d2a",
+      "raw_trials_sha256": "aa4e8203d7325d6b60e64cfc3de1154de4951b370bf8b504e73b77f5a347ab58",
+      "path": "Rk3a/README.md",
+      "catalogue": "Rk3a/poses.json"
     },
     {
       "workpiece": "Rk4i",
-      "status": "complete",
-      "grouped_10000_catalogues": {
-        "moving": {
-          "path": "Rk4i/catalogue/grouped_10000/moving/catalogue.json",
-          "trials": 10000,
-          "settled": 9996,
-          "poses": 24,
-          "groups": 24,
-          "grouping_model": "observed-seated-geodesic-basins-v1"
-        },
-        "stationary": {
-          "path": "Rk4i/catalogue/grouped_10000/stationary/catalogue.json",
-          "trials": 10000,
-          "settled": 9965,
-          "poses": 63,
-          "groups": 43,
-          "grouping_model": "observed-seated-geodesic-basins-v1"
-        }
+      "trials": 100,
+      "settled": 100,
+      "poses": 19,
+      "status_counts": {
+        "settled": 100
       },
-      "ungrouped_10000_simulations": {
-        "100mm_s": {
-          "belt_mode": "running",
-          "belt_speed_mm_s": 100.0,
-          "belt_speed_variation_mm_s": 3.0,
-          "group_poses": false,
-          "path": "Rk4i/simulations/20261110_10000/100mm_s",
-          "settled": 9996,
-          "signature": "b99292010b12a2e606204c3b646cabc167f794357168ec6d415ce9fef28b32cd",
-          "simulator_commit": "72b1ba08aa9b317804cd60e1e2ae6e636910f3fd",
-          "status_counts": {
-            "settled": 9996,
-            "unsettled": 4
-          },
-          "trials": 10000
-        },
-        "static": {
-          "belt_mode": "stopped",
-          "belt_speed_mm_s": 0.0,
-          "belt_speed_variation_mm_s": 0.0,
-          "group_poses": false,
-          "path": "Rk4i/simulations/20261110_10000/static",
-          "settled": 9965,
-          "signature": "82f632be8047721904837a12e00ff170c09feac56fbddd5a3cb00a8942b3d390",
-          "simulator_commit": "72b1ba08aa9b317804cd60e1e2ae6e636910f3fd",
-          "status_counts": {
-            "settled_stationary": 9965,
-            "unsettled_stationary": 35
-          },
-          "trials": 10000
-        }
-      }
+      "source_stl_sha256": "fc3c92557fa2d2f186ac63153a578dd4ce7ad1778c7feef4dd7d5c4340371c48",
+      "raw_trials_sha256": "ec0d5dc61a8105beb14273f6eba950b437e1f1c9e0526b1fdbd00b16c2970fbf",
+      "path": "Rk4i/README.md",
+      "catalogue": "Rk4i/poses.json"
     },
     {
       "workpiece": "Rl1a",
-      "status": "complete",
-      "grouped_10000_catalogues": {
-        "moving": {
-          "path": "Rl1a/catalogue/grouped_10000/moving/catalogue.json",
-          "trials": 10000,
-          "settled": 9996,
-          "poses": 31,
-          "groups": 27,
-          "grouping_model": "observed-seated-geodesic-basins-v1"
-        },
-        "stationary": {
-          "path": "Rl1a/catalogue/grouped_10000/stationary/catalogue.json",
-          "trials": 10000,
-          "settled": 9994,
-          "poses": 46,
-          "groups": 39,
-          "grouping_model": "observed-seated-geodesic-basins-v1"
-        }
+      "trials": 100,
+      "settled": 95,
+      "poses": 5,
+      "status_counts": {
+        "settled": 95,
+        "unsettled": 5
       },
-      "ungrouped_10000_simulations": {
-        "100mm_s": {
-          "belt_mode": "running",
-          "belt_speed_mm_s": 100.0,
-          "belt_speed_variation_mm_s": 3.0,
-          "group_poses": false,
-          "path": "Rl1a/simulations/20261107_10000/100mm_s",
-          "settled": 9996,
-          "signature": "f390c369390dd426171d369b3f8173eca9a300fbf6f75b8ab34ce8f527cb28ef",
-          "simulator_commit": "72b1ba08aa9b317804cd60e1e2ae6e636910f3fd",
-          "status_counts": {
-            "settled": 9996,
-            "unsettled": 4
-          },
-          "trials": 10000
-        },
-        "static": {
-          "belt_mode": "stopped",
-          "belt_speed_mm_s": 0.0,
-          "belt_speed_variation_mm_s": 0.0,
-          "group_poses": false,
-          "path": "Rl1a/simulations/20261107_10000/static",
-          "settled": 9994,
-          "signature": "f74e8bca637a26fe3bbdb228e7a279109432020eed12d779ae558a617f9a63ce",
-          "simulator_commit": "72b1ba08aa9b317804cd60e1e2ae6e636910f3fd",
-          "status_counts": {
-            "settled_stationary": 9994,
-            "unsettled_stationary": 6
-          },
-          "trials": 10000
-        }
-      }
+      "source_stl_sha256": "c1c451567811fd06e5ff20ff1d1636c5c9e6edf195ed7188dfda97a20023b99b",
+      "raw_trials_sha256": "b408fbeac90f75d1f99a2848f5fec8e436b5d452ff8d4685a5c92416ccf11ee9",
+      "path": "Rl1a/README.md",
+      "catalogue": "Rl1a/poses.json"
     },
     {
       "workpiece": "Rl2i",
-      "status": "complete",
-      "grouped_10000_catalogues": {
-        "moving": {
-          "path": "Rl2i/catalogue/grouped_10000/moving/catalogue.json",
-          "trials": 10000,
-          "settled": 9985,
-          "poses": 12,
-          "groups": 12,
-          "grouping_model": "observed-seated-geodesic-basins-v1"
-        },
-        "stationary": {
-          "path": "Rl2i/catalogue/grouped_10000/stationary/catalogue.json",
-          "trials": 10000,
-          "settled": 9995,
-          "poses": 27,
-          "groups": 12,
-          "grouping_model": "observed-seated-geodesic-basins-v1"
-        }
+      "trials": 100,
+      "settled": 99,
+      "poses": 9,
+      "status_counts": {
+        "settled": 99,
+        "unsettled": 1
       },
-      "ungrouped_10000_simulations": {
-        "100mm_s": {
-          "belt_mode": "running",
-          "belt_speed_mm_s": 100.0,
-          "belt_speed_variation_mm_s": 3.0,
-          "group_poses": false,
-          "path": "Rl2i/simulations/20261110_10000/100mm_s",
-          "settled": 9985,
-          "signature": "aea27081bb0d80389fd55300c62c805565d4a50d4c73a2ca8a182b4c6a4079fb",
-          "simulator_commit": "72b1ba08aa9b317804cd60e1e2ae6e636910f3fd",
-          "status_counts": {
-            "settled": 9985,
-            "unsettled": 15
-          },
-          "trials": 10000
-        },
-        "static": {
-          "belt_mode": "stopped",
-          "belt_speed_mm_s": 0.0,
-          "belt_speed_variation_mm_s": 0.0,
-          "group_poses": false,
-          "path": "Rl2i/simulations/20261110_10000/static",
-          "settled": 9995,
-          "signature": "57b7eb7dd8da6b9f860c3d85769dab301d39cf4984997c91a7f3a5750d8d829c",
-          "simulator_commit": "72b1ba08aa9b317804cd60e1e2ae6e636910f3fd",
-          "status_counts": {
-            "settled_stationary": 9995,
-            "unsettled_stationary": 5
-          },
-          "trials": 10000
-        }
-      }
+      "source_stl_sha256": "3d54a53a22845fa6f361763dbe039032f99677e0cd3ee3213c42473f04eb0027",
+      "raw_trials_sha256": "7ec6fad5f1d57499c63f3b1bc1ab7cb795c027b459d74037d348486a6d35e0a6",
+      "path": "Rl2i/README.md",
+      "catalogue": "Rl2i/poses.json"
     },
     {
       "workpiece": "Rl3a",
-      "status": "complete",
-      "grouped_10000_catalogues": {
-        "moving": {
-          "path": "Rl3a/catalogue/grouped_10000/moving/catalogue.json",
-          "trials": 10000,
-          "settled": 10000,
-          "poses": 20,
-          "groups": 15,
-          "grouping_model": "observed-seated-geodesic-basins-v1"
-        },
-        "stationary": {
-          "path": "Rl3a/catalogue/grouped_10000/stationary/catalogue.json",
-          "trials": 10000,
-          "settled": 9997,
-          "poses": 30,
-          "groups": 15,
-          "grouping_model": "observed-seated-geodesic-basins-v1"
-        }
+      "trials": 100,
+      "settled": 100,
+      "poses": 9,
+      "status_counts": {
+        "settled": 100
       },
-      "ungrouped_10000_simulations": {
-        "100mm_s": {
-          "belt_mode": "running",
-          "belt_speed_mm_s": 100.0,
-          "belt_speed_variation_mm_s": 3.0,
-          "group_poses": false,
-          "path": "Rl3a/simulations/20261110_10000/100mm_s",
-          "settled": 10000,
-          "signature": "79527ab3f5d13c4cde9611114c98f97c35556642cd3281396019775fd3f54d58",
-          "simulator_commit": "72b1ba08aa9b317804cd60e1e2ae6e636910f3fd",
-          "status_counts": {
-            "settled": 10000
-          },
-          "trials": 10000
-        },
-        "static": {
-          "belt_mode": "stopped",
-          "belt_speed_mm_s": 0.0,
-          "belt_speed_variation_mm_s": 0.0,
-          "group_poses": false,
-          "path": "Rl3a/simulations/20261110_10000/static",
-          "settled": 9997,
-          "signature": "0825b42ac3b53be228428399845393939aed87e4a45b2a5644bb07ac95d5e6a3",
-          "simulator_commit": "72b1ba08aa9b317804cd60e1e2ae6e636910f3fd",
-          "status_counts": {
-            "settled_stationary": 9997,
-            "unsettled_stationary": 3
-          },
-          "trials": 10000
-        }
-      }
+      "source_stl_sha256": "cfc3d8844e367f6562947b8a0d61f2ab13522a5aebcaa64a8fbefe031ab18e99",
+      "raw_trials_sha256": "d64a78e5b9e8f4a80ad0ed3b4f0068f8b1995af07fd76fb3515f9e022e393086",
+      "path": "Rl3a/README.md",
+      "catalogue": "Rl3a/poses.json"
     },
     {
       "workpiece": "Rl4i",
-      "status": "complete",
-      "grouped_10000_catalogues": {
-        "moving": {
-          "path": "Rl4i/catalogue/grouped_10000/moving/catalogue.json",
-          "trials": 10000,
-          "settled": 10000,
-          "poses": 22,
-          "groups": 21,
-          "grouping_model": "observed-seated-geodesic-basins-v1"
-        },
-        "stationary": {
-          "path": "Rl4i/catalogue/grouped_10000/stationary/catalogue.json",
-          "trials": 10000,
-          "settled": 9999,
-          "poses": 29,
-          "groups": 24,
-          "grouping_model": "observed-seated-geodesic-basins-v1"
-        }
+      "trials": 100,
+      "settled": 100,
+      "poses": 9,
+      "status_counts": {
+        "settled": 100
       },
-      "ungrouped_10000_simulations": {
-        "100mm_s": {
-          "belt_mode": "running",
-          "belt_speed_mm_s": 100.0,
-          "belt_speed_variation_mm_s": 3.0,
-          "group_poses": false,
-          "path": "Rl4i/simulations/20261110_10000/100mm_s",
-          "settled": 10000,
-          "signature": "d36f3dab533425b72befd91af6676d1e411e3c5f0a0a6228b2eb7dea55537da7",
-          "simulator_commit": "72b1ba08aa9b317804cd60e1e2ae6e636910f3fd",
-          "status_counts": {
-            "settled": 10000
-          },
-          "trials": 10000
-        },
-        "static": {
-          "belt_mode": "stopped",
-          "belt_speed_mm_s": 0.0,
-          "belt_speed_variation_mm_s": 0.0,
-          "group_poses": false,
-          "path": "Rl4i/simulations/20261110_10000/static",
-          "settled": 9999,
-          "signature": "ed8ad4c305ed406d26815d44366ec9b0074154efd13bd9d6a7d3186e2d7a644b",
-          "simulator_commit": "72b1ba08aa9b317804cd60e1e2ae6e636910f3fd",
-          "status_counts": {
-            "settled_stationary": 9999,
-            "unsettled_stationary": 1
-          },
-          "trials": 10000
-        }
-      }
+      "source_stl_sha256": "977b2c33073387038aab03ffdba82772b574768a9e50e6df26fa90f3c40124a8",
+      "raw_trials_sha256": "67f28cfa5bb2b4aa9c8fb5f9a7de9376050e7a67142f027a330ba011a743836a",
+      "path": "Rl4i/README.md",
+      "catalogue": "Rl4i/poses.json"
     }
-  ]
+  ],
+  "independent_verification_passed": true,
+  "execution_id": "impulse-test-39-confirmation-20261208",
+  "execution": "fresh same-seed confirmation",
+  "independent_holdout": false,
+  "previous_snapshot_url": "https://github.com/match-BiBaZu/BiBaZu_Stable_ComponentPoses/tree/e00a6ac3b61a5b7fa84d441b2742e594d37c44b9/ImpulseTest",
+  "selection_status": "The selected compromise does not meet all old-pose preservation criteria. Qk1a ranking changes are allowed, while its remaining settlement/incidence/coverage failures remain explicitly reported. No claim of universal preservation."
 }

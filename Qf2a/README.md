@@ -1,71 +1,42 @@
-# Qf2a
+# Qf2a: ImpulseTest
 
-[Workpiece index](../README.md#workpieces)
+This page is the **fresh confirmation execution** of the selected 55% profile. The same 100 seed-42 trials were rerun; this checks repeatability and is not an independent holdout. [Previous immutable result snapshot](../archive/README.md) · [Selection and known limitations](../selection/README.md).
 
-The two catalogues derive from the saved 10,000-drop runs. Moving outcomes are measured at the virtual exit. Stationary outcomes are measured after 10 s with the belt stopped from release.
+[All 39 workpieces](../README.md)
 
-Each condition has its own pose ranks (`P000` first) and group IDs (`G0` first), ordered by descending incidence. The source pose ID appears below its rank and the thumbnail links to the full preview. Incidence uses all trials in the condition. The group totals repeat on each member pose row.
+**100 of 100 moving-belt drops settled.** Each percentage uses all 100 recorded trials. These are individual observed pose classes. Pose 0 has the highest observed incidence; ties use deterministic source IDs.
 
-## Moving belt
+| Pose | 3D orientation | Count | Incidence | 95% Wilson interval | Source observation |
+| --- | --- | ---: | ---: | ---: | --- |
+| Pose 0 | ![Pose 0](images/P000_Qf2a_0010.png) | 21 | 21% | 14.17–29.98% | `Qf2a_0010` |
+| Pose 1 | ![Pose 1](images/P001_Qf2a_0009.png) | 16 | 16% | 10.10–24.42% | `Qf2a_0009` |
+| Pose 2 | ![Pose 2](images/P002_Qf2a_0001.png) | 15 | 15% | 9.31–23.28% | `Qf2a_0001` |
+| Pose 3 | ![Pose 3](images/P003_Qf2a_0004.png) | 13 | 13% | 7.76–20.98% | `Qf2a_0004` |
+| Pose 4 | ![Pose 4](images/P004_Qf2a_0007.png) | 12 | 12% | 7.00–19.81% | `Qf2a_0007` |
+| Pose 5 | ![Pose 5](images/P005_Qf2a_0003.png) | 8 | 8% | 4.11–15.00% | `Qf2a_0003` |
+| Pose 6 | ![Pose 6](images/P006_Qf2a_0002.png) | 6 | 6% | 2.78–12.48% | `Qf2a_0002` |
+| Pose 7 | ![Pose 7](images/P007_Qf2a_0006.png) | 6 | 6% | 2.78–12.48% | `Qf2a_0006` |
+| Pose 8 | ![Pose 8](images/P008_Qf2a_0008.png) | 2 | 2% | 0.55–7.00% | `Qf2a_0008` |
+| Pose 9 | ![Pose 9](images/P009_Qf2a_0005.png) | 1 | 1% | 0.18–5.45% | `Qf2a_0005` |
 
-9,997 of 10,000 trials settled. The catalogue contains 12 poses in 12 groups. This condition uses seated tipping-barrier grouping with a whole-group diameter limit.
+Outcome counts: settled: 100.
 
-| Pose | Group | Preview | Pose drops | Pose incidence | Group drops | Group incidence |
-| --- | --- | --- | ---: | ---: | ---: | ---: |
-| P000<br><code>Qf2a_0003</code> | G0 | [<img src="catalogue/grouped_10000/moving/poses/P000.png" width="180" alt="P000">](catalogue/grouped_10000/moving/poses/P000.png) | 1,607 | 16.07% | 1,607 | 16.07% |
-| P001<br><code>Qf2a_0011</code> | G1 | [<img src="catalogue/grouped_10000/moving/poses/P001.png" width="180" alt="P001">](catalogue/grouped_10000/moving/poses/P001.png) | 1,499 | 14.99% | 1,499 | 14.99% |
-| P002<br><code>Qf2a_0012</code> | G2 | [<img src="catalogue/grouped_10000/moving/poses/P002.png" width="180" alt="P002">](catalogue/grouped_10000/moving/poses/P002.png) | 1,468 | 14.68% | 1,468 | 14.68% |
-| P003<br><code>Qf2a_0001</code> | G3 | [<img src="catalogue/grouped_10000/moving/poses/P003.png" width="180" alt="P003">](catalogue/grouped_10000/moving/poses/P003.png) | 1,361 | 13.61% | 1,361 | 13.61% |
-| P004<br><code>Qf2a_0008</code> | G4 | [<img src="catalogue/grouped_10000/moving/poses/P004.png" width="180" alt="P004">](catalogue/grouped_10000/moving/poses/P004.png) | 1,190 | 11.90% | 1,190 | 11.90% |
-| P005<br><code>Qf2a_0004</code> | G5 | [<img src="catalogue/grouped_10000/moving/poses/P005.png" width="180" alt="P005">](catalogue/grouped_10000/moving/poses/P005.png) | 1,080 | 10.80% | 1,080 | 10.80% |
-| P006<br><code>Qf2a_0006</code> | G6 | [<img src="catalogue/grouped_10000/moving/poses/P006.png" width="180" alt="P006">](catalogue/grouped_10000/moving/poses/P006.png) | 494 | 4.94% | 494 | 4.94% |
-| P007<br><code>Qf2a_0010</code> | G7 | [<img src="catalogue/grouped_10000/moving/poses/P007.png" width="180" alt="P007">](catalogue/grouped_10000/moving/poses/P007.png) | 437 | 4.37% | 437 | 4.37% |
-| P008<br><code>Qf2a_0007</code> | G8 | [<img src="catalogue/grouped_10000/moving/poses/P008.png" width="180" alt="P008">](catalogue/grouped_10000/moving/poses/P008.png) | 434 | 4.34% | 434 | 4.34% |
-| P009<br><code>Qf2a_0002</code> | G9 | [<img src="catalogue/grouped_10000/moving/poses/P009.png" width="180" alt="P009">](catalogue/grouped_10000/moving/poses/P009.png) | 424 | 4.24% | 424 | 4.24% |
-| P010<br><code>Qf2a_0009</code> | G10 | [<img src="catalogue/grouped_10000/moving/poses/P010.png" width="180" alt="P010">](catalogue/grouped_10000/moving/poses/P010.png) | 2 | 0.02% | 2 | 0.02% |
-| P011<br><code>Qf2a_0005</code> | G11 | [<img src="catalogue/grouped_10000/moving/poses/P011.png" width="180" alt="P011">](catalogue/grouped_10000/moving/poses/P011.png) | 1 | 0.01% | 1 | 0.01% |
+## Settings and interpretation
 
-Outcomes from the archived run: settled 9,997, stalled 1, unsettled 2.
+Longitudinal contact impulses act throughout transport at **26.9775 mm/s equivalent free-body velocity change** (55% of 49.05 mm/s), with a 0.2 s mean interval. They act along chute +X at the native uniformly selected loaded belt/wall contacts. No normal or oblique hook is used. These are active uncalibrated external impulses.
 
-## Stationary belt
+Belt speed 100 ±3 mm/s; observation distance 500 mm; seed 42; four workers; release height 100 mm; belt/wall friction 0.10/0.05; damping ratio 0.19; elliptic friction cones. Additional stability assessments, drop grouping and the post-exit braking observation are disabled. The original 10,000-drop catalogues are preserved.
 
-9,971 of 10,000 trials settled. The catalogue contains 29 poses in 22 groups. This condition uses seated tipping-barrier grouping with a whole-group diameter limit.
+The symmetry descriptor is recorded in the native manifest. Saved settled quaternions are classified by the simulator’s symmetry-aware 5° complete-link recognition with first-observed anchors. Every source quaternion and trial membership is retained. Display IDs here are frequency-ranked individual observations, and may differ from the fixed reference IDs used in comparisons. The crosswalk preserves both namespaces. This postprocessing adds no drops.
 
-| Pose | Group | Preview | Pose drops | Pose incidence | Group drops | Group incidence |
-| --- | --- | --- | ---: | ---: | ---: | ---: |
-| P000<br><code>Qf2a_0005</code> | G0 | [<img src="catalogue/grouped_10000/stationary/poses/P000.png" width="180" alt="P000">](catalogue/grouped_10000/stationary/poses/P000.png) | 1,573 | 15.73% | 1,573 | 15.73% |
-| P001<br><code>Qf2a_0025</code> | G1 | [<img src="catalogue/grouped_10000/stationary/poses/P001.png" width="180" alt="P001">](catalogue/grouped_10000/stationary/poses/P001.png) | 1,539 | 15.39% | 1,539 | 15.39% |
-| P002<br><code>Qf2a_0024</code> | G2 | [<img src="catalogue/grouped_10000/stationary/poses/P002.png" width="180" alt="P002">](catalogue/grouped_10000/stationary/poses/P002.png) | 1,457 | 14.57% | 1,457 | 14.57% |
-| P003<br><code>Qf2a_0001</code> | G3 | [<img src="catalogue/grouped_10000/stationary/poses/P003.png" width="180" alt="P003">](catalogue/grouped_10000/stationary/poses/P003.png) | 1,373 | 13.73% | 1,373 | 13.73% |
-| P004<br><code>Qf2a_0015</code> | G4 | [<img src="catalogue/grouped_10000/stationary/poses/P004.png" width="180" alt="P004">](catalogue/grouped_10000/stationary/poses/P004.png) | 1,151 | 11.51% | 1,151 | 11.51% |
-| P005<br><code>Qf2a_0006</code> | G5 | [<img src="catalogue/grouped_10000/stationary/poses/P005.png" width="180" alt="P005">](catalogue/grouped_10000/stationary/poses/P005.png) | 1,078 | 10.78% | 1,078 | 10.78% |
-| P006<br><code>Qf2a_0020</code> | G6 | [<img src="catalogue/grouped_10000/stationary/poses/P006.png" width="180" alt="P006">](catalogue/grouped_10000/stationary/poses/P006.png) | 473 | 4.73% | 473 | 4.73% |
-| P007<br><code>Qf2a_0011</code> | G7 | [<img src="catalogue/grouped_10000/stationary/poses/P007.png" width="180" alt="P007">](catalogue/grouped_10000/stationary/poses/P007.png) | 471 | 4.71% | 471 | 4.71% |
-| P008<br><code>Qf2a_0014</code> | G8 | [<img src="catalogue/grouped_10000/stationary/poses/P008.png" width="180" alt="P008">](catalogue/grouped_10000/stationary/poses/P008.png) | 397 | 3.97% | 397 | 3.97% |
-| P009<br><code>Qf2a_0003</code> | G9 | [<img src="catalogue/grouped_10000/stationary/poses/P009.png" width="180" alt="P009">](catalogue/grouped_10000/stationary/poses/P009.png) | 392 | 3.92% | 392 | 3.92% |
-| P010<br><code>Qf2a_0007</code> | G10 | [<img src="catalogue/grouped_10000/stationary/poses/P010.png" width="180" alt="P010">](catalogue/grouped_10000/stationary/poses/P010.png) | 18 | 0.18% | 22 | 0.22% |
-| P011<br><code>Qf2a_0013</code> | G11 | [<img src="catalogue/grouped_10000/stationary/poses/P011.png" width="180" alt="P011">](catalogue/grouped_10000/stationary/poses/P011.png) | 14 | 0.14% | 18 | 0.18% |
-| P012<br><code>Qf2a_0010</code> | G12 | [<img src="catalogue/grouped_10000/stationary/poses/P012.png" width="180" alt="P012">](catalogue/grouped_10000/stationary/poses/P012.png) | 4 | 0.04% | 4 | 0.04% |
-| P013<br><code>Qf2a_0023</code> | G13 | [<img src="catalogue/grouped_10000/stationary/poses/P013.png" width="180" alt="P013">](catalogue/grouped_10000/stationary/poses/P013.png) | 4 | 0.04% | 4 | 0.04% |
-| P014<br><code>Qf2a_0002</code> | G14 | [<img src="catalogue/grouped_10000/stationary/poses/P014.png" width="180" alt="P014">](catalogue/grouped_10000/stationary/poses/P014.png) | 3 | 0.03% | 3 | 0.03% |
-| P015<br><code>Qf2a_0004</code> | G10 | [<img src="catalogue/grouped_10000/stationary/poses/P015.png" width="180" alt="P015">](catalogue/grouped_10000/stationary/poses/P015.png) | 3 | 0.03% | 22 | 0.22% |
-| P016<br><code>Qf2a_0009</code> | G15 | [<img src="catalogue/grouped_10000/stationary/poses/P016.png" width="180" alt="P016">](catalogue/grouped_10000/stationary/poses/P016.png) | 3 | 0.03% | 3 | 0.03% |
-| P017<br><code>Qf2a_0016</code> | G16 | [<img src="catalogue/grouped_10000/stationary/poses/P017.png" width="180" alt="P017">](catalogue/grouped_10000/stationary/poses/P017.png) | 3 | 0.03% | 3 | 0.03% |
-| P018<br><code>Qf2a_0008</code> | G19 | [<img src="catalogue/grouped_10000/stationary/poses/P018.png" width="180" alt="P018">](catalogue/grouped_10000/stationary/poses/P018.png) | 2 | 0.02% | 2 | 0.02% |
-| P019<br><code>Qf2a_0012</code> | G11 | [<img src="catalogue/grouped_10000/stationary/poses/P019.png" width="180" alt="P019">](catalogue/grouped_10000/stationary/poses/P019.png) | 2 | 0.02% | 18 | 0.18% |
-| P020<br><code>Qf2a_0017</code> | G11 | [<img src="catalogue/grouped_10000/stationary/poses/P020.png" width="180" alt="P020">](catalogue/grouped_10000/stationary/poses/P020.png) | 2 | 0.02% | 18 | 0.18% |
-| P021<br><code>Qf2a_0027</code> | G18 | [<img src="catalogue/grouped_10000/stationary/poses/P021.png" width="180" alt="P021">](catalogue/grouped_10000/stationary/poses/P021.png) | 2 | 0.02% | 3 | 0.03% |
-| P022<br><code>Qf2a_0018</code> | G17 | [<img src="catalogue/grouped_10000/stationary/poses/P022.png" width="180" alt="P022">](catalogue/grouped_10000/stationary/poses/P022.png) | 1 | 0.01% | 3 | 0.03% |
-| P023<br><code>Qf2a_0019</code> | G17 | [<img src="catalogue/grouped_10000/stationary/poses/P023.png" width="180" alt="P023">](catalogue/grouped_10000/stationary/poses/P023.png) | 1 | 0.01% | 3 | 0.03% |
-| P024<br><code>Qf2a_0021</code> | G17 | [<img src="catalogue/grouped_10000/stationary/poses/P024.png" width="180" alt="P024">](catalogue/grouped_10000/stationary/poses/P024.png) | 1 | 0.01% | 3 | 0.03% |
-| P025<br><code>Qf2a_0022</code> | G20 | [<img src="catalogue/grouped_10000/stationary/poses/P025.png" width="180" alt="P025">](catalogue/grouped_10000/stationary/poses/P025.png) | 1 | 0.01% | 1 | 0.01% |
-| P026<br><code>Qf2a_0026</code> | G21 | [<img src="catalogue/grouped_10000/stationary/poses/P026.png" width="180" alt="P026">](catalogue/grouped_10000/stationary/poses/P026.png) | 1 | 0.01% | 1 | 0.01% |
-| P027<br><code>Qf2a_0028</code> | G10 | [<img src="catalogue/grouped_10000/stationary/poses/P027.png" width="180" alt="P027">](catalogue/grouped_10000/stationary/poses/P027.png) | 1 | 0.01% | 22 | 0.22% |
-| P028<br><code>Qf2a_0029</code> | G18 | [<img src="catalogue/grouped_10000/stationary/poses/P028.png" width="180" alt="P028">](catalogue/grouped_10000/stationary/poses/P028.png) | 1 | 0.01% | 3 | 0.03% |
+[Pose JSON](poses.json) · [Pose YAML](poses.yaml) · [Frequencies](frequencies.csv) · [Measured source poses](source_poses.json) · [Trial memberships](trial_pose_memberships.csv) · [Fixed-reference crosswalk](pose_reference_crosswalk.csv)
 
-Outcomes from the archived run: settled stationary 9,971, unsettled stationary 29.
+[Baseline comparison metadata](baseline/README.md) · [Frozen reference poses](reference_poses.json)
 
-## Data and source runs
+[Original raw trials, JSONL](raw/trials.jsonl.gz) · [Original raw trials, CSV](raw/trials.csv.gz) · [Motion traces](raw/motion_traces.jsonl.gz) · [Native configuration](native_config.json) · [Native manifest](native_manifest.json) · [Native summary](native_summary.json) · [Run signature](native_run_signature.json)
 
-- **Moving belt** · [Catalogue JSON](catalogue/grouped_10000/moving/catalogue.json) · [Grouping evidence](catalogue/grouped_10000/moving/grouping-evidence.json) · [Checksums](catalogue/grouped_10000/moving/files.sha256.json) · [Source run and validation](simulations/20261110_10000/100mm_s/README.md) · [Raw run archive](simulations/20261110_10000/100mm_s/simulation_results.tar.xz)
-- **Stationary belt** · [Catalogue JSON](catalogue/grouped_10000/stationary/catalogue.json) · [Grouping evidence](catalogue/grouped_10000/stationary/grouping-evidence.json) · [Checksums](catalogue/grouped_10000/stationary/files.sha256.json) · [Source run and validation](simulations/20261110_10000/static/README.md) · [Raw run archive](simulations/20261110_10000/static/simulation_results.tar.xz)
+## Provenance
+
+This publication contains simulator outputs only. Input models, prepared collision caches, software source and executable launchers are not bundled. The native configuration retains its original paths as run provenance and is not a standalone portable rerun configuration. The actual source STL checksum, mass, centre of mass and inertia remain in the native manifest; a model elsewhere in the repository must not be assumed identical without checking that checksum.
+
+[Simulator](https://github.com/match-BiBaZu/BiBaZu_PoseFindingDropSim) commit `58e4b5ee54b564be6450cc51d1443f7f0a409d56`. [File checksums](files.sha256.json).

@@ -1,202 +1,63 @@
-# Kf2a
+# Kf2a: ImpulseTest
 
-[Workpiece index](../README.md#workpieces)
+This page is the **fresh confirmation execution** of the selected 55% profile. The same 100 seed-42 trials were rerun; this checks repeatability and is not an independent holdout. [Previous immutable result snapshot](../archive/README.md) · [Selection and known limitations](../selection/README.md).
 
-The two catalogues derive from the saved 10,000-drop runs. Moving outcomes are measured at the virtual exit. Stationary outcomes are measured after 10 s with the belt stopped from release.
+[All 39 workpieces](../README.md)
 
-Each condition has its own pose ranks (`P000` first) and group IDs (`G0` first), ordered by descending incidence. The source pose ID appears below its rank and the thumbnail links to the full preview. Incidence uses all trials in the condition. The group totals repeat on each member pose row.
+**78 of 100 moving-belt drops settled.** Each percentage uses all 100 recorded trials. These are individual observed pose classes. Pose 0 has the highest observed incidence; ties use deterministic source IDs.
 
-## Moving belt
+| Pose | 3D orientation | Count | Incidence | 95% Wilson interval | Source observation |
+| --- | --- | ---: | ---: | ---: | --- |
+| Pose 0 | ![Pose 0](images/P000_Kf2a_0024.png) | 17 | 17% | 10.89–25.55% | `Kf2a_0024` |
+| Pose 1 | ![Pose 1](images/P001_Kf2a_0001.png) | 10 | 10% | 5.52–17.44% | `Kf2a_0001` |
+| Pose 2 | ![Pose 2](images/P002_Kf2a_0009.png) | 5 | 5% | 2.15–11.18% | `Kf2a_0009` |
+| Pose 3 | ![Pose 3](images/P003_Kf2a_0006.png) | 3 | 3% | 1.03–8.45% | `Kf2a_0006` |
+| Pose 4 | ![Pose 4](images/P004_Kf2a_0018.png) | 3 | 3% | 1.03–8.45% | `Kf2a_0018` |
+| Pose 5 | ![Pose 5](images/P005_Kf2a_0022.png) | 3 | 3% | 1.03–8.45% | `Kf2a_0022` |
+| Pose 6 | ![Pose 6](images/P006_Kf2a_0025.png) | 3 | 3% | 1.03–8.45% | `Kf2a_0025` |
+| Pose 7 | ![Pose 7](images/P007_Kf2a_0027.png) | 3 | 3% | 1.03–8.45% | `Kf2a_0027` |
+| Pose 8 | ![Pose 8](images/P008_Kf2a_0007.png) | 2 | 2% | 0.55–7.00% | `Kf2a_0007` |
+| Pose 9 | ![Pose 9](images/P009_Kf2a_0011.png) | 2 | 2% | 0.55–7.00% | `Kf2a_0011` |
+| Pose 10 | ![Pose 10](images/P010_Kf2a_0014.png) | 2 | 2% | 0.55–7.00% | `Kf2a_0014` |
+| Pose 11 | ![Pose 11](images/P011_Kf2a_0016.png) | 2 | 2% | 0.55–7.00% | `Kf2a_0016` |
+| Pose 12 | ![Pose 12](images/P012_Kf2a_0017.png) | 2 | 2% | 0.55–7.00% | `Kf2a_0017` |
+| Pose 13 | ![Pose 13](images/P013_Kf2a_0019.png) | 2 | 2% | 0.55–7.00% | `Kf2a_0019` |
+| Pose 14 | ![Pose 14](images/P014_Kf2a_0020.png) | 2 | 2% | 0.55–7.00% | `Kf2a_0020` |
+| Pose 15 | ![Pose 15](images/P015_Kf2a_0026.png) | 2 | 2% | 0.55–7.00% | `Kf2a_0026` |
+| Pose 16 | ![Pose 16](images/P016_Kf2a_0002.png) | 1 | 1% | 0.18–5.45% | `Kf2a_0002` |
+| Pose 17 | ![Pose 17](images/P017_Kf2a_0003.png) | 1 | 1% | 0.18–5.45% | `Kf2a_0003` |
+| Pose 18 | ![Pose 18](images/P018_Kf2a_0004.png) | 1 | 1% | 0.18–5.45% | `Kf2a_0004` |
+| Pose 19 | ![Pose 19](images/P019_Kf2a_0005.png) | 1 | 1% | 0.18–5.45% | `Kf2a_0005` |
+| Pose 20 | ![Pose 20](images/P020_Kf2a_0008.png) | 1 | 1% | 0.18–5.45% | `Kf2a_0008` |
+| Pose 21 | ![Pose 21](images/P021_Kf2a_0010.png) | 1 | 1% | 0.18–5.45% | `Kf2a_0010` |
+| Pose 22 | ![Pose 22](images/P022_Kf2a_0012.png) | 1 | 1% | 0.18–5.45% | `Kf2a_0012` |
+| Pose 23 | ![Pose 23](images/P023_Kf2a_0013.png) | 1 | 1% | 0.18–5.45% | `Kf2a_0013` |
+| Pose 24 | ![Pose 24](images/P024_Kf2a_0015.png) | 1 | 1% | 0.18–5.45% | `Kf2a_0015` |
+| Pose 25 | ![Pose 25](images/P025_Kf2a_0021.png) | 1 | 1% | 0.18–5.45% | `Kf2a_0021` |
+| Pose 26 | ![Pose 26](images/P026_Kf2a_0023.png) | 1 | 1% | 0.18–5.45% | `Kf2a_0023` |
+| Pose 27 | ![Pose 27](images/P027_Kf2a_0028.png) | 1 | 1% | 0.18–5.45% | `Kf2a_0028` |
+| Pose 28 | ![Pose 28](images/P028_Kf2a_0029.png) | 1 | 1% | 0.18–5.45% | `Kf2a_0029` |
+| Pose 29 | ![Pose 29](images/P029_Kf2a_0030.png) | 1 | 1% | 0.18–5.45% | `Kf2a_0030` |
+| Pose 30 | ![Pose 30](images/P030_Kf2a_0031.png) | 1 | 1% | 0.18–5.45% | `Kf2a_0031` |
 
-8,763 of 10,000 trials settled. The catalogue contains 52 poses in 9 groups. This condition uses persistent seated-energy minima with a local path angle limit.
+Outcome counts: settled: 78, unsettled: 22.
 
-| Pose | Group | Preview | Pose drops | Pose incidence | Group drops | Group incidence |
-| --- | --- | --- | ---: | ---: | ---: | ---: |
-| P000<br><code>Kf2a_0045</code> | G2 | [<img src="catalogue/grouped_10000/moving/poses/P000.png" width="180" alt="P000">](catalogue/grouped_10000/moving/poses/P000.png) | 2,412 | 24.12% | 2,412 | 24.12% |
-| P001<br><code>Kf2a_0001</code> | G3 | [<img src="catalogue/grouped_10000/moving/poses/P001.png" width="180" alt="P001">](catalogue/grouped_10000/moving/poses/P001.png) | 821 | 8.21% | 821 | 8.21% |
-| P002<br><code>Kf2a_0013</code> | G0 | [<img src="catalogue/grouped_10000/moving/poses/P002.png" width="180" alt="P002">](catalogue/grouped_10000/moving/poses/P002.png) | 342 | 3.42% | 2,667 | 26.67% |
-| P003<br><code>Kf2a_0043</code> | G1 | [<img src="catalogue/grouped_10000/moving/poses/P003.png" width="180" alt="P003">](catalogue/grouped_10000/moving/poses/P003.png) | 330 | 3.30% | 2,638 | 26.38% |
-| P004<br><code>Kf2a_0047</code> | G1 | [<img src="catalogue/grouped_10000/moving/poses/P004.png" width="180" alt="P004">](catalogue/grouped_10000/moving/poses/P004.png) | 311 | 3.11% | 2,638 | 26.38% |
-| P005<br><code>Kf2a_0015</code> | G0 | [<img src="catalogue/grouped_10000/moving/poses/P005.png" width="180" alt="P005">](catalogue/grouped_10000/moving/poses/P005.png) | 280 | 2.80% | 2,667 | 26.67% |
-| P006<br><code>Kf2a_0011</code> | G0 | [<img src="catalogue/grouped_10000/moving/poses/P006.png" width="180" alt="P006">](catalogue/grouped_10000/moving/poses/P006.png) | 248 | 2.48% | 2,667 | 26.67% |
-| P007<br><code>Kf2a_0010</code> | G0 | [<img src="catalogue/grouped_10000/moving/poses/P007.png" width="180" alt="P007">](catalogue/grouped_10000/moving/poses/P007.png) | 207 | 2.07% | 2,667 | 26.67% |
-| P008<br><code>Kf2a_0049</code> | G1 | [<img src="catalogue/grouped_10000/moving/poses/P008.png" width="180" alt="P008">](catalogue/grouped_10000/moving/poses/P008.png) | 207 | 2.07% | 2,638 | 26.38% |
-| P009<br><code>Kf2a_0009</code> | G0 | [<img src="catalogue/grouped_10000/moving/poses/P009.png" width="180" alt="P009">](catalogue/grouped_10000/moving/poses/P009.png) | 189 | 1.89% | 2,667 | 26.67% |
-| P010<br><code>Kf2a_0051</code> | G1 | [<img src="catalogue/grouped_10000/moving/poses/P010.png" width="180" alt="P010">](catalogue/grouped_10000/moving/poses/P010.png) | 167 | 1.67% | 2,638 | 26.38% |
-| P011<br><code>Kf2a_0012</code> | G0 | [<img src="catalogue/grouped_10000/moving/poses/P011.png" width="180" alt="P011">](catalogue/grouped_10000/moving/poses/P011.png) | 160 | 1.60% | 2,667 | 26.67% |
-| P012<br><code>Kf2a_0020</code> | G0 | [<img src="catalogue/grouped_10000/moving/poses/P012.png" width="180" alt="P012">](catalogue/grouped_10000/moving/poses/P012.png) | 159 | 1.59% | 2,667 | 26.67% |
-| P013<br><code>Kf2a_0050</code> | G1 | [<img src="catalogue/grouped_10000/moving/poses/P013.png" width="180" alt="P013">](catalogue/grouped_10000/moving/poses/P013.png) | 156 | 1.56% | 2,638 | 26.38% |
-| P014<br><code>Kf2a_0014</code> | G0 | [<img src="catalogue/grouped_10000/moving/poses/P014.png" width="180" alt="P014">](catalogue/grouped_10000/moving/poses/P014.png) | 153 | 1.53% | 2,667 | 26.67% |
-| P015<br><code>Kf2a_0048</code> | G1 | [<img src="catalogue/grouped_10000/moving/poses/P015.png" width="180" alt="P015">](catalogue/grouped_10000/moving/poses/P015.png) | 144 | 1.44% | 2,638 | 26.38% |
-| P016<br><code>Kf2a_0017</code> | G0 | [<img src="catalogue/grouped_10000/moving/poses/P016.png" width="180" alt="P016">](catalogue/grouped_10000/moving/poses/P016.png) | 143 | 1.43% | 2,667 | 26.67% |
-| P017<br><code>Kf2a_0042</code> | G1 | [<img src="catalogue/grouped_10000/moving/poses/P017.png" width="180" alt="P017">](catalogue/grouped_10000/moving/poses/P017.png) | 142 | 1.42% | 2,638 | 26.38% |
-| P018<br><code>Kf2a_0046</code> | G1 | [<img src="catalogue/grouped_10000/moving/poses/P018.png" width="180" alt="P018">](catalogue/grouped_10000/moving/poses/P018.png) | 135 | 1.35% | 2,638 | 26.38% |
-| P019<br><code>Kf2a_0038</code> | G1 | [<img src="catalogue/grouped_10000/moving/poses/P019.png" width="180" alt="P019">](catalogue/grouped_10000/moving/poses/P019.png) | 132 | 1.32% | 2,638 | 26.38% |
-| P020<br><code>Kf2a_0030</code> | G4 | [<img src="catalogue/grouped_10000/moving/poses/P020.png" width="180" alt="P020">](catalogue/grouped_10000/moving/poses/P020.png) | 127 | 1.27% | 127 | 1.27% |
-| P021<br><code>Kf2a_0036</code> | G1 | [<img src="catalogue/grouped_10000/moving/poses/P021.png" width="180" alt="P021">](catalogue/grouped_10000/moving/poses/P021.png) | 126 | 1.26% | 2,638 | 26.38% |
-| P022<br><code>Kf2a_0026</code> | G0 | [<img src="catalogue/grouped_10000/moving/poses/P022.png" width="180" alt="P022">](catalogue/grouped_10000/moving/poses/P022.png) | 124 | 1.24% | 2,667 | 26.67% |
-| P023<br><code>Kf2a_0018</code> | G0 | [<img src="catalogue/grouped_10000/moving/poses/P023.png" width="180" alt="P023">](catalogue/grouped_10000/moving/poses/P023.png) | 122 | 1.22% | 2,667 | 26.67% |
-| P024<br><code>Kf2a_0005</code> | G1 | [<img src="catalogue/grouped_10000/moving/poses/P024.png" width="180" alt="P024">](catalogue/grouped_10000/moving/poses/P024.png) | 121 | 1.21% | 2,638 | 26.38% |
-| P025<br><code>Kf2a_0023</code> | G0 | [<img src="catalogue/grouped_10000/moving/poses/P025.png" width="180" alt="P025">](catalogue/grouped_10000/moving/poses/P025.png) | 121 | 1.21% | 2,667 | 26.67% |
-| P026<br><code>Kf2a_0022</code> | G0 | [<img src="catalogue/grouped_10000/moving/poses/P026.png" width="180" alt="P026">](catalogue/grouped_10000/moving/poses/P026.png) | 119 | 1.19% | 2,667 | 26.67% |
-| P027<br><code>Kf2a_0028</code> | G0 | [<img src="catalogue/grouped_10000/moving/poses/P027.png" width="180" alt="P027">](catalogue/grouped_10000/moving/poses/P027.png) | 115 | 1.15% | 2,667 | 26.67% |
-| P028<br><code>Kf2a_0034</code> | G1 | [<img src="catalogue/grouped_10000/moving/poses/P028.png" width="180" alt="P028">](catalogue/grouped_10000/moving/poses/P028.png) | 109 | 1.09% | 2,638 | 26.38% |
-| P029<br><code>Kf2a_0004</code> | G1 | [<img src="catalogue/grouped_10000/moving/poses/P029.png" width="180" alt="P029">](catalogue/grouped_10000/moving/poses/P029.png) | 97 | 0.97% | 2,638 | 26.38% |
-| P030<br><code>Kf2a_0007</code> | G1 | [<img src="catalogue/grouped_10000/moving/poses/P030.png" width="180" alt="P030">](catalogue/grouped_10000/moving/poses/P030.png) | 97 | 0.97% | 2,638 | 26.38% |
-| P031<br><code>Kf2a_0025</code> | G1 | [<img src="catalogue/grouped_10000/moving/poses/P031.png" width="180" alt="P031">](catalogue/grouped_10000/moving/poses/P031.png) | 94 | 0.94% | 2,638 | 26.38% |
-| P032<br><code>Kf2a_0031</code> | G0 | [<img src="catalogue/grouped_10000/moving/poses/P032.png" width="180" alt="P032">](catalogue/grouped_10000/moving/poses/P032.png) | 94 | 0.94% | 2,667 | 26.67% |
-| P033<br><code>Kf2a_0029</code> | G1 | [<img src="catalogue/grouped_10000/moving/poses/P033.png" width="180" alt="P033">](catalogue/grouped_10000/moving/poses/P033.png) | 93 | 0.93% | 2,638 | 26.38% |
-| P034<br><code>Kf2a_0021</code> | G1 | [<img src="catalogue/grouped_10000/moving/poses/P034.png" width="180" alt="P034">](catalogue/grouped_10000/moving/poses/P034.png) | 91 | 0.91% | 2,638 | 26.38% |
-| P035<br><code>Kf2a_0006</code> | G5 | [<img src="catalogue/grouped_10000/moving/poses/P035.png" width="180" alt="P035">](catalogue/grouped_10000/moving/poses/P035.png) | 86 | 0.86% | 86 | 0.86% |
-| P036<br><code>Kf2a_0003</code> | G1 | [<img src="catalogue/grouped_10000/moving/poses/P036.png" width="180" alt="P036">](catalogue/grouped_10000/moving/poses/P036.png) | 77 | 0.77% | 2,638 | 26.38% |
-| P037<br><code>Kf2a_0033</code> | G0 | [<img src="catalogue/grouped_10000/moving/poses/P037.png" width="180" alt="P037">](catalogue/grouped_10000/moving/poses/P037.png) | 48 | 0.48% | 2,667 | 26.67% |
-| P038<br><code>Kf2a_0035</code> | G0 | [<img src="catalogue/grouped_10000/moving/poses/P038.png" width="180" alt="P038">](catalogue/grouped_10000/moving/poses/P038.png) | 20 | 0.20% | 2,667 | 26.67% |
-| P039<br><code>Kf2a_0037</code> | G0 | [<img src="catalogue/grouped_10000/moving/poses/P039.png" width="180" alt="P039">](catalogue/grouped_10000/moving/poses/P039.png) | 18 | 0.18% | 2,667 | 26.67% |
-| P040<br><code>Kf2a_0002</code> | G1 | [<img src="catalogue/grouped_10000/moving/poses/P040.png" width="180" alt="P040">](catalogue/grouped_10000/moving/poses/P040.png) | 6 | 0.06% | 2,638 | 26.38% |
-| P041<br><code>Kf2a_0040</code> | G0 | [<img src="catalogue/grouped_10000/moving/poses/P041.png" width="180" alt="P041">](catalogue/grouped_10000/moving/poses/P041.png) | 5 | 0.05% | 2,667 | 26.67% |
-| P042<br><code>Kf2a_0019</code> | G7 | [<img src="catalogue/grouped_10000/moving/poses/P042.png" width="180" alt="P042">](catalogue/grouped_10000/moving/poses/P042.png) | 3 | 0.03% | 4 | 0.04% |
-| P043<br><code>Kf2a_0052</code> | G1 | [<img src="catalogue/grouped_10000/moving/poses/P043.png" width="180" alt="P043">](catalogue/grouped_10000/moving/poses/P043.png) | 3 | 0.03% | 2,638 | 26.38% |
-| P044<br><code>Kf2a_0044</code> | G6 | [<img src="catalogue/grouped_10000/moving/poses/P044.png" width="180" alt="P044">](catalogue/grouped_10000/moving/poses/P044.png) | 2 | 0.02% | 5 | 0.05% |
-| P045<br><code>Kf2a_0008</code> | G6 | [<img src="catalogue/grouped_10000/moving/poses/P045.png" width="180" alt="P045">](catalogue/grouped_10000/moving/poses/P045.png) | 1 | 0.01% | 5 | 0.05% |
-| P046<br><code>Kf2a_0016</code> | G7 | [<img src="catalogue/grouped_10000/moving/poses/P046.png" width="180" alt="P046">](catalogue/grouped_10000/moving/poses/P046.png) | 1 | 0.01% | 4 | 0.04% |
-| P047<br><code>Kf2a_0024</code> | G8 | [<img src="catalogue/grouped_10000/moving/poses/P047.png" width="180" alt="P047">](catalogue/grouped_10000/moving/poses/P047.png) | 1 | 0.01% | 3 | 0.03% |
-| P048<br><code>Kf2a_0027</code> | G8 | [<img src="catalogue/grouped_10000/moving/poses/P048.png" width="180" alt="P048">](catalogue/grouped_10000/moving/poses/P048.png) | 1 | 0.01% | 3 | 0.03% |
-| P049<br><code>Kf2a_0032</code> | G6 | [<img src="catalogue/grouped_10000/moving/poses/P049.png" width="180" alt="P049">](catalogue/grouped_10000/moving/poses/P049.png) | 1 | 0.01% | 5 | 0.05% |
-| P050<br><code>Kf2a_0039</code> | G8 | [<img src="catalogue/grouped_10000/moving/poses/P050.png" width="180" alt="P050">](catalogue/grouped_10000/moving/poses/P050.png) | 1 | 0.01% | 3 | 0.03% |
-| P051<br><code>Kf2a_0041</code> | G6 | [<img src="catalogue/grouped_10000/moving/poses/P051.png" width="180" alt="P051">](catalogue/grouped_10000/moving/poses/P051.png) | 1 | 0.01% | 5 | 0.05% |
+## Settings and interpretation
 
-Outcomes from the archived run: settled 8,763, unsettled 1,237.
+Longitudinal contact impulses act throughout transport at **26.9775 mm/s equivalent free-body velocity change** (55% of 49.05 mm/s), with a 0.2 s mean interval. They act along chute +X at the native uniformly selected loaded belt/wall contacts. No normal or oblique hook is used. These are active uncalibrated external impulses.
 
-## Stationary belt
+Belt speed 100 ±3 mm/s; observation distance 500 mm; seed 42; four workers; release height 100 mm; belt/wall friction 0.10/0.05; damping ratio 0.19; elliptic friction cones. Additional stability assessments, drop grouping and the post-exit braking observation are disabled. The original 10,000-drop catalogues are preserved.
 
-9,936 of 10,000 trials settled. The catalogue contains 120 poses in 49 groups. This condition uses persistent seated-energy minima with a local path angle limit.
+The symmetry descriptor is recorded in the native manifest. Saved settled quaternions are classified by the simulator’s symmetry-aware 5° complete-link recognition with first-observed anchors. Every source quaternion and trial membership is retained. Display IDs here are frequency-ranked individual observations, and may differ from the fixed reference IDs used in comparisons. The crosswalk preserves both namespaces. This postprocessing adds no drops.
 
-| Pose | Group | Preview | Pose drops | Pose incidence | Group drops | Group incidence |
-| --- | --- | --- | ---: | ---: | ---: | ---: |
-| P000<br><code>Kf2a_0047</code> | G0 | [<img src="catalogue/grouped_10000/stationary/poses/P000.png" width="180" alt="P000">](catalogue/grouped_10000/stationary/poses/P000.png) | 374 | 3.74% | 2,063 | 20.63% |
-| P001<br><code>Kf2a_0095</code> | G1 | [<img src="catalogue/grouped_10000/stationary/poses/P001.png" width="180" alt="P001">](catalogue/grouped_10000/stationary/poses/P001.png) | 299 | 2.99% | 1,992 | 19.92% |
-| P002<br><code>Kf2a_0044</code> | G0 | [<img src="catalogue/grouped_10000/stationary/poses/P002.png" width="180" alt="P002">](catalogue/grouped_10000/stationary/poses/P002.png) | 290 | 2.90% | 2,063 | 20.63% |
-| P003<br><code>Kf2a_0102</code> | G1 | [<img src="catalogue/grouped_10000/stationary/poses/P003.png" width="180" alt="P003">](catalogue/grouped_10000/stationary/poses/P003.png) | 282 | 2.82% | 1,992 | 19.92% |
-| P004<br><code>Kf2a_0084</code> | G2 | [<img src="catalogue/grouped_10000/stationary/poses/P004.png" width="180" alt="P004">](catalogue/grouped_10000/stationary/poses/P004.png) | 273 | 2.73% | 1,808 | 18.08% |
-| P005<br><code>Kf2a_0015</code> | G3 | [<img src="catalogue/grouped_10000/stationary/poses/P005.png" width="180" alt="P005">](catalogue/grouped_10000/stationary/poses/P005.png) | 272 | 2.72% | 1,753 | 17.53% |
-| P006<br><code>Kf2a_0093</code> | G2 | [<img src="catalogue/grouped_10000/stationary/poses/P006.png" width="180" alt="P006">](catalogue/grouped_10000/stationary/poses/P006.png) | 269 | 2.69% | 1,808 | 18.08% |
-| P007<br><code>Kf2a_0080</code> | G2 | [<img src="catalogue/grouped_10000/stationary/poses/P007.png" width="180" alt="P007">](catalogue/grouped_10000/stationary/poses/P007.png) | 253 | 2.53% | 1,808 | 18.08% |
-| P008<br><code>Kf2a_0038</code> | G0 | [<img src="catalogue/grouped_10000/stationary/poses/P008.png" width="180" alt="P008">](catalogue/grouped_10000/stationary/poses/P008.png) | 252 | 2.52% | 2,063 | 20.63% |
-| P009<br><code>Kf2a_0011</code> | G3 | [<img src="catalogue/grouped_10000/stationary/poses/P009.png" width="180" alt="P009">](catalogue/grouped_10000/stationary/poses/P009.png) | 237 | 2.37% | 1,753 | 17.53% |
-| P010<br><code>Kf2a_0034</code> | G0 | [<img src="catalogue/grouped_10000/stationary/poses/P010.png" width="180" alt="P010">](catalogue/grouped_10000/stationary/poses/P010.png) | 223 | 2.23% | 2,063 | 20.63% |
-| P011<br><code>Kf2a_0092</code> | G1 | [<img src="catalogue/grouped_10000/stationary/poses/P011.png" width="180" alt="P011">](catalogue/grouped_10000/stationary/poses/P011.png) | 223 | 2.23% | 1,992 | 19.92% |
-| P012<br><code>Kf2a_0018</code> | G3 | [<img src="catalogue/grouped_10000/stationary/poses/P012.png" width="180" alt="P012">](catalogue/grouped_10000/stationary/poses/P012.png) | 205 | 2.05% | 1,753 | 17.53% |
-| P013<br><code>Kf2a_0006</code> | G3 | [<img src="catalogue/grouped_10000/stationary/poses/P013.png" width="180" alt="P013">](catalogue/grouped_10000/stationary/poses/P013.png) | 204 | 2.04% | 1,753 | 17.53% |
-| P014<br><code>Kf2a_0111</code> | G1 | [<img src="catalogue/grouped_10000/stationary/poses/P014.png" width="180" alt="P014">](catalogue/grouped_10000/stationary/poses/P014.png) | 201 | 2.01% | 1,992 | 19.92% |
-| P015<br><code>Kf2a_0114</code> | G1 | [<img src="catalogue/grouped_10000/stationary/poses/P015.png" width="180" alt="P015">](catalogue/grouped_10000/stationary/poses/P015.png) | 197 | 1.97% | 1,992 | 19.92% |
-| P016<br><code>Kf2a_0116</code> | G1 | [<img src="catalogue/grouped_10000/stationary/poses/P016.png" width="180" alt="P016">](catalogue/grouped_10000/stationary/poses/P016.png) | 172 | 1.72% | 1,992 | 19.92% |
-| P017<br><code>Kf2a_0101</code> | G2 | [<img src="catalogue/grouped_10000/stationary/poses/P017.png" width="180" alt="P017">](catalogue/grouped_10000/stationary/poses/P017.png) | 164 | 1.64% | 1,808 | 18.08% |
-| P018<br><code>Kf2a_0003</code> | G3 | [<img src="catalogue/grouped_10000/stationary/poses/P018.png" width="180" alt="P018">](catalogue/grouped_10000/stationary/poses/P018.png) | 163 | 1.63% | 1,753 | 17.53% |
-| P019<br><code>Kf2a_0030</code> | G0 | [<img src="catalogue/grouped_10000/stationary/poses/P019.png" width="180" alt="P019">](catalogue/grouped_10000/stationary/poses/P019.png) | 157 | 1.57% | 2,063 | 20.63% |
-| P020<br><code>Kf2a_0113</code> | G2 | [<img src="catalogue/grouped_10000/stationary/poses/P020.png" width="180" alt="P020">](catalogue/grouped_10000/stationary/poses/P020.png) | 157 | 1.57% | 1,808 | 18.08% |
-| P021<br><code>Kf2a_0104</code> | G1 | [<img src="catalogue/grouped_10000/stationary/poses/P021.png" width="180" alt="P021">](catalogue/grouped_10000/stationary/poses/P021.png) | 155 | 1.55% | 1,992 | 19.92% |
-| P022<br><code>Kf2a_0033</code> | G0 | [<img src="catalogue/grouped_10000/stationary/poses/P022.png" width="180" alt="P022">](catalogue/grouped_10000/stationary/poses/P022.png) | 153 | 1.53% | 2,063 | 20.63% |
-| P023<br><code>Kf2a_0029</code> | G0 | [<img src="catalogue/grouped_10000/stationary/poses/P023.png" width="180" alt="P023">](catalogue/grouped_10000/stationary/poses/P023.png) | 152 | 1.52% | 2,063 | 20.63% |
-| P024<br><code>Kf2a_0109</code> | G1 | [<img src="catalogue/grouped_10000/stationary/poses/P024.png" width="180" alt="P024">](catalogue/grouped_10000/stationary/poses/P024.png) | 151 | 1.51% | 1,992 | 19.92% |
-| P025<br><code>Kf2a_0090</code> | G1 | [<img src="catalogue/grouped_10000/stationary/poses/P025.png" width="180" alt="P025">](catalogue/grouped_10000/stationary/poses/P025.png) | 146 | 1.46% | 1,992 | 19.92% |
-| P026<br><code>Kf2a_0053</code> | G4 | [<img src="catalogue/grouped_10000/stationary/poses/P026.png" width="180" alt="P026">](catalogue/grouped_10000/stationary/poses/P026.png) | 141 | 1.41% | 141 | 1.41% |
-| P027<br><code>Kf2a_0078</code> | G5 | [<img src="catalogue/grouped_10000/stationary/poses/P027.png" width="180" alt="P027">](catalogue/grouped_10000/stationary/poses/P027.png) | 140 | 1.40% | 140 | 1.40% |
-| P028<br><code>Kf2a_0042</code> | G0 | [<img src="catalogue/grouped_10000/stationary/poses/P028.png" width="180" alt="P028">](catalogue/grouped_10000/stationary/poses/P028.png) | 137 | 1.37% | 2,063 | 20.63% |
-| P029<br><code>Kf2a_0107</code> | G2 | [<img src="catalogue/grouped_10000/stationary/poses/P029.png" width="180" alt="P029">](catalogue/grouped_10000/stationary/poses/P029.png) | 136 | 1.36% | 1,808 | 18.08% |
-| P030<br><code>Kf2a_0039</code> | G0 | [<img src="catalogue/grouped_10000/stationary/poses/P030.png" width="180" alt="P030">](catalogue/grouped_10000/stationary/poses/P030.png) | 135 | 1.35% | 2,063 | 20.63% |
-| P031<br><code>Kf2a_0002</code> | G3 | [<img src="catalogue/grouped_10000/stationary/poses/P031.png" width="180" alt="P031">](catalogue/grouped_10000/stationary/poses/P031.png) | 134 | 1.34% | 1,753 | 17.53% |
-| P032<br><code>Kf2a_0007</code> | G3 | [<img src="catalogue/grouped_10000/stationary/poses/P032.png" width="180" alt="P032">](catalogue/grouped_10000/stationary/poses/P032.png) | 132 | 1.32% | 1,753 | 17.53% |
-| P033<br><code>Kf2a_0096</code> | G2 | [<img src="catalogue/grouped_10000/stationary/poses/P033.png" width="180" alt="P033">](catalogue/grouped_10000/stationary/poses/P033.png) | 130 | 1.30% | 1,808 | 18.08% |
-| P034<br><code>Kf2a_0097</code> | G1 | [<img src="catalogue/grouped_10000/stationary/poses/P034.png" width="180" alt="P034">](catalogue/grouped_10000/stationary/poses/P034.png) | 129 | 1.29% | 1,992 | 19.92% |
-| P035<br><code>Kf2a_0083</code> | G6 | [<img src="catalogue/grouped_10000/stationary/poses/P035.png" width="180" alt="P035">](catalogue/grouped_10000/stationary/poses/P035.png) | 127 | 1.27% | 127 | 1.27% |
-| P036<br><code>Kf2a_0076</code> | G7 | [<img src="catalogue/grouped_10000/stationary/poses/P036.png" width="180" alt="P036">](catalogue/grouped_10000/stationary/poses/P036.png) | 123 | 1.23% | 123 | 1.23% |
-| P037<br><code>Kf2a_0012</code> | G3 | [<img src="catalogue/grouped_10000/stationary/poses/P037.png" width="180" alt="P037">](catalogue/grouped_10000/stationary/poses/P037.png) | 122 | 1.22% | 1,753 | 17.53% |
-| P038<br><code>Kf2a_0079</code> | G2 | [<img src="catalogue/grouped_10000/stationary/poses/P038.png" width="180" alt="P038">](catalogue/grouped_10000/stationary/poses/P038.png) | 122 | 1.22% | 1,808 | 18.08% |
-| P039<br><code>Kf2a_0021</code> | G8 | [<img src="catalogue/grouped_10000/stationary/poses/P039.png" width="180" alt="P039">](catalogue/grouped_10000/stationary/poses/P039.png) | 121 | 1.21% | 121 | 1.21% |
-| P040<br><code>Kf2a_0073</code> | G9 | [<img src="catalogue/grouped_10000/stationary/poses/P040.png" width="180" alt="P040">](catalogue/grouped_10000/stationary/poses/P040.png) | 121 | 1.21% | 121 | 1.21% |
-| P041<br><code>Kf2a_0115</code> | G2 | [<img src="catalogue/grouped_10000/stationary/poses/P041.png" width="180" alt="P041">](catalogue/grouped_10000/stationary/poses/P041.png) | 120 | 1.20% | 1,808 | 18.08% |
-| P042<br><code>Kf2a_0055</code> | G10 | [<img src="catalogue/grouped_10000/stationary/poses/P042.png" width="180" alt="P042">](catalogue/grouped_10000/stationary/poses/P042.png) | 117 | 1.17% | 117 | 1.17% |
-| P043<br><code>Kf2a_0069</code> | G11 | [<img src="catalogue/grouped_10000/stationary/poses/P043.png" width="180" alt="P043">](catalogue/grouped_10000/stationary/poses/P043.png) | 117 | 1.17% | 117 | 1.17% |
-| P044<br><code>Kf2a_0023</code> | G12 | [<img src="catalogue/grouped_10000/stationary/poses/P044.png" width="180" alt="P044">](catalogue/grouped_10000/stationary/poses/P044.png) | 115 | 1.15% | 115 | 1.15% |
-| P045<br><code>Kf2a_0085</code> | G2 | [<img src="catalogue/grouped_10000/stationary/poses/P045.png" width="180" alt="P045">](catalogue/grouped_10000/stationary/poses/P045.png) | 111 | 1.11% | 1,808 | 18.08% |
-| P046<br><code>Kf2a_0020</code> | G13 | [<img src="catalogue/grouped_10000/stationary/poses/P046.png" width="180" alt="P046">](catalogue/grouped_10000/stationary/poses/P046.png) | 110 | 1.10% | 110 | 1.10% |
-| P047<br><code>Kf2a_0064</code> | G14 | [<img src="catalogue/grouped_10000/stationary/poses/P047.png" width="180" alt="P047">](catalogue/grouped_10000/stationary/poses/P047.png) | 110 | 1.10% | 110 | 1.10% |
-| P048<br><code>Kf2a_0016</code> | G3 | [<img src="catalogue/grouped_10000/stationary/poses/P048.png" width="180" alt="P048">](catalogue/grouped_10000/stationary/poses/P048.png) | 109 | 1.09% | 1,753 | 17.53% |
-| P049<br><code>Kf2a_0049</code> | G0 | [<img src="catalogue/grouped_10000/stationary/poses/P049.png" width="180" alt="P049">](catalogue/grouped_10000/stationary/poses/P049.png) | 107 | 1.07% | 2,063 | 20.63% |
-| P050<br><code>Kf2a_0067</code> | G15 | [<img src="catalogue/grouped_10000/stationary/poses/P050.png" width="180" alt="P050">](catalogue/grouped_10000/stationary/poses/P050.png) | 106 | 1.06% | 106 | 1.06% |
-| P051<br><code>Kf2a_0059</code> | G16 | [<img src="catalogue/grouped_10000/stationary/poses/P051.png" width="180" alt="P051">](catalogue/grouped_10000/stationary/poses/P051.png) | 105 | 1.05% | 105 | 1.05% |
-| P052<br><code>Kf2a_0019</code> | G3 | [<img src="catalogue/grouped_10000/stationary/poses/P052.png" width="180" alt="P052">](catalogue/grouped_10000/stationary/poses/P052.png) | 103 | 1.03% | 1,753 | 17.53% |
-| P053<br><code>Kf2a_0024</code> | G17 | [<img src="catalogue/grouped_10000/stationary/poses/P053.png" width="180" alt="P053">](catalogue/grouped_10000/stationary/poses/P053.png) | 103 | 1.03% | 103 | 1.03% |
-| P054<br><code>Kf2a_0027</code> | G18 | [<img src="catalogue/grouped_10000/stationary/poses/P054.png" width="180" alt="P054">](catalogue/grouped_10000/stationary/poses/P054.png) | 103 | 1.03% | 103 | 1.03% |
-| P055<br><code>Kf2a_0074</code> | G19 | [<img src="catalogue/grouped_10000/stationary/poses/P055.png" width="180" alt="P055">](catalogue/grouped_10000/stationary/poses/P055.png) | 97 | 0.97% | 97 | 0.97% |
-| P056<br><code>Kf2a_0028</code> | G20 | [<img src="catalogue/grouped_10000/stationary/poses/P056.png" width="180" alt="P056">](catalogue/grouped_10000/stationary/poses/P056.png) | 96 | 0.96% | 96 | 0.96% |
-| P057<br><code>Kf2a_0050</code> | G21 | [<img src="catalogue/grouped_10000/stationary/poses/P057.png" width="180" alt="P057">](catalogue/grouped_10000/stationary/poses/P057.png) | 91 | 0.91% | 91 | 0.91% |
-| P058<br><code>Kf2a_0060</code> | G22 | [<img src="catalogue/grouped_10000/stationary/poses/P058.png" width="180" alt="P058">](catalogue/grouped_10000/stationary/poses/P058.png) | 88 | 0.88% | 88 | 0.88% |
-| P059<br><code>Kf2a_0066</code> | G23 | [<img src="catalogue/grouped_10000/stationary/poses/P059.png" width="180" alt="P059">](catalogue/grouped_10000/stationary/poses/P059.png) | 80 | 0.80% | 80 | 0.80% |
-| P060<br><code>Kf2a_0032</code> | G0 | [<img src="catalogue/grouped_10000/stationary/poses/P060.png" width="180" alt="P060">](catalogue/grouped_10000/stationary/poses/P060.png) | 17 | 0.17% | 2,063 | 20.63% |
-| P061<br><code>Kf2a_0108</code> | G2 | [<img src="catalogue/grouped_10000/stationary/poses/P061.png" width="180" alt="P061">](catalogue/grouped_10000/stationary/poses/P061.png) | 17 | 0.17% | 1,808 | 18.08% |
-| P062<br><code>Kf2a_0008</code> | G3 | [<img src="catalogue/grouped_10000/stationary/poses/P062.png" width="180" alt="P062">](catalogue/grouped_10000/stationary/poses/P062.png) | 16 | 0.16% | 1,753 | 17.53% |
-| P063<br><code>Kf2a_0040</code> | G0 | [<img src="catalogue/grouped_10000/stationary/poses/P063.png" width="180" alt="P063">](catalogue/grouped_10000/stationary/poses/P063.png) | 16 | 0.16% | 2,063 | 20.63% |
-| P064<br><code>Kf2a_0110</code> | G2 | [<img src="catalogue/grouped_10000/stationary/poses/P064.png" width="180" alt="P064">](catalogue/grouped_10000/stationary/poses/P064.png) | 16 | 0.16% | 1,808 | 18.08% |
-| P065<br><code>Kf2a_0036</code> | G0 | [<img src="catalogue/grouped_10000/stationary/poses/P065.png" width="180" alt="P065">](catalogue/grouped_10000/stationary/poses/P065.png) | 14 | 0.14% | 2,063 | 20.63% |
-| P066<br><code>Kf2a_0087</code> | G2 | [<img src="catalogue/grouped_10000/stationary/poses/P066.png" width="180" alt="P066">](catalogue/grouped_10000/stationary/poses/P066.png) | 14 | 0.14% | 1,808 | 18.08% |
-| P067<br><code>Kf2a_0004</code> | G3 | [<img src="catalogue/grouped_10000/stationary/poses/P067.png" width="180" alt="P067">](catalogue/grouped_10000/stationary/poses/P067.png) | 13 | 0.13% | 1,753 | 17.53% |
-| P068<br><code>Kf2a_0017</code> | G24 | [<img src="catalogue/grouped_10000/stationary/poses/P068.png" width="180" alt="P068">](catalogue/grouped_10000/stationary/poses/P068.png) | 11 | 0.11% | 11 | 0.11% |
-| P069<br><code>Kf2a_0037</code> | G0 | [<img src="catalogue/grouped_10000/stationary/poses/P069.png" width="180" alt="P069">](catalogue/grouped_10000/stationary/poses/P069.png) | 11 | 0.11% | 2,063 | 20.63% |
-| P070<br><code>Kf2a_0013</code> | G3 | [<img src="catalogue/grouped_10000/stationary/poses/P070.png" width="180" alt="P070">](catalogue/grouped_10000/stationary/poses/P070.png) | 9 | 0.09% | 1,753 | 17.53% |
-| P071<br><code>Kf2a_0098</code> | G1 | [<img src="catalogue/grouped_10000/stationary/poses/P071.png" width="180" alt="P071">](catalogue/grouped_10000/stationary/poses/P071.png) | 9 | 0.09% | 1,992 | 19.92% |
-| P072<br><code>Kf2a_0099</code> | G2 | [<img src="catalogue/grouped_10000/stationary/poses/P072.png" width="180" alt="P072">](catalogue/grouped_10000/stationary/poses/P072.png) | 9 | 0.09% | 1,808 | 18.08% |
-| P073<br><code>Kf2a_0112</code> | G1 | [<img src="catalogue/grouped_10000/stationary/poses/P073.png" width="180" alt="P073">](catalogue/grouped_10000/stationary/poses/P073.png) | 9 | 0.09% | 1,992 | 19.92% |
-| P074<br><code>Kf2a_0025</code> | G25 | [<img src="catalogue/grouped_10000/stationary/poses/P074.png" width="180" alt="P074">](catalogue/grouped_10000/stationary/poses/P074.png) | 8 | 0.08% | 8 | 0.08% |
-| P075<br><code>Kf2a_0106</code> | G1 | [<img src="catalogue/grouped_10000/stationary/poses/P075.png" width="180" alt="P075">](catalogue/grouped_10000/stationary/poses/P075.png) | 8 | 0.08% | 1,992 | 19.92% |
-| P076<br><code>Kf2a_0001</code> | G3 | [<img src="catalogue/grouped_10000/stationary/poses/P076.png" width="180" alt="P076">](catalogue/grouped_10000/stationary/poses/P076.png) | 7 | 0.07% | 1,753 | 17.53% |
-| P077<br><code>Kf2a_0005</code> | G3 | [<img src="catalogue/grouped_10000/stationary/poses/P077.png" width="180" alt="P077">](catalogue/grouped_10000/stationary/poses/P077.png) | 7 | 0.07% | 1,753 | 17.53% |
-| P078<br><code>Kf2a_0010</code> | G3 | [<img src="catalogue/grouped_10000/stationary/poses/P078.png" width="180" alt="P078">](catalogue/grouped_10000/stationary/poses/P078.png) | 7 | 0.07% | 1,753 | 17.53% |
-| P079<br><code>Kf2a_0014</code> | G3 | [<img src="catalogue/grouped_10000/stationary/poses/P079.png" width="180" alt="P079">](catalogue/grouped_10000/stationary/poses/P079.png) | 7 | 0.07% | 1,753 | 17.53% |
-| P080<br><code>Kf2a_0070</code> | G27 | [<img src="catalogue/grouped_10000/stationary/poses/P080.png" width="180" alt="P080">](catalogue/grouped_10000/stationary/poses/P080.png) | 7 | 0.07% | 7 | 0.07% |
-| P081<br><code>Kf2a_0118</code> | G1 | [<img src="catalogue/grouped_10000/stationary/poses/P081.png" width="180" alt="P081">](catalogue/grouped_10000/stationary/poses/P081.png) | 7 | 0.07% | 1,992 | 19.92% |
-| P082<br><code>Kf2a_0009</code> | G3 | [<img src="catalogue/grouped_10000/stationary/poses/P082.png" width="180" alt="P082">](catalogue/grouped_10000/stationary/poses/P082.png) | 6 | 0.06% | 1,753 | 17.53% |
-| P083<br><code>Kf2a_0031</code> | G0 | [<img src="catalogue/grouped_10000/stationary/poses/P083.png" width="180" alt="P083">](catalogue/grouped_10000/stationary/poses/P083.png) | 6 | 0.06% | 2,063 | 20.63% |
-| P084<br><code>Kf2a_0046</code> | G0 | [<img src="catalogue/grouped_10000/stationary/poses/P084.png" width="180" alt="P084">](catalogue/grouped_10000/stationary/poses/P084.png) | 6 | 0.06% | 2,063 | 20.63% |
-| P085<br><code>Kf2a_0052</code> | G26 | [<img src="catalogue/grouped_10000/stationary/poses/P085.png" width="180" alt="P085">](catalogue/grouped_10000/stationary/poses/P085.png) | 6 | 0.06% | 8 | 0.08% |
-| P086<br><code>Kf2a_0062</code> | G28 | [<img src="catalogue/grouped_10000/stationary/poses/P086.png" width="180" alt="P086">](catalogue/grouped_10000/stationary/poses/P086.png) | 6 | 0.06% | 6 | 0.06% |
-| P087<br><code>Kf2a_0117</code> | G2 | [<img src="catalogue/grouped_10000/stationary/poses/P087.png" width="180" alt="P087">](catalogue/grouped_10000/stationary/poses/P087.png) | 6 | 0.06% | 1,808 | 18.08% |
-| P088<br><code>Kf2a_0026</code> | G0 | [<img src="catalogue/grouped_10000/stationary/poses/P088.png" width="180" alt="P088">](catalogue/grouped_10000/stationary/poses/P088.png) | 5 | 0.05% | 2,063 | 20.63% |
-| P089<br><code>Kf2a_0041</code> | G0 | [<img src="catalogue/grouped_10000/stationary/poses/P089.png" width="180" alt="P089">](catalogue/grouped_10000/stationary/poses/P089.png) | 5 | 0.05% | 2,063 | 20.63% |
-| P090<br><code>Kf2a_0043</code> | G30 | [<img src="catalogue/grouped_10000/stationary/poses/P090.png" width="180" alt="P090">](catalogue/grouped_10000/stationary/poses/P090.png) | 5 | 0.05% | 5 | 0.05% |
-| P091<br><code>Kf2a_0061</code> | G32 | [<img src="catalogue/grouped_10000/stationary/poses/P091.png" width="180" alt="P091">](catalogue/grouped_10000/stationary/poses/P091.png) | 5 | 0.05% | 5 | 0.05% |
-| P092<br><code>Kf2a_0063</code> | G33 | [<img src="catalogue/grouped_10000/stationary/poses/P092.png" width="180" alt="P092">](catalogue/grouped_10000/stationary/poses/P092.png) | 5 | 0.05% | 5 | 0.05% |
-| P093<br><code>Kf2a_0086</code> | G34 | [<img src="catalogue/grouped_10000/stationary/poses/P093.png" width="180" alt="P093">](catalogue/grouped_10000/stationary/poses/P093.png) | 5 | 0.05% | 5 | 0.05% |
-| P094<br><code>Kf2a_0088</code> | G2 | [<img src="catalogue/grouped_10000/stationary/poses/P094.png" width="180" alt="P094">](catalogue/grouped_10000/stationary/poses/P094.png) | 5 | 0.05% | 1,808 | 18.08% |
-| P095<br><code>Kf2a_0022</code> | G35 | [<img src="catalogue/grouped_10000/stationary/poses/P095.png" width="180" alt="P095">](catalogue/grouped_10000/stationary/poses/P095.png) | 4 | 0.04% | 4 | 0.04% |
-| P096<br><code>Kf2a_0051</code> | G36 | [<img src="catalogue/grouped_10000/stationary/poses/P096.png" width="180" alt="P096">](catalogue/grouped_10000/stationary/poses/P096.png) | 4 | 0.04% | 4 | 0.04% |
-| P097<br><code>Kf2a_0056</code> | G37 | [<img src="catalogue/grouped_10000/stationary/poses/P097.png" width="180" alt="P097">](catalogue/grouped_10000/stationary/poses/P097.png) | 4 | 0.04% | 4 | 0.04% |
-| P098<br><code>Kf2a_0071</code> | G38 | [<img src="catalogue/grouped_10000/stationary/poses/P098.png" width="180" alt="P098">](catalogue/grouped_10000/stationary/poses/P098.png) | 4 | 0.04% | 4 | 0.04% |
-| P099<br><code>Kf2a_0077</code> | G39 | [<img src="catalogue/grouped_10000/stationary/poses/P099.png" width="180" alt="P099">](catalogue/grouped_10000/stationary/poses/P099.png) | 4 | 0.04% | 4 | 0.04% |
-| P100<br><code>Kf2a_0091</code> | G29 | [<img src="catalogue/grouped_10000/stationary/poses/P100.png" width="180" alt="P100">](catalogue/grouped_10000/stationary/poses/P100.png) | 4 | 0.04% | 6 | 0.06% |
-| P101<br><code>Kf2a_0100</code> | G1 | [<img src="catalogue/grouped_10000/stationary/poses/P101.png" width="180" alt="P101">](catalogue/grouped_10000/stationary/poses/P101.png) | 4 | 0.04% | 1,992 | 19.92% |
-| P102<br><code>Kf2a_0103</code> | G2 | [<img src="catalogue/grouped_10000/stationary/poses/P102.png" width="180" alt="P102">](catalogue/grouped_10000/stationary/poses/P102.png) | 4 | 0.04% | 1,808 | 18.08% |
-| P103<br><code>Kf2a_0035</code> | G0 | [<img src="catalogue/grouped_10000/stationary/poses/P103.png" width="180" alt="P103">](catalogue/grouped_10000/stationary/poses/P103.png) | 3 | 0.03% | 2,063 | 20.63% |
-| P104<br><code>Kf2a_0072</code> | G40 | [<img src="catalogue/grouped_10000/stationary/poses/P104.png" width="180" alt="P104">](catalogue/grouped_10000/stationary/poses/P104.png) | 3 | 0.03% | 3 | 0.03% |
-| P105<br><code>Kf2a_0075</code> | G41 | [<img src="catalogue/grouped_10000/stationary/poses/P105.png" width="180" alt="P105">](catalogue/grouped_10000/stationary/poses/P105.png) | 3 | 0.03% | 3 | 0.03% |
-| P106<br><code>Kf2a_0094</code> | G42 | [<img src="catalogue/grouped_10000/stationary/poses/P106.png" width="180" alt="P106">](catalogue/grouped_10000/stationary/poses/P106.png) | 3 | 0.03% | 3 | 0.03% |
-| P107<br><code>Kf2a_0048</code> | G31 | [<img src="catalogue/grouped_10000/stationary/poses/P107.png" width="180" alt="P107">](catalogue/grouped_10000/stationary/poses/P107.png) | 2 | 0.02% | 5 | 0.05% |
-| P108<br><code>Kf2a_0054</code> | G26 | [<img src="catalogue/grouped_10000/stationary/poses/P108.png" width="180" alt="P108">](catalogue/grouped_10000/stationary/poses/P108.png) | 2 | 0.02% | 8 | 0.08% |
-| P109<br><code>Kf2a_0065</code> | G43 | [<img src="catalogue/grouped_10000/stationary/poses/P109.png" width="180" alt="P109">](catalogue/grouped_10000/stationary/poses/P109.png) | 2 | 0.02% | 2 | 0.02% |
-| P110<br><code>Kf2a_0068</code> | G29 | [<img src="catalogue/grouped_10000/stationary/poses/P110.png" width="180" alt="P110">](catalogue/grouped_10000/stationary/poses/P110.png) | 2 | 0.02% | 6 | 0.06% |
-| P111<br><code>Kf2a_0081</code> | G44 | [<img src="catalogue/grouped_10000/stationary/poses/P111.png" width="180" alt="P111">](catalogue/grouped_10000/stationary/poses/P111.png) | 2 | 0.02% | 2 | 0.02% |
-| P112<br><code>Kf2a_0082</code> | G2 | [<img src="catalogue/grouped_10000/stationary/poses/P112.png" width="180" alt="P112">](catalogue/grouped_10000/stationary/poses/P112.png) | 2 | 0.02% | 1,808 | 18.08% |
-| P113<br><code>Kf2a_0120</code> | G45 | [<img src="catalogue/grouped_10000/stationary/poses/P113.png" width="180" alt="P113">](catalogue/grouped_10000/stationary/poses/P113.png) | 2 | 0.02% | 2 | 0.02% |
-| P114<br><code>Kf2a_0045</code> | G31 | [<img src="catalogue/grouped_10000/stationary/poses/P114.png" width="180" alt="P114">](catalogue/grouped_10000/stationary/poses/P114.png) | 1 | 0.01% | 5 | 0.05% |
-| P115<br><code>Kf2a_0057</code> | G46 | [<img src="catalogue/grouped_10000/stationary/poses/P115.png" width="180" alt="P115">](catalogue/grouped_10000/stationary/poses/P115.png) | 1 | 0.01% | 1 | 0.01% |
-| P116<br><code>Kf2a_0058</code> | G47 | [<img src="catalogue/grouped_10000/stationary/poses/P116.png" width="180" alt="P116">](catalogue/grouped_10000/stationary/poses/P116.png) | 1 | 0.01% | 1 | 0.01% |
-| P117<br><code>Kf2a_0089</code> | G31 | [<img src="catalogue/grouped_10000/stationary/poses/P117.png" width="180" alt="P117">](catalogue/grouped_10000/stationary/poses/P117.png) | 1 | 0.01% | 5 | 0.05% |
-| P118<br><code>Kf2a_0105</code> | G31 | [<img src="catalogue/grouped_10000/stationary/poses/P118.png" width="180" alt="P118">](catalogue/grouped_10000/stationary/poses/P118.png) | 1 | 0.01% | 5 | 0.05% |
-| P119<br><code>Kf2a_0119</code> | G48 | [<img src="catalogue/grouped_10000/stationary/poses/P119.png" width="180" alt="P119">](catalogue/grouped_10000/stationary/poses/P119.png) | 1 | 0.01% | 1 | 0.01% |
+[Pose JSON](poses.json) · [Pose YAML](poses.yaml) · [Frequencies](frequencies.csv) · [Measured source poses](source_poses.json) · [Trial memberships](trial_pose_memberships.csv) · [Fixed-reference crosswalk](pose_reference_crosswalk.csv)
 
-Outcomes from the archived run: settled stationary 9,936, unsettled stationary 64.
+[Baseline comparison metadata](baseline/README.md) · [Frozen reference poses](reference_poses.json)
 
-## Data and source runs
+[Original raw trials, JSONL](raw/trials.jsonl.gz) · [Original raw trials, CSV](raw/trials.csv.gz) · [Motion traces](raw/motion_traces.jsonl.gz) · [Native configuration](native_config.json) · [Native manifest](native_manifest.json) · [Native summary](native_summary.json) · [Run signature](native_run_signature.json)
 
-- **Moving belt** · [Catalogue JSON](catalogue/grouped_10000/moving/catalogue.json) · [Grouping evidence](catalogue/grouped_10000/moving/grouping-evidence.json) · [Checksums](catalogue/grouped_10000/moving/files.sha256.json) · [Source run and validation](simulations/20261110_10000/100mm_s/README.md) · [Raw run archive](simulations/20261110_10000/100mm_s/simulation_results.tar.xz)
-- **Stationary belt** · [Catalogue JSON](catalogue/grouped_10000/stationary/catalogue.json) · [Grouping evidence](catalogue/grouped_10000/stationary/grouping-evidence.json) · [Checksums](catalogue/grouped_10000/stationary/files.sha256.json) · [Source run and validation](simulations/20261110_10000/static/README.md) · [Raw run archive](simulations/20261110_10000/static/simulation_results.tar.xz)
+## Provenance
+
+This publication contains simulator outputs only. Input models, prepared collision caches, software source and executable launchers are not bundled. The native configuration retains its original paths as run provenance and is not a standalone portable rerun configuration. The actual source STL checksum, mass, centre of mass and inertia remain in the native manifest; a model elsewhere in the repository must not be assumed identical without checking that checksum.
+
+[Simulator](https://github.com/match-BiBaZu/BiBaZu_PoseFindingDropSim) commit `58e4b5ee54b564be6450cc51d1443f7f0a409d56`. [File checksums](files.sha256.json).

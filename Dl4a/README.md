@@ -1,84 +1,42 @@
-# Dl4a
+# Dl4a: ImpulseTest
 
-[Workpiece index](../README.md#workpieces)
+This page is the **fresh confirmation execution** of the selected 55% profile. The same 100 seed-42 trials were rerun; this checks repeatability and is not an independent holdout. [Previous immutable result snapshot](../archive/README.md) · [Selection and known limitations](../selection/README.md).
 
-The two catalogues derive from the saved 10,000-drop runs. Moving outcomes are measured at the virtual exit. Stationary outcomes are measured after 10 s with the belt stopped from release.
+[All 39 workpieces](../README.md)
 
-Each condition has its own pose ranks (`P000` first) and group IDs (`G0` first), ordered by descending incidence. The source pose ID appears below its rank and the thumbnail links to the full preview. Incidence uses all trials in the condition. The group totals repeat on each member pose row.
+**99 of 100 moving-belt drops settled.** Each percentage uses all 100 recorded trials. These are individual observed pose classes. Pose 0 has the highest observed incidence; ties use deterministic source IDs.
 
-## Moving belt
+| Pose | 3D orientation | Count | Incidence | 95% Wilson interval | Source observation |
+| --- | --- | ---: | ---: | ---: | --- |
+| Pose 0 | ![Pose 0](images/P000_Dl4a_0001.png) | 18 | 18% | 11.70–26.67% | `Dl4a_0001` |
+| Pose 1 | ![Pose 1](images/P001_Dl4a_0002.png) | 17 | 17% | 10.89–25.55% | `Dl4a_0002` |
+| Pose 2 | ![Pose 2](images/P002_Dl4a_0008.png) | 17 | 17% | 10.89–25.55% | `Dl4a_0008` |
+| Pose 3 | ![Pose 3](images/P003_Dl4a_0005.png) | 13 | 13% | 7.76–20.98% | `Dl4a_0005` |
+| Pose 4 | ![Pose 4](images/P004_Dl4a_0010.png) | 10 | 10% | 5.52–17.44% | `Dl4a_0010` |
+| Pose 5 | ![Pose 5](images/P005_Dl4a_0004.png) | 8 | 8% | 4.11–15.00% | `Dl4a_0004` |
+| Pose 6 | ![Pose 6](images/P006_Dl4a_0009.png) | 8 | 8% | 4.11–15.00% | `Dl4a_0009` |
+| Pose 7 | ![Pose 7](images/P007_Dl4a_0006.png) | 5 | 5% | 2.15–11.18% | `Dl4a_0006` |
+| Pose 8 | ![Pose 8](images/P008_Dl4a_0007.png) | 2 | 2% | 0.55–7.00% | `Dl4a_0007` |
+| Pose 9 | ![Pose 9](images/P009_Dl4a_0003.png) | 1 | 1% | 0.18–5.45% | `Dl4a_0003` |
 
-9,999 of 10,000 trials settled. The catalogue contains 24 poses in 18 groups. This condition uses seated tipping-barrier grouping with a whole-group diameter limit.
+Outcome counts: settled: 99, unsettled: 1.
 
-| Pose | Group | Preview | Pose drops | Pose incidence | Group drops | Group incidence |
-| --- | --- | --- | ---: | ---: | ---: | ---: |
-| P000<br><code>Dl4a_0006</code> | G2 | [<img src="catalogue/grouped_10000/moving/poses/P000.png" width="180" alt="P000">](catalogue/grouped_10000/moving/poses/P000.png) | 1,579 | 15.79% | 1,609 | 16.09% |
-| P001<br><code>Dl4a_0021</code> | G1 | [<img src="catalogue/grouped_10000/moving/poses/P001.png" width="180" alt="P001">](catalogue/grouped_10000/moving/poses/P001.png) | 1,574 | 15.74% | 1,611 | 16.11% |
-| P002<br><code>Dl4a_0011</code> | G5 | [<img src="catalogue/grouped_10000/moving/poses/P002.png" width="180" alt="P002">](catalogue/grouped_10000/moving/poses/P002.png) | 1,553 | 15.53% | 1,584 | 15.84% |
-| P003<br><code>Dl4a_0003</code> | G4 | [<img src="catalogue/grouped_10000/moving/poses/P003.png" width="180" alt="P003">](catalogue/grouped_10000/moving/poses/P003.png) | 1,552 | 15.52% | 1,585 | 15.85% |
-| P004<br><code>Dl4a_0023</code> | G3 | [<img src="catalogue/grouped_10000/moving/poses/P004.png" width="180" alt="P004">](catalogue/grouped_10000/moving/poses/P004.png) | 826 | 8.26% | 1,606 | 16.06% |
-| P005<br><code>Dl4a_0012</code> | G0 | [<img src="catalogue/grouped_10000/moving/poses/P005.png" width="180" alt="P005">](catalogue/grouped_10000/moving/poses/P005.png) | 816 | 8.16% | 1,630 | 16.30% |
-| P006<br><code>Dl4a_0009</code> | G0 | [<img src="catalogue/grouped_10000/moving/poses/P006.png" width="180" alt="P006">](catalogue/grouped_10000/moving/poses/P006.png) | 814 | 8.14% | 1,630 | 16.30% |
-| P007<br><code>Dl4a_0020</code> | G3 | [<img src="catalogue/grouped_10000/moving/poses/P007.png" width="180" alt="P007">](catalogue/grouped_10000/moving/poses/P007.png) | 780 | 7.80% | 1,606 | 16.06% |
-| P008<br><code>Dl4a_0002</code> | G6 | [<img src="catalogue/grouped_10000/moving/poses/P008.png" width="180" alt="P008">](catalogue/grouped_10000/moving/poses/P008.png) | 46 | 0.46% | 46 | 0.46% |
-| P009<br><code>Dl4a_0013</code> | G7 | [<img src="catalogue/grouped_10000/moving/poses/P009.png" width="180" alt="P009">](catalogue/grouped_10000/moving/poses/P009.png) | 44 | 0.44% | 44 | 0.44% |
-| P010<br><code>Dl4a_0014</code> | G8 | [<img src="catalogue/grouped_10000/moving/poses/P010.png" width="180" alt="P010">](catalogue/grouped_10000/moving/poses/P010.png) | 44 | 0.44% | 44 | 0.44% |
-| P011<br><code>Dl4a_0015</code> | G9 | [<img src="catalogue/grouped_10000/moving/poses/P011.png" width="180" alt="P011">](catalogue/grouped_10000/moving/poses/P011.png) | 39 | 0.39% | 39 | 0.39% |
-| P012<br><code>Dl4a_0022</code> | G1 | [<img src="catalogue/grouped_10000/moving/poses/P012.png" width="180" alt="P012">](catalogue/grouped_10000/moving/poses/P012.png) | 37 | 0.37% | 1,611 | 16.11% |
-| P013<br><code>Dl4a_0005</code> | G4 | [<img src="catalogue/grouped_10000/moving/poses/P013.png" width="180" alt="P013">](catalogue/grouped_10000/moving/poses/P013.png) | 33 | 0.33% | 1,585 | 15.85% |
-| P014<br><code>Dl4a_0024</code> | G10 | [<img src="catalogue/grouped_10000/moving/poses/P014.png" width="180" alt="P014">](catalogue/grouped_10000/moving/poses/P014.png) | 33 | 0.33% | 33 | 0.33% |
-| P015<br><code>Dl4a_0001</code> | G11 | [<img src="catalogue/grouped_10000/moving/poses/P015.png" width="180" alt="P015">](catalogue/grouped_10000/moving/poses/P015.png) | 32 | 0.32% | 32 | 0.32% |
-| P016<br><code>Dl4a_0010</code> | G5 | [<img src="catalogue/grouped_10000/moving/poses/P016.png" width="180" alt="P016">](catalogue/grouped_10000/moving/poses/P016.png) | 31 | 0.31% | 1,584 | 15.84% |
-| P017<br><code>Dl4a_0004</code> | G2 | [<img src="catalogue/grouped_10000/moving/poses/P017.png" width="180" alt="P017">](catalogue/grouped_10000/moving/poses/P017.png) | 30 | 0.30% | 1,609 | 16.09% |
-| P018<br><code>Dl4a_0018</code> | G12 | [<img src="catalogue/grouped_10000/moving/poses/P018.png" width="180" alt="P018">](catalogue/grouped_10000/moving/poses/P018.png) | 27 | 0.27% | 27 | 0.27% |
-| P019<br><code>Dl4a_0016</code> | G13 | [<img src="catalogue/grouped_10000/moving/poses/P019.png" width="180" alt="P019">](catalogue/grouped_10000/moving/poses/P019.png) | 25 | 0.25% | 25 | 0.25% |
-| P020<br><code>Dl4a_0017</code> | G14 | [<img src="catalogue/grouped_10000/moving/poses/P020.png" width="180" alt="P020">](catalogue/grouped_10000/moving/poses/P020.png) | 24 | 0.24% | 24 | 0.24% |
-| P021<br><code>Dl4a_0019</code> | G15 | [<img src="catalogue/grouped_10000/moving/poses/P021.png" width="180" alt="P021">](catalogue/grouped_10000/moving/poses/P021.png) | 22 | 0.22% | 22 | 0.22% |
-| P022<br><code>Dl4a_0007</code> | G16 | [<img src="catalogue/grouped_10000/moving/poses/P022.png" width="180" alt="P022">](catalogue/grouped_10000/moving/poses/P022.png) | 20 | 0.20% | 20 | 0.20% |
-| P023<br><code>Dl4a_0008</code> | G17 | [<img src="catalogue/grouped_10000/moving/poses/P023.png" width="180" alt="P023">](catalogue/grouped_10000/moving/poses/P023.png) | 18 | 0.18% | 18 | 0.18% |
+## Settings and interpretation
 
-Outcomes from the archived run: settled 9,999, unsettled 1.
+Longitudinal contact impulses act throughout transport at **26.9775 mm/s equivalent free-body velocity change** (55% of 49.05 mm/s), with a 0.2 s mean interval. They act along chute +X at the native uniformly selected loaded belt/wall contacts. No normal or oblique hook is used. These are active uncalibrated external impulses.
 
-## Stationary belt
+Belt speed 100 ±3 mm/s; observation distance 500 mm; seed 42; four workers; release height 100 mm; belt/wall friction 0.10/0.05; damping ratio 0.19; elliptic friction cones. Additional stability assessments, drop grouping and the post-exit braking observation are disabled. The original 10,000-drop catalogues are preserved.
 
-9,999 of 10,000 trials settled. The catalogue contains 30 poses in 18 groups. This condition uses seated tipping-barrier grouping with a whole-group diameter limit.
+The symmetry descriptor is recorded in the native manifest. Saved settled quaternions are classified by the simulator’s symmetry-aware 5° complete-link recognition with first-observed anchors. Every source quaternion and trial membership is retained. Display IDs here are frequency-ranked individual observations, and may differ from the fixed reference IDs used in comparisons. The crosswalk preserves both namespaces. This postprocessing adds no drops.
 
-| Pose | Group | Preview | Pose drops | Pose incidence | Group drops | Group incidence |
-| --- | --- | --- | ---: | ---: | ---: | ---: |
-| P000<br><code>Dl4a_0024</code> | G0 | [<img src="catalogue/grouped_10000/stationary/poses/P000.png" width="180" alt="P000">](catalogue/grouped_10000/stationary/poses/P000.png) | 1,592 | 15.92% | 1,629 | 16.29% |
-| P001<br><code>Dl4a_0003</code> | G1 | [<img src="catalogue/grouped_10000/stationary/poses/P001.png" width="180" alt="P001">](catalogue/grouped_10000/stationary/poses/P001.png) | 1,586 | 15.86% | 1,620 | 16.20% |
-| P002<br><code>Dl4a_0006</code> | G4 | [<img src="catalogue/grouped_10000/stationary/poses/P002.png" width="180" alt="P002">](catalogue/grouped_10000/stationary/poses/P002.png) | 1,549 | 15.49% | 1,581 | 15.81% |
-| P003<br><code>Dl4a_0013</code> | G5 | [<img src="catalogue/grouped_10000/stationary/poses/P003.png" width="180" alt="P003">](catalogue/grouped_10000/stationary/poses/P003.png) | 1,513 | 15.13% | 1,544 | 15.44% |
-| P004<br><code>Dl4a_0009</code> | G2 | [<img src="catalogue/grouped_10000/stationary/poses/P004.png" width="180" alt="P004">](catalogue/grouped_10000/stationary/poses/P004.png) | 847 | 8.47% | 1,620 | 16.20% |
-| P005<br><code>Dl4a_0025</code> | G3 | [<img src="catalogue/grouped_10000/stationary/poses/P005.png" width="180" alt="P005">](catalogue/grouped_10000/stationary/poses/P005.png) | 811 | 8.11% | 1,598 | 15.98% |
-| P006<br><code>Dl4a_0027</code> | G3 | [<img src="catalogue/grouped_10000/stationary/poses/P006.png" width="180" alt="P006">](catalogue/grouped_10000/stationary/poses/P006.png) | 787 | 7.87% | 1,598 | 15.98% |
-| P007<br><code>Dl4a_0012</code> | G2 | [<img src="catalogue/grouped_10000/stationary/poses/P007.png" width="180" alt="P007">](catalogue/grouped_10000/stationary/poses/P007.png) | 773 | 7.73% | 1,620 | 16.20% |
-| P008<br><code>Dl4a_0014</code> | G6 | [<img src="catalogue/grouped_10000/stationary/poses/P008.png" width="180" alt="P008">](catalogue/grouped_10000/stationary/poses/P008.png) | 54 | 0.54% | 54 | 0.54% |
-| P009<br><code>Dl4a_0002</code> | G8 | [<img src="catalogue/grouped_10000/stationary/poses/P009.png" width="180" alt="P009">](catalogue/grouped_10000/stationary/poses/P009.png) | 50 | 0.50% | 50 | 0.50% |
-| P010<br><code>Dl4a_0017</code> | G7 | [<img src="catalogue/grouped_10000/stationary/poses/P010.png" width="180" alt="P010">](catalogue/grouped_10000/stationary/poses/P010.png) | 48 | 0.48% | 52 | 0.52% |
-| P011<br><code>Dl4a_0015</code> | G9 | [<img src="catalogue/grouped_10000/stationary/poses/P011.png" width="180" alt="P011">](catalogue/grouped_10000/stationary/poses/P011.png) | 44 | 0.44% | 44 | 0.44% |
-| P012<br><code>Dl4a_0026</code> | G0 | [<img src="catalogue/grouped_10000/stationary/poses/P012.png" width="180" alt="P012">](catalogue/grouped_10000/stationary/poses/P012.png) | 37 | 0.37% | 1,629 | 16.29% |
-| P013<br><code>Dl4a_0001</code> | G10 | [<img src="catalogue/grouped_10000/stationary/poses/P013.png" width="180" alt="P013">](catalogue/grouped_10000/stationary/poses/P013.png) | 34 | 0.34% | 36 | 0.36% |
-| P014<br><code>Dl4a_0005</code> | G1 | [<img src="catalogue/grouped_10000/stationary/poses/P014.png" width="180" alt="P014">](catalogue/grouped_10000/stationary/poses/P014.png) | 34 | 0.34% | 1,620 | 16.20% |
-| P015<br><code>Dl4a_0004</code> | G4 | [<img src="catalogue/grouped_10000/stationary/poses/P015.png" width="180" alt="P015">](catalogue/grouped_10000/stationary/poses/P015.png) | 32 | 0.32% | 1,581 | 15.81% |
-| P016<br><code>Dl4a_0010</code> | G5 | [<img src="catalogue/grouped_10000/stationary/poses/P016.png" width="180" alt="P016">](catalogue/grouped_10000/stationary/poses/P016.png) | 31 | 0.31% | 1,544 | 15.44% |
-| P017<br><code>Dl4a_0018</code> | G11 | [<img src="catalogue/grouped_10000/stationary/poses/P017.png" width="180" alt="P017">](catalogue/grouped_10000/stationary/poses/P017.png) | 31 | 0.31% | 31 | 0.31% |
-| P018<br><code>Dl4a_0023</code> | G12 | [<img src="catalogue/grouped_10000/stationary/poses/P018.png" width="180" alt="P018">](catalogue/grouped_10000/stationary/poses/P018.png) | 26 | 0.26% | 26 | 0.26% |
-| P019<br><code>Dl4a_0007</code> | G13 | [<img src="catalogue/grouped_10000/stationary/poses/P019.png" width="180" alt="P019">](catalogue/grouped_10000/stationary/poses/P019.png) | 25 | 0.25% | 25 | 0.25% |
-| P020<br><code>Dl4a_0016</code> | G14 | [<img src="catalogue/grouped_10000/stationary/poses/P020.png" width="180" alt="P020">](catalogue/grouped_10000/stationary/poses/P020.png) | 24 | 0.24% | 24 | 0.24% |
-| P021<br><code>Dl4a_0008</code> | G15 | [<img src="catalogue/grouped_10000/stationary/poses/P021.png" width="180" alt="P021">](catalogue/grouped_10000/stationary/poses/P021.png) | 23 | 0.23% | 23 | 0.23% |
-| P022<br><code>Dl4a_0028</code> | G17 | [<img src="catalogue/grouped_10000/stationary/poses/P022.png" width="180" alt="P022">](catalogue/grouped_10000/stationary/poses/P022.png) | 21 | 0.21% | 21 | 0.21% |
-| P023<br><code>Dl4a_0022</code> | G16 | [<img src="catalogue/grouped_10000/stationary/poses/P023.png" width="180" alt="P023">](catalogue/grouped_10000/stationary/poses/P023.png) | 20 | 0.20% | 21 | 0.21% |
-| P024<br><code>Dl4a_0011</code> | G7 | [<img src="catalogue/grouped_10000/stationary/poses/P024.png" width="180" alt="P024">](catalogue/grouped_10000/stationary/poses/P024.png) | 2 | 0.02% | 52 | 0.52% |
-| P025<br><code>Dl4a_0019</code> | G7 | [<img src="catalogue/grouped_10000/stationary/poses/P025.png" width="180" alt="P025">](catalogue/grouped_10000/stationary/poses/P025.png) | 1 | 0.01% | 52 | 0.52% |
-| P026<br><code>Dl4a_0020</code> | G7 | [<img src="catalogue/grouped_10000/stationary/poses/P026.png" width="180" alt="P026">](catalogue/grouped_10000/stationary/poses/P026.png) | 1 | 0.01% | 52 | 0.52% |
-| P027<br><code>Dl4a_0021</code> | G16 | [<img src="catalogue/grouped_10000/stationary/poses/P027.png" width="180" alt="P027">](catalogue/grouped_10000/stationary/poses/P027.png) | 1 | 0.01% | 21 | 0.21% |
-| P028<br><code>Dl4a_0029</code> | G10 | [<img src="catalogue/grouped_10000/stationary/poses/P028.png" width="180" alt="P028">](catalogue/grouped_10000/stationary/poses/P028.png) | 1 | 0.01% | 36 | 0.36% |
-| P029<br><code>Dl4a_0030</code> | G10 | [<img src="catalogue/grouped_10000/stationary/poses/P029.png" width="180" alt="P029">](catalogue/grouped_10000/stationary/poses/P029.png) | 1 | 0.01% | 36 | 0.36% |
+[Pose JSON](poses.json) · [Pose YAML](poses.yaml) · [Frequencies](frequencies.csv) · [Measured source poses](source_poses.json) · [Trial memberships](trial_pose_memberships.csv) · [Fixed-reference crosswalk](pose_reference_crosswalk.csv)
 
-Outcomes from the archived run: settled stationary 9,999, unsettled stationary 1.
+[Baseline comparison metadata](baseline/README.md) · [Frozen reference poses](reference_poses.json)
 
-## Data and source runs
+[Original raw trials, JSONL](raw/trials.jsonl.gz) · [Original raw trials, CSV](raw/trials.csv.gz) · [Motion traces](raw/motion_traces.jsonl.gz) · [Native configuration](native_config.json) · [Native manifest](native_manifest.json) · [Native summary](native_summary.json) · [Run signature](native_run_signature.json)
 
-- **Moving belt** · [Catalogue JSON](catalogue/grouped_10000/moving/catalogue.json) · [Grouping evidence](catalogue/grouped_10000/moving/grouping-evidence.json) · [Checksums](catalogue/grouped_10000/moving/files.sha256.json) · [Source run and validation](simulations/20261110_10000/100mm_s/README.md) · [Raw run archive](simulations/20261110_10000/100mm_s/simulation_results.tar.xz)
-- **Stationary belt** · [Catalogue JSON](catalogue/grouped_10000/stationary/catalogue.json) · [Grouping evidence](catalogue/grouped_10000/stationary/grouping-evidence.json) · [Checksums](catalogue/grouped_10000/stationary/files.sha256.json) · [Source run and validation](simulations/20261110_10000/static/README.md) · [Raw run archive](simulations/20261110_10000/static/simulation_results.tar.xz)
+## Provenance
+
+This publication contains simulator outputs only. Input models, prepared collision caches, software source and executable launchers are not bundled. The native configuration retains its original paths as run provenance and is not a standalone portable rerun configuration. The actual source STL checksum, mass, centre of mass and inertia remain in the native manifest; a model elsewhere in the repository must not be assumed identical without checking that checksum.
+
+[Simulator](https://github.com/match-BiBaZu/BiBaZu_PoseFindingDropSim) commit `58e4b5ee54b564be6450cc51d1443f7f0a409d56`. [File checksums](files.sha256.json).
