@@ -1,0 +1,14 @@
+{
+  "requested_trials": 10000,
+  "completed_trials": 10000,
+  "settled_trials": 9988,
+  "unsettled_trials": 12,
+  "status_counts": {
+    "settled": 9988,
+    "unsettled": 11,
+    "stalled": 1
+  },
+  "pose_classes": 13,
+  "geometric_groups": 13,
+  "ambiguous_settled_trials": 0
+}

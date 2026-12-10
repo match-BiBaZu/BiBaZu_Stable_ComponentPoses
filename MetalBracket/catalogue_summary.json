@@ -1,0 +1,27 @@
+{
+  "workpiece": "MetalBracket",
+  "validation_alias": "MetalBracket",
+  "trials": 10000,
+  "completed_trials": 10000,
+  "settled": 9989,
+  "settled_trials": 9989,
+  "status_counts": {
+    "settled": 9989,
+    "unsettled": 11
+  },
+  "poses": 12,
+  "groups": 12,
+  "source_orientation_classes": 12,
+  "classification": "observed-seated-geodesic-basins-v1",
+  "belt_mode": "running",
+  "belt_speed_mm_s": 100.0,
+  "belt_speed_variation_mm_s": 3.0,
+  "source_stl_sha256": "191db349c665bfc13793aa90a5ba017a601b58752d0f488e2501a911072ab061",
+  "native_trial_sha256": "7147f2984e104c13364e3148cf7a4a4c8b773a6c922e51446a93a785dac1534f",
+  "ambiguous_settled_trials": 0,
+  "provenance": {
+    "simulator_commit": "b71a97298109d958b9468448b55b59bba899a907",
+    "settings_reference": "f748937da3b7c486696a9ef98198bc107e48c62c",
+    "settings_path": "IndustrialComponents/MetalBracket/native_config.json"
+  }
+}

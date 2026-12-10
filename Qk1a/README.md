@@ -2,39 +2,37 @@
 
 [Workpiece index](../README.md#workpieces)
 
-The two catalogues derive from the saved 10,000-drop runs. Moving outcomes are measured at the virtual exit. Stationary outcomes are measured after 10 s with the belt stopped from release.
+The current moving-belt catalogue uses **10,000 drops** with 55% longitudinal impulses throughout transport. Moving outcomes are measured at the virtual exit while the belt runs. The stationary catalogue retains its original **10,000-drop** run with a 10 s stopped-from-release observation.
 
-Each condition has its own pose ranks (`P000` first) and group IDs (`G0` first), ordered by descending incidence. The source pose ID appears below its rank and the thumbnail links to the full preview. Incidence uses all trials in the condition. The group totals repeat on each member pose row.
+Each condition has its own pose ranks (`P000` first) and group IDs (`G0` first), ordered by descending incidence. Every observed source pose remains visible, with its original quaternion and trial membership. Incidence uses all trials in the condition; group totals repeat on each member row.
 
 ## Moving belt
 
-9,953 of 10,000 trials settled. The catalogue contains 21 poses in 8 groups. This condition uses seated tipping-barrier grouping with a whole-group diameter limit.
+6,394 of 10,000 trials settled. The catalogue contains 17 poses in 7 groups.
 
 | Pose | Group | Preview | Pose drops | Pose incidence | Group drops | Group incidence |
 | --- | --- | --- | ---: | ---: | ---: | ---: |
-| P000<br><code>Qk1a_0010</code> | G0 | [<img src="catalogue/grouped_10000/moving/poses/P000.png" width="180" alt="P000">](catalogue/grouped_10000/moving/poses/P000.png) | 2,844 | 28.44% | 2,844 | 28.44% |
-| P001<br><code>Qk1a_0011</code> | G1 | [<img src="catalogue/grouped_10000/moving/poses/P001.png" width="180" alt="P001">](catalogue/grouped_10000/moving/poses/P001.png) | 2,823 | 28.23% | 2,823 | 28.23% |
-| P002<br><code>Qk1a_0013</code> | G4 | [<img src="catalogue/grouped_10000/moving/poses/P002.png" width="180" alt="P002">](catalogue/grouped_10000/moving/poses/P002.png) | 671 | 6.71% | 1,060 | 10.60% |
-| P003<br><code>Qk1a_0001</code> | G2 | [<img src="catalogue/grouped_10000/moving/poses/P003.png" width="180" alt="P003">](catalogue/grouped_10000/moving/poses/P003.png) | 611 | 6.11% | 1,161 | 11.61% |
-| P004<br><code>Qk1a_0007</code> | G5 | [<img src="catalogue/grouped_10000/moving/poses/P004.png" width="180" alt="P004">](catalogue/grouped_10000/moving/poses/P004.png) | 598 | 5.98% | 968 | 9.68% |
-| P005<br><code>Qk1a_0019</code> | G3 | [<img src="catalogue/grouped_10000/moving/poses/P005.png" width="180" alt="P005">](catalogue/grouped_10000/moving/poses/P005.png) | 560 | 5.60% | 1,077 | 10.77% |
-| P006<br><code>Qk1a_0020</code> | G3 | [<img src="catalogue/grouped_10000/moving/poses/P006.png" width="180" alt="P006">](catalogue/grouped_10000/moving/poses/P006.png) | 281 | 2.81% | 1,077 | 10.77% |
-| P007<br><code>Qk1a_0008</code> | G5 | [<img src="catalogue/grouped_10000/moving/poses/P007.png" width="180" alt="P007">](catalogue/grouped_10000/moving/poses/P007.png) | 274 | 2.74% | 968 | 9.68% |
-| P008<br><code>Qk1a_0004</code> | G2 | [<img src="catalogue/grouped_10000/moving/poses/P008.png" width="180" alt="P008">](catalogue/grouped_10000/moving/poses/P008.png) | 258 | 2.58% | 1,161 | 11.61% |
-| P009<br><code>Qk1a_0016</code> | G4 | [<img src="catalogue/grouped_10000/moving/poses/P009.png" width="180" alt="P009">](catalogue/grouped_10000/moving/poses/P009.png) | 200 | 2.00% | 1,060 | 10.60% |
-| P010<br><code>Qk1a_0002</code> | G2 | [<img src="catalogue/grouped_10000/moving/poses/P010.png" width="180" alt="P010">](catalogue/grouped_10000/moving/poses/P010.png) | 159 | 1.59% | 1,161 | 11.61% |
-| P011<br><code>Qk1a_0005</code> | G2 | [<img src="catalogue/grouped_10000/moving/poses/P011.png" width="180" alt="P011">](catalogue/grouped_10000/moving/poses/P011.png) | 132 | 1.32% | 1,161 | 11.61% |
-| P012<br><code>Qk1a_0018</code> | G3 | [<img src="catalogue/grouped_10000/moving/poses/P012.png" width="180" alt="P012">](catalogue/grouped_10000/moving/poses/P012.png) | 128 | 1.28% | 1,077 | 10.77% |
-| P013<br><code>Qk1a_0021</code> | G3 | [<img src="catalogue/grouped_10000/moving/poses/P013.png" width="180" alt="P013">](catalogue/grouped_10000/moving/poses/P013.png) | 108 | 1.08% | 1,077 | 10.77% |
-| P014<br><code>Qk1a_0015</code> | G4 | [<img src="catalogue/grouped_10000/moving/poses/P014.png" width="180" alt="P014">](catalogue/grouped_10000/moving/poses/P014.png) | 101 | 1.01% | 1,060 | 10.60% |
-| P015<br><code>Qk1a_0009</code> | G5 | [<img src="catalogue/grouped_10000/moving/poses/P015.png" width="180" alt="P015">](catalogue/grouped_10000/moving/poses/P015.png) | 96 | 0.96% | 968 | 9.68% |
-| P016<br><code>Qk1a_0017</code> | G4 | [<img src="catalogue/grouped_10000/moving/poses/P016.png" width="180" alt="P016">](catalogue/grouped_10000/moving/poses/P016.png) | 84 | 0.84% | 1,060 | 10.60% |
-| P017<br><code>Qk1a_0006</code> | G6 | [<img src="catalogue/grouped_10000/moving/poses/P017.png" width="180" alt="P017">](catalogue/grouped_10000/moving/poses/P017.png) | 14 | 0.14% | 14 | 0.14% |
-| P018<br><code>Qk1a_0012</code> | G7 | [<img src="catalogue/grouped_10000/moving/poses/P018.png" width="180" alt="P018">](catalogue/grouped_10000/moving/poses/P018.png) | 6 | 0.06% | 6 | 0.06% |
-| P019<br><code>Qk1a_0014</code> | G4 | [<img src="catalogue/grouped_10000/moving/poses/P019.png" width="180" alt="P019">](catalogue/grouped_10000/moving/poses/P019.png) | 4 | 0.04% | 1,060 | 10.60% |
-| P020<br><code>Qk1a_0003</code> | G2 | [<img src="catalogue/grouped_10000/moving/poses/P020.png" width="180" alt="P020">](catalogue/grouped_10000/moving/poses/P020.png) | 1 | 0.01% | 1,161 | 11.61% |
+| P000<br><code>Qk1a_0007</code> | G0 | [<img src="catalogue/impulse_10000/moving/images/P000_Qk1a_0007.png" width="180" alt="P000">](catalogue/impulse_10000/moving/images/P000_Qk1a_0007.png) | 2,134 | 21.34% | 2,134 | 21.34% |
+| P001<br><code>Qk1a_0006</code> | G1 | [<img src="catalogue/impulse_10000/moving/images/P001_Qk1a_0006.png" width="180" alt="P001">](catalogue/impulse_10000/moving/images/P001_Qk1a_0006.png) | 2,085 | 20.85% | 2,085 | 20.85% |
+| P002<br><code>Qk1a_0001</code> | G2 | [<img src="catalogue/impulse_10000/moving/images/P002_Qk1a_0001.png" width="180" alt="P002">](catalogue/impulse_10000/moving/images/P002_Qk1a_0001.png) | 450 | 4.50% | 715 | 7.15% |
+| P003<br><code>Qk1a_0010</code> | G3 | [<img src="catalogue/impulse_10000/moving/images/P003_Qk1a_0010.png" width="180" alt="P003">](catalogue/impulse_10000/moving/images/P003_Qk1a_0010.png) | 363 | 3.63% | 619 | 6.19% |
+| P004<br><code>Qk1a_0014</code> | G4 | [<img src="catalogue/impulse_10000/moving/images/P004_Qk1a_0014.png" width="180" alt="P004">](catalogue/impulse_10000/moving/images/P004_Qk1a_0014.png) | 251 | 2.51% | 461 | 4.61% |
+| P005<br><code>Qk1a_0011</code> | G3 | [<img src="catalogue/impulse_10000/moving/images/P005_Qk1a_0011.png" width="180" alt="P005">](catalogue/impulse_10000/moving/images/P005_Qk1a_0011.png) | 206 | 2.06% | 619 | 6.19% |
+| P006<br><code>Qk1a_0002</code> | G2 | [<img src="catalogue/impulse_10000/moving/images/P006_Qk1a_0002.png" width="180" alt="P006">](catalogue/impulse_10000/moving/images/P006_Qk1a_0002.png) | 176 | 1.76% | 715 | 7.15% |
+| P007<br><code>Qk1a_0008</code> | G5 | [<img src="catalogue/impulse_10000/moving/images/P007_Qk1a_0008.png" width="180" alt="P007">](catalogue/impulse_10000/moving/images/P007_Qk1a_0008.png) | 172 | 1.72% | 377 | 3.77% |
+| P008<br><code>Qk1a_0005</code> | G4 | [<img src="catalogue/impulse_10000/moving/images/P008_Qk1a_0005.png" width="180" alt="P008">](catalogue/impulse_10000/moving/images/P008_Qk1a_0005.png) | 170 | 1.70% | 461 | 4.61% |
+| P009<br><code>Qk1a_0009</code> | G5 | [<img src="catalogue/impulse_10000/moving/images/P009_Qk1a_0009.png" width="180" alt="P009">](catalogue/impulse_10000/moving/images/P009_Qk1a_0009.png) | 92 | 0.92% | 377 | 3.77% |
+| P010<br><code>Qk1a_0003</code> | G2 | [<img src="catalogue/impulse_10000/moving/images/P010_Qk1a_0003.png" width="180" alt="P010">](catalogue/impulse_10000/moving/images/P010_Qk1a_0003.png) | 88 | 0.88% | 715 | 7.15% |
+| P011<br><code>Qk1a_0015</code> | G5 | [<img src="catalogue/impulse_10000/moving/images/P011_Qk1a_0015.png" width="180" alt="P011">](catalogue/impulse_10000/moving/images/P011_Qk1a_0015.png) | 65 | 0.65% | 377 | 3.77% |
+| P012<br><code>Qk1a_0017</code> | G3 | [<img src="catalogue/impulse_10000/moving/images/P012_Qk1a_0017.png" width="180" alt="P012">](catalogue/impulse_10000/moving/images/P012_Qk1a_0017.png) | 50 | 0.50% | 619 | 6.19% |
+| P013<br><code>Qk1a_0016</code> | G5 | [<img src="catalogue/impulse_10000/moving/images/P013_Qk1a_0016.png" width="180" alt="P013">](catalogue/impulse_10000/moving/images/P013_Qk1a_0016.png) | 48 | 0.48% | 377 | 3.77% |
+| P014<br><code>Qk1a_0004</code> | G4 | [<img src="catalogue/impulse_10000/moving/images/P014_Qk1a_0004.png" width="180" alt="P014">](catalogue/impulse_10000/moving/images/P014_Qk1a_0004.png) | 40 | 0.40% | 461 | 4.61% |
+| P015<br><code>Qk1a_0013</code> | G6 | [<img src="catalogue/impulse_10000/moving/images/P015_Qk1a_0013.png" width="180" alt="P015">](catalogue/impulse_10000/moving/images/P015_Qk1a_0013.png) | 3 | 0.03% | 3 | 0.03% |
+| P016<br><code>Qk1a_0012</code> | G2 | [<img src="catalogue/impulse_10000/moving/images/P016_Qk1a_0012.png" width="180" alt="P016">](catalogue/impulse_10000/moving/images/P016_Qk1a_0012.png) | 1 | 0.01% | 715 | 7.15% |
 
-Outcomes from the archived run: settled 9,953, unsettled 47.
+[Active moving catalogue](catalogue/impulse_10000/moving/README.md) · [Verified 10,000-drop run](simulations/20261209_impulse_10000/100mm_s/README.md) · [Previous 100-drop run](../ImpulseTest/Qk1a/README.md)
+
+[Previous 10,000-drop moving catalogue](catalogue/grouped_10000/moving/catalogue.json) · [Previous moving pose page](https://github.com/match-BiBaZu/BiBaZu_Stable_ComponentPoses/blob/b045887db591ff969b182d4a4ab1e9e14f11ab30/Qk1a/README.md#moving-belt) · [Original moving source run](simulations/20261107_10000/100mm_s/README.md)
 
 ## Stationary belt
 
@@ -122,6 +120,7 @@ Outcomes from the archived run: settled stationary 9,899, unsettled stationary 1
 
 ## Data and source runs
 
-- **Moving belt** · [Catalogue JSON](catalogue/grouped_10000/moving/catalogue.json) · [Grouping evidence](catalogue/grouped_10000/moving/grouping-evidence.json) · [Checksums](catalogue/grouped_10000/moving/files.sha256.json) · [Source run and validation](simulations/20261107_10000/100mm_s/README.md) · [Raw run archive](simulations/20261107_10000/100mm_s/simulation_results.tar.xz)
-- **Stationary belt** · [Catalogue JSON](catalogue/grouped_10000/stationary/catalogue.json) · [Grouping evidence](catalogue/grouped_10000/stationary/grouping-evidence.json) · [Checksums](catalogue/grouped_10000/stationary/files.sha256.json) · [Source run and validation](simulations/20261107_10000/static/README.md) · [Raw run archive](simulations/20261107_10000/static/simulation_results.tar.xz)
-- [Group labels aligned to physical references in the paper](https://github.com/match-BiBaZu/BiBaZu_Stable_ComponentPoses/blob/0cc7a4a95c9fd472c379700ffded127e32022233/Qk1a/README.md#geometric-pose-groups-from-the-10000-drop-paper-runs)
+- **Current moving belt (100 drops)** · [Catalogue JSON](catalogue/impulse_100/moving/catalogue.json) · [Grouping evidence](catalogue/impulse_100/moving/grouping-evidence.json) · [Checksums](catalogue/impulse_100/moving/files.sha256.json) · [Source results](../ImpulseTest/Qk1a/README.md) · [Raw trials](../ImpulseTest/Qk1a/raw/trials.jsonl.gz)
+- **Stationary belt (10,000 drops, unchanged)** · [Catalogue JSON](catalogue/grouped_10000/stationary/catalogue.json) · [Grouping evidence](catalogue/grouped_10000/stationary/grouping-evidence.json) · [Checksums](catalogue/grouped_10000/stationary/files.sha256.json) · [Source run](simulations/20261107_10000/static/README.md) · [Raw run archive](simulations/20261107_10000/static/simulation_results.tar.xz)
+- **Archived moving belt (10,000 drops)** · [Catalogue JSON](catalogue/grouped_10000/moving/catalogue.json) · [Grouping evidence](catalogue/grouped_10000/moving/grouping-evidence.json) · [Checksums](catalogue/grouped_10000/moving/files.sha256.json) · [Source run](simulations/20261107_10000/100mm_s/README.md) · [Raw run archive](simulations/20261107_10000/100mm_s/simulation_results.tar.xz)
+- [Original physical-reference group annotations](https://github.com/match-BiBaZu/BiBaZu_Stable_ComponentPoses/blob/0cc7a4a95c9fd472c379700ffded127e32022233/Qk1a/README.md#geometric-pose-groups-from-the-10000-drop-paper-runs)

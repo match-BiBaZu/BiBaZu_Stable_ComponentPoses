@@ -1,0 +1,235 @@
+{
+  "workpiece": "Qk1a",
+  "condition": "moving",
+  "grouping": "Existing local plotter simulator groups, held fixed",
+  "interpretation": "Group rank is descending summed settled-member incidence; equal counts tie. Physical-label/rare-category annotations do not define these groups.",
+  "denominator": "All 100 drops, not only settled trials",
+  "baseline_counts": {
+    "0": 25,
+    "1": 29,
+    "2": 14,
+    "3": 12,
+    "4": 8,
+    "5": 11,
+    "6": 0,
+    "7": 0
+  },
+  "baseline_order_over_1_percent": "Group 1 > Group 0 > Group 2 > Group 3 > Group 5 > Group 4",
+  "published_10000_counts": {
+    "0": 2844,
+    "1": 2823,
+    "2": 1161,
+    "3": 1077,
+    "4": 1060,
+    "5": 968,
+    "6": 14,
+    "7": 6
+  },
+  "published_10000_order_over_1_percent": "Group 0 > Group 1 > Group 2 > Group 3 > Group 4 > Group 5",
+  "group_members": [
+    {
+      "group_id": 0,
+      "original_group_id": "group_003",
+      "pose_labels": [
+        "P000"
+      ]
+    },
+    {
+      "group_id": 1,
+      "original_group_id": "group_004",
+      "pose_labels": [
+        "P001"
+      ]
+    },
+    {
+      "group_id": 2,
+      "original_group_id": "group_000",
+      "pose_labels": [
+        "P003",
+        "P010",
+        "P020",
+        "P008",
+        "P011"
+      ]
+    },
+    {
+      "group_id": 3,
+      "original_group_id": "group_007",
+      "pose_labels": [
+        "P012",
+        "P005",
+        "P006",
+        "P013"
+      ]
+    },
+    {
+      "group_id": 4,
+      "original_group_id": "group_006",
+      "pose_labels": [
+        "P002",
+        "P019",
+        "P014",
+        "P009",
+        "P016"
+      ]
+    },
+    {
+      "group_id": 5,
+      "original_group_id": "group_002",
+      "pose_labels": [
+        "P004",
+        "P007",
+        "P015"
+      ]
+    },
+    {
+      "group_id": 6,
+      "original_group_id": "group_001",
+      "pose_labels": [
+        "P017"
+      ]
+    },
+    {
+      "group_id": 7,
+      "original_group_id": "group_005",
+      "pose_labels": [
+        "P018"
+      ]
+    }
+  ],
+  "cases": {
+    "a000_s055": {
+      "counts": {
+        "0": 17,
+        "1": 26,
+        "2": 8,
+        "3": 8,
+        "4": 4,
+        "5": 2,
+        "6": 0,
+        "7": 0
+      },
+      "settled": 65,
+      "unsettled": 35,
+      "order_over_1_percent": "Group 1 > Group 0 > Group 2 = Group 3 > Group 4 > Group 5",
+      "strict_reversals": [
+        [
+          4,
+          5
+        ]
+      ],
+      "tie_changes": [
+        [
+          2,
+          3
+        ]
+      ],
+      "raw_sha256": "034601f6c3141feed81b22d062fa1cd51f5bc5e099d9a3961ea7f482f61535fe"
+    },
+    "a015_s055": {
+      "counts": {
+        "0": 14,
+        "1": 22,
+        "2": 7,
+        "3": 8,
+        "4": 3,
+        "5": 5,
+        "6": 0,
+        "7": 0
+      },
+      "settled": 59,
+      "unsettled": 41,
+      "order_over_1_percent": "Group 1 > Group 0 > Group 3 > Group 2 > Group 5 > Group 4",
+      "strict_reversals": [
+        [
+          2,
+          3
+        ]
+      ],
+      "tie_changes": [],
+      "raw_sha256": "3608f124288f7d4246a936de5c20dda08fdf75f8c6c4171453caac85acab5d22"
+    },
+    "a030_s055": {
+      "counts": {
+        "0": 15,
+        "1": 25,
+        "2": 7,
+        "3": 7,
+        "4": 3,
+        "5": 7,
+        "6": 0,
+        "7": 0
+      },
+      "settled": 64,
+      "unsettled": 36,
+      "order_over_1_percent": "Group 1 > Group 0 > Group 2 = Group 3 = Group 5 > Group 4",
+      "strict_reversals": [],
+      "tie_changes": [
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "raw_sha256": "395fd873f1333af10377fe29cf91b395fa2c42c669d77aa4979d0acb00e47146"
+    },
+    "a000_s060": {
+      "counts": {
+        "0": 12,
+        "1": 24,
+        "2": 6,
+        "3": 5,
+        "4": 1,
+        "5": 3,
+        "6": 0,
+        "7": 0
+      },
+      "settled": 51,
+      "unsettled": 49,
+      "order_over_1_percent": "Group 1 > Group 0 > Group 2 > Group 3 > Group 5",
+      "strict_reversals": [],
+      "tie_changes": [],
+      "raw_sha256": "25e6e3b5401c74cc1677ea53ce196c748ce0927709d035117ea734d74362277e"
+    },
+    "a045_s057p5": {
+      "counts": {
+        "0": 13,
+        "1": 24,
+        "2": 8,
+        "3": 8,
+        "4": 3,
+        "5": 7,
+        "6": 0,
+        "7": 0
+      },
+      "settled": 63,
+      "unsettled": 37,
+      "order_over_1_percent": "Group 1 > Group 0 > Group 2 = Group 3 > Group 5 > Group 4",
+      "strict_reversals": [],
+      "tie_changes": [
+        [
+          2,
+          3
+        ]
+      ],
+      "raw_sha256": "2d65bd99bf7385d0b78b09470f5ae08e130c4d61df6a97076ba620612579fa95"
+    }
+  },
+  "source_sha256": {
+    "C:\\Users\\Shieff\\.codex\\worktrees\\impulse-test\\BiBaZu_Stable_ComponentPoses\\Qk1a\\catalogue\\grouped_10000\\moving\\catalogue.json": "c94f6c37a0212c26f49c1e0cdae02645a334320e65ec8204073efba0da223bb2",
+    "C:\\Users\\Shieff\\Documents\\DropSim\\plotter\\github_10000_grouped\\Qk1a\\running\\grouping.json": "0c06c690826ddf460adf205a3ed54e003f2fb8316303555eb3e0d29fdfa3182e",
+    "C:\\Users\\Shieff\\Documents\\DropSim\\plotter\\github_10000_grouped\\Qk1a\\running\\source_poses.json": "e4760409da17a91d56beb467efa65887f22f6281012f37d6ca1b34c4dbf9cf49",
+    "C:\\Users\\Shieff\\Documents\\Codex\\2026-11-06\\cou\\outputs\\impulse-test-39-20261208\\references\\Qk1a\\baseline\\trials.jsonl": "a91480e4d6b4e2b516f59fef54b972c4497a9bbdc0b6d7d416ad446349778678",
+    "C:\\Users\\Shieff\\Documents\\Codex\\2026-11-06\\cou\\work\\report_qk_group_ranking_20261208.py": "c8a6f3918735cc1facafc676ed6d0954747e90f05c164d1e5974b5ffae7a2773"
+  },
+  "direct_quaternion_verification": "All 21 exact source anchors and trial lists agree; all baseline/candidate settled trials independently match with recorded symmetry, 5 degree tolerance and 1 degree ambiguity margin.",
+  "new_drop_trials": 0,
+  "new_grouping_trials": 0
+}

@@ -1,0 +1,19 @@
+{
+  "workpiece": "MetalBracket",
+  "trials": 10000,
+  "status_counts": {
+    "settled": 9989,
+    "unsettled": 11
+  },
+  "settled": 9989,
+  "published_first_100_comparison": {
+    "cohort_trials": 100,
+    "matching_status": 100,
+    "matching_final_orientation": 100
+  },
+  "settings_reference": "f748937da3b7c486696a9ef98198bc107e48c62c",
+  "simulator_revision": "b71a97298109d958b9468448b55b59bba899a907",
+  "simulation_seconds": 3807.31,
+  "archive_sha256": "bf9fe942acb89a80faac844a2bc1733717eef02540a4e353c0ed26b82fc291f7",
+  "archive_bytes": 23312968
+}

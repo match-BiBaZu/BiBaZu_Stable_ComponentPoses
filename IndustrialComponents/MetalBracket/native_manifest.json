@@ -20,7 +20,7 @@
     "rest_criterion": "existing 0.5 s contact/orientation window with full XYZ position range <= 1 mm and filtered speed <= 1 mm/s",
     "trigger": "after transport measurement at the virtual exit; drop trials only"
   },
-  "catalog_mesh_path": "C:\\Users\\Shieff\\Documents\\Codex\\2026-11-06\\cou\\outputs\\industrial-components-20261207\\inputs\\MetalBracket.stl",
+  "catalog_mesh_path": "C:\\Users\\Administrator\\Documents\\Dashas_ws\\.task_artifacts\\impulse_10000_20261209\\industrial-simulator\\src\\dashas_drop_sim\\assets\\catalog\\MetalBracket.stl",
   "catalog_symmetry": "C2",
   "catalogue_cache_hit": false,
   "center_mass_source_mm": [
@@ -67,7 +67,7 @@
     "time_constant_s": 0.005,
     "torsional_friction_mm": 5.0
   },
-  "created_utc": "2026-12-07T10:31:45.252566+00:00",
+  "created_utc": "2026-12-10T05:31:36.287526+00:00",
   "effective_belt_speed_mm_s": 100.0,
   "friction_cone": "elliptic",
   "group_ordering": null,
@@ -113,7 +113,7 @@
       ],
       [
         0.0,
-        -3.7324576036396654e-17,
+        0.0,
         1.0,
         6.123233995736766e-17
       ]
@@ -142,7 +142,7 @@
     "scipy": "1.18.1",
     "trimesh": "5.1.0"
   },
-  "software_commit": "e890ae90998c17bac7e3a67b6dfaf2deea8047b9",
+  "software_commit": "b71a97298109d958b9468448b55b59bba899a907",
   "surface_roughness": {
     "active_window": {
       "clock": "elapsed observation time; includes release for drops, starts after reseating for stability trials",

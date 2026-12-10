@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "workpiece": "Df2i",
+  "phase": "moving",
+  "catalog_path": "C:\\Users\\Shieff\\Documents\\Codex\\2026-11-06\\cou\\outputs\\impulse-test-39-confirmation-20261208\\references\\Df2i\\poses.json",
+  "catalog_sha256": "7734ce9676681f805dedbf425772b5f5850d87e80fb61ad3e0ed0840cdcbcf01",
+  "mesh_path": "C:\\Users\\Shieff\\Documents\\DropSim\\src\\dashas_drop_sim\\assets\\catalog\\Df2i.STL",
+  "mesh_sha256": "3aa35f1bb2b117bf8205d9c424b9058933d67212a3bbd8bd73249bc82122142d",
+  "recognition": {
+    "ambiguity_margin_deg": 1.0,
+    "continuous_axis_part": null,
+    "quaternion_order": "xyzw",
+    "rotation": "part_to_chute",
+    "symmetry_available": true,
+    "symmetry_composition": "q_part_to_chute * q_symmetry_part",
+    "symmetry_quaternions_xyzw": [
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        5.208745611076045e-07,
+        0.9999999999998643,
+        -7.405794346301559e-17,
+        -1.6081226496766366e-16
+      ]
+    ],
+    "symmetry_symbol": "C2",
+    "tolerance_deg": 5.0
+  },
+  "pose_display_ids": {
+    "Df2i_0004": 0,
+    "Df2i_0005": 1,
+    "Df2i_0002": 2,
+    "Df2i_0001": 3,
+    "Df2i_0008": 4,
+    "Df2i_0007": 5,
+    "Df2i_0003": 6,
+    "Df2i_0006": 7,
+    "Df2i_0011": 8,
+    "Df2i_0009": 9,
+    "Df2i_0010": 10
+  },
+  "reference_kind": "published_10000_moving_catalogue_anchors",
+  "source_path": "C:\\Users\\Shieff\\.codex\\worktrees\\impulse-test\\BiBaZu_Stable_ComponentPoses\\Df2i\\catalogue\\grouped_10000\\moving\\catalogue.json",
+  "source_hashes": {
+    "published_catalogue": "9b586674c9d8a5df6fcf54565dd35cce82f4c62d121f5b8015ceb9600e86342f"
+  },
+  "published_repository": "match-BiBaZu/BiBaZu_Stable_ComponentPoses",
+  "published_revision": "b045887db591ff969b182d4a4ab1e9e14f11ab30",
+  "baseline": {
+    "kind": "historical_10000_drop_descriptive_baseline",
+    "sample_size": 10000,
+    "paired": false,
+    "folder": "C:\\Users\\Shieff\\Documents\\Codex\\2026-11-06\\cou\\outputs\\impulse-test-39-confirmation-20261208\\references\\Df2i\\baseline",
+    "source_path": "C:\\Users\\Shieff\\.codex\\worktrees\\impulse-test\\BiBaZu_Stable_ComponentPoses\\Df2i\\simulations\\20261110_10000\\100mm_s",
+    "files_sha256": {
+      "config.json": "b7cb18c75febee469cebd169d1fc977b5e6fe05ff26800eaad085e8717d42bf7",
+      "manifest.json": "a4191ad061f1561a53019259263177d93634540bf04f6d02090239de27b7d626",
+      "summary.json": "dc011c235a7b350ffc11831668a32491a5125e3abf84cf9ce9f586f5a35e1251",
+      "files.sha256.json": "0ce4ea706b243927cfce8e14e831672ab582fc5b0faac1aaeef3eb03db5c51ba"
+    },
+    "config_path": "C:\\Users\\Shieff\\Documents\\Codex\\2026-11-06\\cou\\outputs\\impulse-test-39-confirmation-20261208\\references\\Df2i\\baseline\\config.json",
+    "manifest_path": "C:\\Users\\Shieff\\Documents\\Codex\\2026-11-06\\cou\\outputs\\impulse-test-39-confirmation-20261208\\references\\Df2i\\baseline\\manifest.json",
+    "summary_path": "C:\\Users\\Shieff\\Documents\\Codex\\2026-11-06\\cou\\outputs\\impulse-test-39-confirmation-20261208\\references\\Df2i\\baseline\\summary.json",
+    "trials_path": null,
+    "settled_trials": 9999,
+    "status_counts": {
+      "settled": 9999,
+      "unsettled": 1
+    },
+    "recorded_physical_settings_match": true,
+    "physical_setting_differences": {},
+    "separate_post_exit_observation": true,
+    "raw_simulator_revision": "72b1ba08aa9b317804cd60e1e2ae6e636910f3fd",
+    "comparison_note": "Historical 10,000-drop moving baseline is descriptive, not paired to the new 100 drops. Recorded physical parameters are checked; software revision differs and exact physics parity is not claimed. Post-exit braking, when enabled, is a separate observation."
+  },
+  "note": "Published moving pose ranks and saved quaternions are frozen; these are reference annotations, not the new run grouping or ranking."
+}

@@ -1,0 +1,18 @@
+{
+  "workpiece": "Dk4i",
+  "trials": 10000,
+  "status_counts": {
+    "settled": 9965,
+    "unsettled": 35
+  },
+  "settled": 9965,
+  "published_first_100_comparison": {
+    "cohort_trials": 100,
+    "matching_status": 100,
+    "matching_final_orientation": 100,
+    "matching_catalogue_pose": 100
+  },
+  "simulation_seconds": 2061.64,
+  "archive_sha256": "4562c69b05fbf799c7a7148df7e08b8c644575fc4c24ba2bad60a62fe3c94f21",
+  "archive_bytes": 112230108
+}

@@ -1,0 +1,19 @@
+{
+  "workpiece": "Connector",
+  "trials": 10000,
+  "status_counts": {
+    "settled": 8900,
+    "unsettled": 1100
+  },
+  "settled": 8900,
+  "published_first_100_comparison": {
+    "cohort_trials": 100,
+    "matching_status": 100,
+    "matching_final_orientation": 100
+  },
+  "settings_reference": "f748937da3b7c486696a9ef98198bc107e48c62c",
+  "simulator_revision": "b71a97298109d958b9468448b55b59bba899a907",
+  "simulation_seconds": 2428.88,
+  "archive_sha256": "e7c7a95b645cc96aa9a58c5f2c7538240aafad46c65f42ce5026e858fda8a29e",
+  "archive_bytes": 23793784
+}

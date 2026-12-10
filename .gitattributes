@@ -6,5 +6,19 @@ Kf1i/** -text
 */catalogue/grouped_10000/**/grouping-evidence.json -diff
 */catalogue/grouped_10000/**/catalogue.json -diff
 
-# Preserve exact industrial model, documentation and raw-result checksum bytes.
+# Keep exact ImpulseTest output and checksum bytes.
+ImpulseTest/** -text
+
+# Preserve current 100-drop catalogues and versioned Df1a model bytes.
+*/catalogue/impulse_100/** -text
+Df1a/Df1a.stl -text
+models/benchmark_10000/** -text
+main_catalogue_index.json -text
+comparisons/impulse_100_20261208/** -text
+
+*/catalogue/impulse_10000/** -text
+
 IndustrialComponents/** -text
+Connector/** -text
+MetalBracket/** -text
+WagoConnector/** -text

@@ -1,0 +1,27 @@
+{
+  "kind": "paired_100_drop_original_baseline",
+  "sample_size": 100,
+  "paired": true,
+  "folder": "C:\\Users\\Shieff\\Documents\\Codex\\2026-11-06\\cou\\outputs\\impulse-test-39-confirmation-20261208\\references\\Qf1i\\baseline",
+  "source_path": "C:\\Users\\Shieff\\Documents\\Codex\\2026-11-06\\cou\\outputs\\disturbance-tuning-20261207\\runs\\Qf1i\\baseline_1s",
+  "files_sha256": {
+    "trials.jsonl": "40a3be3c869006e4bb24329de87d109f5f0090da6bdaf3f6a1142a85b8693a5c",
+    "trials.csv": "235117200c91f0697d2680ce6b142b2ef2d7ce709c941326f9caaf2cbca1d5c1",
+    "config.json": "78a0110e6a49b3ae55c040d7d3474dc0c3d76869130d692cf59ed422f2cfad66",
+    "manifest.json": "cb83baa7eec9d44c1ec73f574c91c9f4a7da60494edf0872a7fb9b177ae1eedc",
+    "summary.json": "0ef3033716435a73a58ad374392f5021b56789671c7dbd1840a9ebcc40e117cb"
+  },
+  "config_path": "C:\\Users\\Shieff\\Documents\\Codex\\2026-11-06\\cou\\outputs\\impulse-test-39-confirmation-20261208\\references\\Qf1i\\baseline\\config.json",
+  "manifest_path": "C:\\Users\\Shieff\\Documents\\Codex\\2026-11-06\\cou\\outputs\\impulse-test-39-confirmation-20261208\\references\\Qf1i\\baseline\\manifest.json",
+  "summary_path": "C:\\Users\\Shieff\\Documents\\Codex\\2026-11-06\\cou\\outputs\\impulse-test-39-confirmation-20261208\\references\\Qf1i\\baseline\\summary.json",
+  "trials_path": "C:\\Users\\Shieff\\Documents\\Codex\\2026-11-06\\cou\\outputs\\impulse-test-39-confirmation-20261208\\references\\Qf1i\\baseline\\trials.jsonl",
+  "settled_trials": 100,
+  "status_counts": {
+    "settled": 100
+  },
+  "recorded_physical_settings_match": true,
+  "physical_setting_differences": {},
+  "separate_post_exit_observation": false,
+  "raw_simulator_revision": null,
+  "comparison_note": "Paired 100-drop baseline uses the same trial IDs/seeds and matching mesh; compare releases and belt schedules in the raw audit."
+}

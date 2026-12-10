@@ -1,0 +1,19 @@
+{
+  "workpiece": "Rf2i",
+  "trials": 10000,
+  "status_counts": {
+    "settled": 9955,
+    "unsettled": 45
+  },
+  "settled": 9955,
+  "published_first_100_comparison": {
+    "cohort_trials": 100,
+    "matching_status": 100,
+    "matching_belt_point_count": 100,
+    "matching_final_orientation": 100,
+    "matching_catalogue_pose": 100
+  },
+  "simulation_seconds": 4361.52,
+  "archive_sha256": "a5d4153616faf753f815a8dfe4bb8d01020b98443e832574c9ea0378d8fd37c1",
+  "archive_bytes": 103184152
+}

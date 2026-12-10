@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "workpiece": "Kk1a",
+  "phase": "moving",
+  "catalog_path": "C:\\Users\\Shieff\\Documents\\Codex\\2026-11-06\\cou\\outputs\\impulse-test-39-confirmation-20261208\\references\\Kk1a\\poses.json",
+  "catalog_sha256": "b2e6469ea0ac14ee6399a4bd1c44701cc95df1f6001f09ec91d45e82f2ab0be7",
+  "mesh_path": "C:\\Users\\Shieff\\Documents\\DropSim\\src\\dashas_drop_sim\\assets\\catalog\\Kk1a.STL",
+  "mesh_sha256": "b8417afd1da3e03481f282abec1b30b43f3d1e7e8f4d93d07a58f8c92ef2669b",
+  "recognition": {
+    "ambiguity_margin_deg": 1.0,
+    "continuous_axis_part": [
+      -2.0778344672276533e-05,
+      3.55041340771578e-09,
+      0.9999999997841302
+    ],
+    "quaternion_order": "xyzw",
+    "rotation": "part_to_chute",
+    "symmetry_available": true,
+    "symmetry_composition": "q_part_to_chute * q_symmetry_part",
+    "symmetry_quaternions_xyzw": [
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "symmetry_symbol": "Cinf",
+    "tolerance_deg": 5.0
+  },
+  "pose_display_ids": {
+    "Kk1a_0001": 0,
+    "Kk1a_0006": 1,
+    "Kk1a_0005": 2,
+    "Kk1a_0004": 3,
+    "Kk1a_0003": 4,
+    "Kk1a_0002": 5
+  },
+  "reference_kind": "prior_fixed_100_drop_study_references",
+  "source_path": "C:\\Users\\Shieff\\Documents\\Codex\\2026-11-06\\cou\\outputs\\disturbance-tuning-20261207\\references\\Kk1a\\poses.json",
+  "source_hashes": {
+    "prior_reference_metadata": "2b0af177272b25dda9b3de4b72e7ed2218f140cf3d66ae3dab1c8d4871fad38e",
+    "prior_observed_catalogue": "b2e6469ea0ac14ee6399a4bd1c44701cc95df1f6001f09ec91d45e82f2ab0be7"
+  },
+  "published_repository": "match-BiBaZu/BiBaZu_Stable_ComponentPoses",
+  "published_revision": "b045887db591ff969b182d4a4ab1e9e14f11ab30",
+  "baseline": {
+    "kind": "paired_100_drop_original_baseline",
+    "sample_size": 100,
+    "paired": true,
+    "folder": "C:\\Users\\Shieff\\Documents\\Codex\\2026-11-06\\cou\\outputs\\impulse-test-39-confirmation-20261208\\references\\Kk1a\\baseline",
+    "source_path": "C:\\Users\\Shieff\\Documents\\Codex\\2026-11-06\\cou\\outputs\\disturbance-tuning-20261207\\runs\\Kk1a\\baseline_1s",
+    "files_sha256": {
+      "trials.jsonl": "b6cc992ca2a461c119fa14e56ea1ce2cb0cf7a5e9f779c0b35c4fdaaa707d221",
+      "trials.csv": "cbdfb87f649fa1ee522034f2acc984e17ea17f1c2a2ff39a541df69c8c3df465",
+      "config.json": "19b2f5b59e4c03f99390fe5cf5e2fedf55960d8f2eeea9c5fa439d45e15f52c1",
+      "manifest.json": "34cc1798d08db8875f47d1758a4f0647b96ddfb8adf6ebb615e7b82f8e992dca",
+      "summary.json": "12d572dace657ab137021a35e5c24d24607edff6eda7b596f7ab698599db4c6c"
+    },
+    "config_path": "C:\\Users\\Shieff\\Documents\\Codex\\2026-11-06\\cou\\outputs\\impulse-test-39-confirmation-20261208\\references\\Kk1a\\baseline\\config.json",
+    "manifest_path": "C:\\Users\\Shieff\\Documents\\Codex\\2026-11-06\\cou\\outputs\\impulse-test-39-confirmation-20261208\\references\\Kk1a\\baseline\\manifest.json",
+    "summary_path": "C:\\Users\\Shieff\\Documents\\Codex\\2026-11-06\\cou\\outputs\\impulse-test-39-confirmation-20261208\\references\\Kk1a\\baseline\\summary.json",
+    "trials_path": "C:\\Users\\Shieff\\Documents\\Codex\\2026-11-06\\cou\\outputs\\impulse-test-39-confirmation-20261208\\references\\Kk1a\\baseline\\trials.jsonl",
+    "settled_trials": 91,
+    "status_counts": {
+      "unsettled": 9,
+      "settled": 91
+    },
+    "recorded_physical_settings_match": true,
+    "physical_setting_differences": {},
+    "separate_post_exit_observation": false,
+    "raw_simulator_revision": null,
+    "comparison_note": "Paired 100-drop baseline uses the same trial IDs/seeds and matching mesh; compare releases and belt schedules in the raw audit."
+  },
+  "note": "Prior fixed study labels are preserved; updated Df1a uses its compatible updated-mesh reference. No ranking is recomputed."
+}

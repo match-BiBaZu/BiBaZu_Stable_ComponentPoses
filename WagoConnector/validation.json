@@ -1,0 +1,18 @@
+{
+  "workpiece": "WagoConnector",
+  "trials": 10000,
+  "status_counts": {
+    "settled": 10000
+  },
+  "settled": 10000,
+  "published_first_100_comparison": {
+    "cohort_trials": 100,
+    "matching_status": 100,
+    "matching_final_orientation": 100
+  },
+  "settings_reference": "f748937da3b7c486696a9ef98198bc107e48c62c",
+  "simulator_revision": "b71a97298109d958b9468448b55b59bba899a907",
+  "simulation_seconds": 11564.2,
+  "archive_sha256": "43a4c6803279a43b020f6efc79ddc99ea1e1cad69c36bb81faab931a05216800",
+  "archive_bytes": 24190720
+}
