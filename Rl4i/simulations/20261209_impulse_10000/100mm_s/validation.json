@@ -1,0 +1,19 @@
+{
+  "workpiece": "Rl4i",
+  "trials": 10000,
+  "status_counts": {
+    "settled": 9983,
+    "unsettled": 17
+  },
+  "settled": 9983,
+  "published_first_100_comparison": {
+    "cohort_trials": 100,
+    "matching_status": 100,
+    "matching_belt_point_count": 100,
+    "matching_final_orientation": 100,
+    "matching_catalogue_pose": 100
+  },
+  "simulation_seconds": 1688.28,
+  "archive_sha256": "474bce52e50a77078fd74ba6c825efa411c39b7d5c427c657e2fc4c806e42be9",
+  "archive_bytes": 109468672
+}
