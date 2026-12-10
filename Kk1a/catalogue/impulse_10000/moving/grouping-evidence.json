@@ -1,5 +1,5 @@
 {
-  "model": "geometry-rounded-support-families-v1",
+  "model": "geometry-rounded-support-families-v2",
   "geometry": {
     "model": "geometry-rounded-large-features-v1",
     "axis_part": [
@@ -847,26 +847,26 @@
     "significant_internal_eccentricity": false,
     "axis_origin_source_mm": [
       12.0000002710118,
-      12.000000164922103,
+      12.000000164922104,
       15.0
     ],
     "center_mass_offset_from_axis_part": [
       0.0003256114923377851,
-      -5.586753104580566e-08,
+      -5.58675328221625e-08,
       0.0
     ],
-    "radial_mass_offset_mm": 0.0003256114971305843,
+    "radial_mass_offset_mm": 0.0003256114971305846,
     "significant_eccentricity": false,
     "axial_mass_offset_mm": 0.8551895554787272,
     "end_flip_error_mm": null,
     "end_flip_surface_error_mm": null,
-    "circle_radius_mm": 12.000000113850998,
+    "circle_radius_mm": 12.000000113851002,
     "feature_scale_mm": 0.2400000119587501,
     "axial_extent_mm": 30.0,
     "axial_radius_profile": [
       {
         "axial_fraction": 0.0,
-        "radius_mm": 10.000001186695131
+        "radius_mm": 10.00000118669513
       },
       {
         "axial_fraction": 0.125,
@@ -905,7 +905,7 @@
     "rounded_arc_degrees": 360.00009200668654,
     "rounded_boundary_coverage_fraction": 1.0,
     "unexplained_boundary_fraction": 0.0,
-    "circle_fit_residual_mm": 2.627062919136881e-07,
+    "circle_fit_residual_mm": 2.6270629145315113e-07,
     "axis_basis_part": [
       [
         1.0,
@@ -1155,8 +1155,10 @@
   "barrier_mm": 0.5,
   "max_angle_deg": 60.0,
   "sampling_step_deg": 0.1,
-  "angle_limit_scope": "pairwise axis and significant support features; axial clocking excluded",
+  "angle_limit_scope": "pairwise axis and distinct flat/end supports; axial clocking excluded",
   "energy_barrier_applied": false,
   "recognition_changed": false,
-  "interpretation": "Geometry-derived support equivalence, not a proof of zero energy barrier or exact rotational symmetry."
+  "interpretation": "Geometry-derived support equivalence, not a proof of zero energy barrier or exact rotational symmetry.",
+  "internal_mass_offset_direction_applied": false,
+  "axial_clocking_policy": "ignored within the same axis and flat/end support family"
 }

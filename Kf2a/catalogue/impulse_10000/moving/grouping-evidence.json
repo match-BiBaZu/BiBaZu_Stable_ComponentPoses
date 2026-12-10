@@ -1,5 +1,5 @@
 {
-  "model": "geometry-rounded-support-families-v1",
+  "model": "geometry-rounded-support-families-v2",
   "geometry": {
     "model": "geometry-rounded-large-features-v1",
     "axis_part": [
@@ -438,20 +438,20 @@
     "significant_internal_eccentricity": true,
     "axis_origin_source_mm": [
       39.999999965819946,
-      39.999998556752885,
+      39.99999855675287,
       5.0
     ],
     "center_mass_offset_from_axis_part": [
       1.803959650632649,
-      3.723096142493887e-08,
+      3.7230975635793584e-08,
       0.0
     ],
     "radial_mass_offset_mm": 1.8039596506326494,
     "significant_eccentricity": true,
     "axial_mass_offset_mm": 8.881784197001252e-16,
-    "end_flip_error_mm": 4.182616095249614e-06,
-    "end_flip_surface_error_mm": 4.1826160939579115e-06,
-    "circle_radius_mm": 39.9999997054087,
+    "end_flip_error_mm": 4.182616123671323e-06,
+    "end_flip_surface_error_mm": 4.182616122659328e-06,
+    "circle_radius_mm": 39.999999705408705,
     "feature_scale_mm": 0.9096192456936583,
     "axial_extent_mm": 10.0,
     "axial_radius_profile": [
@@ -496,7 +496,7 @@
     "rounded_arc_degrees": 255.3775241787844,
     "rounded_boundary_coverage_fraction": 1.0,
     "unexplained_boundary_fraction": 0.0,
-    "circle_fit_residual_mm": 9.648423094128184e-07,
+    "circle_fit_residual_mm": 9.648423083977572e-07,
     "axis_basis_part": [
       [
         1.0,
@@ -529,155 +529,87 @@
   },
   "groups": [
     [
-      "Kf2a_0001"
+      "Kf2a_0001",
+      "Kf2a_0054"
     ],
     [
       "Kf2a_0002",
-      "Kf2a_0040"
-    ],
-    [
       "Kf2a_0003",
-      "Kf2a_0041"
+      "Kf2a_0014",
+      "Kf2a_0018",
+      "Kf2a_0021",
+      "Kf2a_0022",
+      "Kf2a_0023",
+      "Kf2a_0025",
+      "Kf2a_0026",
+      "Kf2a_0027",
+      "Kf2a_0028",
+      "Kf2a_0029",
+      "Kf2a_0030",
+      "Kf2a_0031",
+      "Kf2a_0032",
+      "Kf2a_0033",
+      "Kf2a_0034",
+      "Kf2a_0035",
+      "Kf2a_0036",
+      "Kf2a_0037",
+      "Kf2a_0038",
+      "Kf2a_0039",
+      "Kf2a_0040",
+      "Kf2a_0041",
+      "Kf2a_0052",
+      "Kf2a_0060",
+      "Kf2a_0064"
     ],
     [
       "Kf2a_0004"
     ],
     [
       "Kf2a_0005",
-      "Kf2a_0006"
-    ],
-    [
+      "Kf2a_0006",
       "Kf2a_0007",
-      "Kf2a_0009"
-    ],
-    [
-      "Kf2a_0008"
-    ],
-    [
+      "Kf2a_0008",
+      "Kf2a_0009",
       "Kf2a_0010",
-      "Kf2a_0042"
-    ],
-    [
-      "Kf2a_0011"
-    ],
-    [
-      "Kf2a_0012"
-    ],
-    [
+      "Kf2a_0011",
       "Kf2a_0013",
-      "Kf2a_0015"
-    ],
-    [
-      "Kf2a_0014"
-    ],
-    [
-      "Kf2a_0016"
-    ],
-    [
+      "Kf2a_0015",
+      "Kf2a_0016",
       "Kf2a_0017",
-      "Kf2a_0048"
+      "Kf2a_0020",
+      "Kf2a_0042",
+      "Kf2a_0048",
+      "Kf2a_0050",
+      "Kf2a_0051",
+      "Kf2a_0053",
+      "Kf2a_0056",
+      "Kf2a_0058",
+      "Kf2a_0061",
+      "Kf2a_0062",
+      "Kf2a_0063",
+      "Kf2a_0065"
     ],
     [
-      "Kf2a_0018",
-      "Kf2a_0028"
+      "Kf2a_0012",
+      "Kf2a_0024"
     ],
     [
       "Kf2a_0019"
     ],
     [
-      "Kf2a_0020",
-      "Kf2a_0050"
-    ],
-    [
-      "Kf2a_0021"
-    ],
-    [
-      "Kf2a_0022",
-      "Kf2a_0052"
-    ],
-    [
-      "Kf2a_0023",
-      "Kf2a_0025"
-    ],
-    [
-      "Kf2a_0024"
-    ],
-    [
-      "Kf2a_0026",
-      "Kf2a_0064"
-    ],
-    [
-      "Kf2a_0027",
-      "Kf2a_0030"
-    ],
-    [
-      "Kf2a_0029",
-      "Kf2a_0037"
-    ],
-    [
-      "Kf2a_0031",
-      "Kf2a_0039"
-    ],
-    [
-      "Kf2a_0032",
-      "Kf2a_0034"
-    ],
-    [
-      "Kf2a_0033",
-      "Kf2a_0035"
-    ],
-    [
-      "Kf2a_0036",
-      "Kf2a_0038"
-    ],
-    [
-      "Kf2a_0043"
-    ],
-    [
-      "Kf2a_0044"
-    ],
-    [
-      "Kf2a_0045"
-    ],
-    [
-      "Kf2a_0046"
-    ],
-    [
+      "Kf2a_0043",
+      "Kf2a_0046",
       "Kf2a_0047",
-      "Kf2a_0049"
-    ],
-    [
-      "Kf2a_0051",
-      "Kf2a_0053"
-    ],
-    [
-      "Kf2a_0054"
-    ],
-    [
+      "Kf2a_0049",
       "Kf2a_0055"
     ],
     [
-      "Kf2a_0056",
-      "Kf2a_0058"
-    ],
-    [
-      "Kf2a_0057"
-    ],
-    [
+      "Kf2a_0044",
       "Kf2a_0059"
     ],
     [
-      "Kf2a_0060"
-    ],
-    [
-      "Kf2a_0061",
-      "Kf2a_0062"
-    ],
-    [
-      "Kf2a_0063"
-    ],
-    [
-      "Kf2a_0065"
+      "Kf2a_0045",
+      "Kf2a_0057"
     ]
   ],
   "review": [],
@@ -3166,49 +3098,15 @@
     }
   },
   "group_axis_feature_spread_deg": [
+    0.000831917759402225,
+    0.013259149725973883,
     0.0,
-    9.3669427474743,
-    9.432890054984473,
+    0.017605022122236757,
+    0.011866819744886412,
     0.0,
-    9.448875455385293,
-    9.456599915009111,
-    0.0,
-    8.944654645298035,
-    0.0,
-    0.0,
-    9.32911070595816,
-    0.0,
-    0.0,
-    9.424321164628413,
-    8.929075867448358,
-    0.0,
-    9.528793441332262,
-    0.0,
-    8.971111016076343,
-    9.40620146889259,
-    0.0,
-    9.458637277147519,
-    9.448945749131402,
-    9.35860180209422,
-    9.900866792624823,
-    9.472691182938634,
-    9.310223330157369,
-    8.833007731045084,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    9.377960914795171,
-    9.277692195770593,
-    0.0,
-    0.0,
-    9.249452378567302,
-    0.0,
-    0.0,
-    0.0,
-    9.288448963776972,
-    0.0,
-    0.0
+    0.3032073553086004,
+    0.0022989117027120013,
+    0.8470989834664208
   ],
   "observed_heights_mm": {
     "Kf2a_0001": 30.96639243023976,
@@ -3290,8 +3188,10 @@
   "barrier_mm": 0.5,
   "max_angle_deg": 60.0,
   "sampling_step_deg": 0.1,
-  "angle_limit_scope": "pairwise axis and significant support features; axial clocking excluded",
+  "angle_limit_scope": "pairwise axis and distinct flat/end supports; axial clocking excluded",
   "energy_barrier_applied": false,
   "recognition_changed": false,
-  "interpretation": "Geometry-derived support equivalence, not a proof of zero energy barrier or exact rotational symmetry."
+  "interpretation": "Geometry-derived support equivalence, not a proof of zero energy barrier or exact rotational symmetry.",
+  "internal_mass_offset_direction_applied": false,
+  "axial_clocking_policy": "ignored within the same axis and flat/end support family"
 }

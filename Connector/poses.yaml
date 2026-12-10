@@ -41,17 +41,33 @@ pose_record_kind: geometric_support_family
 source_orientation_classes: 126
 source_orientation_catalogue: source_poses.json
 classification:
-  model: scoped-rounded-support-families-v3
-  classifier_commit: b71a97298109d958b9468448b55b59bba899a907
-  previous_publication_commit: f748937da3b7c486696a9ef98198bc107e48c62c
+  model: geometry-rounded-support-families-v2
+  classifier_commit: e572835fffac9d88d171aa83f5a6b3e5bf7cd1c4
+  classifier_files_sha256:
+    grouping.py: f8ad8377f33da2ea0cc78e31491493515a27e374a62cd03e9fbd9bb21aee9bc4
+    rounded_grouping.py: 698570e96a9697864785ae1d0b90f967e9bed4515c7d7a6a1d9dd7993f083bfa
+    physical_allocation.py: 0b6b3a032d6b33a226cd59437cecc389e0dcb6ac27ff6cacded4b16bcf6c4d4c
+    round_geometry.py: 742e9df8b3e37b84cc1cebcecb614ef0f3fac28902195b00b0e1ad372b25da4c
+  previous_publication_commit: 3949324c526bd9ed7e5fe2f707e3a8deca292a88
+  observation: transport_exit
+  source_orientation_classes: 126
+  geometric_groups: 5
+  ambiguous_settled_trials: 577
+  source_orientations_reused: true
+  native_trials_rerun: false
+  native_physics_records_changed: false
+  recognition_changed: false
+  source_to_family_mapping_changed: false
+  policy: One geometry-derived axis and flat/end support policy for all rounded workpieces;
+    axial clocking is ignored within a family.
 poses:
 - id: Connector_family_0002
-  quaternion_xyzw: &id001
+  quaternion_xyzw:
   - -0.657304669511565
   - -0.2806309226720569
   - 0.6490305353314494
   - 0.26068414007356633
-  position_com_chute_mm: &id002
+  position_com_chute_mm:
   - 468.1268948730707
   - 8.620786553342226
   - 8.629095401415348
@@ -20627,8 +20643,15 @@ poses:
   - Connector_0123
   member_poses:
   - id: Connector_0005
-    quaternion_xyzw: *id001
-    position_com_chute_mm: *id002
+    quaternion_xyzw:
+    - -0.657304669511565
+    - -0.2806309226720569
+    - 0.6490305353314494
+    - 0.26068414007356633
+    position_com_chute_mm:
+    - 468.1268948730707
+    - 8.620786553342226
+    - 8.629095401415348
     reference_quaternions_xyzw:
     - - -0.6713746606878555
       - -0.24513817081083444
@@ -41885,18 +41908,21 @@ poses:
     - 9486
     source_trial: 170
   support_signature:
-  - X
-  - '-'
   - rounded
   - rounded
   axis_family: -X
+  axis_chute:
+  - -0.9995336645675381
+  - -0.02157827086888331
+  - -0.021606286642955067
+  group_axis_feature_spread_deg: 0.1903920958283094
 - id: Connector_family_0001
-  quaternion_xyzw: &id003
+  quaternion_xyzw:
   - 0.10060816740607001
   - 0.7076215430614341
   - 0.08352579727677806
   - 0.6943869163771923
-  position_com_chute_mm: &id004
+  position_com_chute_mm:
   - 467.9785832189232
   - 8.618344450938228
   - 8.629317946541173
@@ -62415,8 +62441,15 @@ poses:
   - Connector_0124
   member_poses:
   - id: Connector_0025
-    quaternion_xyzw: *id003
-    position_com_chute_mm: *id004
+    quaternion_xyzw:
+    - 0.10060816740607001
+    - 0.7076215430614341
+    - 0.08352579727677806
+    - 0.6943869163771923
+    position_com_chute_mm:
+    - 467.9785832189232
+    - 8.618344450938228
+    - 8.629317946541173
     reference_quaternions_xyzw:
     - - -0.1380526465014958
       - -0.701256647393539
@@ -83588,18 +83621,21 @@ poses:
     - 1540
     source_trial: 1540
   support_signature:
-  - X
-  - +
   - rounded
   - rounded
   axis_family: +X
+  axis_chute:
+  - 0.9995330372872948
+  - -0.021512683146062167
+  - -0.021700503106905578
+  group_axis_feature_spread_deg: 0.19266654425361657
 - id: Connector_family_0003
-  quaternion_xyzw: &id005
+  quaternion_xyzw:
   - -0.12824374915992967
   - 0.7030228965570642
   - 0.6874654260180474
   - 0.12924254619801215
-  position_com_chute_mm: &id006
+  position_com_chute_mm:
   - 468.11343186171126
   - 28.27487264452218
   - 8.627027658756496
@@ -84054,8 +84090,15 @@ poses:
   - Connector_0096
   member_poses:
   - id: Connector_0093
-    quaternion_xyzw: *id005
-    position_com_chute_mm: *id006
+    quaternion_xyzw:
+    - -0.12824374915992967
+    - 0.7030228965570642
+    - 0.6874654260180474
+    - 0.12924254619801215
+    position_com_chute_mm:
+    - 468.11343186171126
+    - 28.27487264452218
+    - 8.627027658756496
     reference_quaternions_xyzw:
     - - -0.1467677526465246
       - 0.6990346477954472
@@ -84687,18 +84730,21 @@ poses:
     - 1646
     source_trial: 1646
   support_signature:
-  - Y
-  - +
-  - end_on_wall
+  - end:-
   - rounded
   axis_family: +Y
+  axis_chute:
+  - 0.005394651072308049
+  - 0.9997569675149045
+  - -0.02137530456415887
+  group_axis_feature_spread_deg: 0.17157005029289582
 - id: Connector_family_0004
-  quaternion_xyzw: &id007
+  quaternion_xyzw:
   - -0.009751395021177946
   - -0.0051216124950714545
   - 0.6496104557684456
   - -0.7601874342140259
-  position_com_chute_mm: &id008
+  position_com_chute_mm:
   - 467.43417402223116
   - 8.631208564527064
   - 28.275194648157616
@@ -85028,8 +85074,15 @@ poses:
   - Connector_0104
   member_poses:
   - id: Connector_0103
-    quaternion_xyzw: *id007
-    position_com_chute_mm: *id008
+    quaternion_xyzw:
+    - -0.009751395021177946
+    - -0.0051216124950714545
+    - 0.6496104557684456
+    - -0.7601874342140259
+    position_com_chute_mm:
+    - 467.43417402223116
+    - 8.631208564527064
+    - 28.275194648157616
     reference_quaternions_xyzw:
     - - -0.010034846604298875
       - -0.005082375274388762
@@ -85396,18 +85449,21 @@ poses:
     - 9762
     source_trial: 530
   support_signature:
-  - Z
-  - +
-  - end_on_belt
-  - any_azimuth
+  - rounded
+  - end:-
   axis_family: +Z
+  axis_chute:
+  - -0.004882445404837383
+  - -0.021479881976698846
+  - 0.9997573587611828
+  group_axis_feature_spread_deg: 0.07189459832201063
 - id: Connector_family_0005
-  quaternion_xyzw: &id009
+  quaternion_xyzw:
   - -0.9436713861186901
   - -0.33060063489181285
   - -0.004442478998126941
   - -0.01295374889024797
-  position_com_chute_mm: &id010
+  position_com_chute_mm:
   - 467.5561868521012
   - 8.63092027954014
   - 31.99667872855276
@@ -85463,8 +85519,15 @@ poses:
   - Connector_0126
   member_poses:
   - id: Connector_0125
-    quaternion_xyzw: *id009
-    position_com_chute_mm: *id010
+    quaternion_xyzw:
+    - -0.9436713861186901
+    - -0.33060063489181285
+    - -0.004442478998126941
+    - -0.01295374889024797
+    position_com_chute_mm:
+    - 467.5561868521012
+    - 8.63092027954014
+    - 31.99667872855276
     reference_quaternions_xyzw:
     - - -0.9445894901853176
       - -0.3279782371198361
@@ -85501,9 +85564,12 @@ poses:
     - 1630
     source_trial: 1630
   support_signature:
-  - Z
-  - '-'
-  - end_on_belt
-  - any_azimuth
+  - rounded
+  - end:+
   axis_family: -Z
+  axis_chute:
+  - 0.016949515842621436
+  - -0.02151079158683887
+  - -0.9996249295400794
+  group_axis_feature_spread_deg: 0.017412501487652627
 native_trial_sha256: 2918872860176e3235c443188948b5ea5ce9ef4e88b542061aa5ebd695382019

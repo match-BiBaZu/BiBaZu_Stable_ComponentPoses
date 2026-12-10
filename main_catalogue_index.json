@@ -17,7 +17,7 @@
   "moving_settled": 357208,
   "moving_unsettled": 32792,
   "moving_source_poses": 1052,
-  "moving_groups": 752,
+  "moving_groups": 505,
   "stationary_total_trials": 390000,
   "stationary_settled": 388069,
   "model_changes": [
@@ -534,15 +534,16 @@
         "unsettled": 9477,
         "poses": 6,
         "groups": 6,
-        "grouping_model": "geometry-rounded-support-families-v1",
+        "grouping_model": "geometry-rounded-support-families-v2",
         "raw_trials_sha256": "977b5be1fb09f871e528371ad6d6bd025f439f09d8fe0d0c0f8c9942247f60c5",
-        "catalogue_sha256": "b2df434c7b93f26d0a6436133817254e3a5ce25ebf1e24e12544ab7c53dcc306",
+        "catalogue_sha256": "72cd11ba1bfdcbe97998edcea725c5c840bcfa905767bc1b824d6e2b47833a4f",
         "group_memberships_sha256": "d2a8dfd4755ae8c471439c5b4b87511b803f3262db6fe58e286e77bca7e70669",
         "mesh_sha256": "e87f5f88d802f8a85a2dee6c85f5306b1dd690860ddf9bb587ec1561e0e4097a",
         "model_path": "Kf1i/Kf1i.stl",
         "run_path": "Kf1i/simulations/20261209_impulse_10000/100mm_s",
         "workers": 24,
-        "commit": "3bd3258e5820aab099c75687ee1345ea4154d769"
+        "commit": "3bd3258e5820aab099c75687ee1345ea4154d769",
+        "grouping_classifier_revision": "e572835fffac9d88d171aa83f5a6b3e5bf7cd1c4"
       },
       "stationary": {
         "path": "Kf1i/catalogue/grouped_10000/stationary/catalogue.json",
@@ -588,16 +589,17 @@
         "settled": 7269,
         "unsettled": 2731,
         "poses": 65,
-        "groups": 43,
-        "grouping_model": "geometry-rounded-support-families-v1",
+        "groups": 9,
+        "grouping_model": "geometry-rounded-support-families-v2",
         "raw_trials_sha256": "4cb9e3423fd1833ca62df905c26fe6d4cd89d78a8e95cba2760e17f5e4fdef57",
-        "catalogue_sha256": "0ce3172d165690279f8d696219678c760615d70e04981fabec5b471d4e097077",
-        "group_memberships_sha256": "c18c17ad6771f22694e3307ecd3d1657e7ded847d5b8559db8f531674da41a8a",
+        "catalogue_sha256": "8e5f0aca76f480d04f630e8a9cb0038fc158ed71097e9a9a498297ebd9633fb1",
+        "group_memberships_sha256": "d9f04207af976d06d9117818e30426611123d5bd29273c38cd71cc0b8c72136b",
         "mesh_sha256": "cd1bb04dda24ff3aa100827f1042e6abb2459c6bd1301fba1be041b49d1ab30c",
         "model_path": "Kf2a/Kf2a.stl",
         "run_path": "Kf2a/simulations/20261209_impulse_10000/100mm_s",
         "workers": 24,
-        "commit": "6887937cfdab78aee909e63c922c73de06abc4cf"
+        "commit": "6887937cfdab78aee909e63c922c73de06abc4cf",
+        "grouping_classifier_revision": "e572835fffac9d88d171aa83f5a6b3e5bf7cd1c4"
       },
       "stationary": {
         "path": "Kf2a/catalogue/grouped_10000/stationary/catalogue.json",
@@ -643,16 +645,17 @@
         "settled": 5714,
         "unsettled": 4286,
         "poses": 90,
-        "groups": 52,
-        "grouping_model": "geometry-rounded-support-families-v1",
+        "groups": 6,
+        "grouping_model": "geometry-rounded-support-families-v2",
         "raw_trials_sha256": "dd87ef3c641a30a9514e3d932125d36d8ac8aee6e598b74fa5d58567339da1de",
-        "catalogue_sha256": "a4bf27798cffe096dac1546f2eedb86eeb2702146c17cc17f383b57348f00b7c",
-        "group_memberships_sha256": "1303d54de3e11a9e6c76da9391efbc8a0c3d1b67a4997098a9f1441207699488",
+        "catalogue_sha256": "625b03228921efa97934c5c55f06c8ac7646a49b91eadc71f48a9615216bdf35",
+        "group_memberships_sha256": "e103c6dae35076992e5e4bf6077300c2fbb1de14de0727f9f12d44b69d04c1a3",
         "mesh_sha256": "56720a15e28abcf47d6705716e1033a8146c4970e212b7d3f3cd2f33ab3e64ca",
         "model_path": "Kf4i/Kf4i.stl",
         "run_path": "Kf4i/simulations/20261209_impulse_10000/100mm_s",
         "workers": 24,
-        "commit": "9102114e1edab8b4304bc2148e4bb053aa6ebfa7"
+        "commit": "9102114e1edab8b4304bc2148e4bb053aa6ebfa7",
+        "grouping_classifier_revision": "e572835fffac9d88d171aa83f5a6b3e5bf7cd1c4"
       },
       "stationary": {
         "path": "Kf4i/catalogue/grouped_10000/stationary/catalogue.json",
@@ -699,15 +702,16 @@
         "unsettled": 5047,
         "poses": 5,
         "groups": 5,
-        "grouping_model": "geometry-rounded-support-families-v1",
+        "grouping_model": "geometry-rounded-support-families-v2",
         "raw_trials_sha256": "b39d312c28290ea33e19ed23337aa9fa0c006e8a5eb60dc1d93ef42e48fcf0ea",
-        "catalogue_sha256": "e9f17f062a0774930eafe90d9e86caccf606b1d844ebf0bb948b6e06c203198f",
+        "catalogue_sha256": "36d3f677a6533aaee9f9428e9d2728bb455cc0de123b1a2d4d4f032ad845c914",
         "group_memberships_sha256": "32b93328c2996d1249501deb3564a5de46e849b8be90609b95821bb99bcb5e48",
         "mesh_sha256": "b8417afd1da3e03481f282abec1b30b43f3d1e7e8f4d93d07a58f8c92ef2669b",
         "model_path": "Kk1a/Kk1a.stl",
         "run_path": "Kk1a/simulations/20261209_impulse_10000/100mm_s",
         "workers": 24,
-        "commit": "621e7de75776fba7fe2cc468fe1f7e6bb4f0016f"
+        "commit": "621e7de75776fba7fe2cc468fe1f7e6bb4f0016f",
+        "grouping_classifier_revision": "e572835fffac9d88d171aa83f5a6b3e5bf7cd1c4"
       },
       "stationary": {
         "path": "Kk1a/catalogue/grouped_10000/stationary/catalogue.json",
@@ -753,16 +757,17 @@
         "settled": 7607,
         "unsettled": 2393,
         "poses": 69,
-        "groups": 65,
-        "grouping_model": "geometry-rounded-support-families-v1",
+        "groups": 7,
+        "grouping_model": "geometry-rounded-support-families-v2",
         "raw_trials_sha256": "b4c4ab361f217c5dc5116c1c254c1012558d0331bf27dfbc00096054a8e12251",
-        "catalogue_sha256": "1c3d31e0946149f75395e7ee48f4d16f3f5e0f6bc0ac1850b367d124abf76e7b",
-        "group_memberships_sha256": "0865ee414436c87cf5579157d2e59b832aa5fcb3b0521064a1d45d56631091d8",
+        "catalogue_sha256": "9c935f1a8ffffe40677e0074ab10ad36673c718cb93fcdda60396b63b6e1850c",
+        "group_memberships_sha256": "a13ccad6ee6c0294f38288284685dec0aedaecb691b0dbee5b80f62090a0e364",
         "mesh_sha256": "ec6ebb3923fcab8e0a02546aac25cb13f893584b551a81ced4315e1059195ef7",
         "model_path": "Kk2i/Kk2i.stl",
         "run_path": "Kk2i/simulations/20261209_impulse_10000/100mm_s",
         "workers": 24,
-        "commit": "727a5d709405b5cf7c3e9e28416000b0e020faf3"
+        "commit": "727a5d709405b5cf7c3e9e28416000b0e020faf3",
+        "grouping_classifier_revision": "e572835fffac9d88d171aa83f5a6b3e5bf7cd1c4"
       },
       "stationary": {
         "path": "Kk2i/catalogue/grouped_10000/stationary/catalogue.json",
@@ -809,15 +814,16 @@
         "unsettled": 1165,
         "poses": 180,
         "groups": 4,
-        "grouping_model": "geometry-rounded-support-families-v1",
+        "grouping_model": "geometry-rounded-support-families-v2",
         "raw_trials_sha256": "179b996bbbcf8f1b78e861a5cf38d8af74fa3b7b1ed5cad96f5c9eec8c6d6430",
-        "catalogue_sha256": "24000a8e258c0a6bbf8a638fa82aaeea3d911a9177407a230b7105c9ce73c35a",
+        "catalogue_sha256": "7c207a36da274060806d84d6e21c127c7705492d2e6a47c668025b9ea7a9eab6",
         "group_memberships_sha256": "2927a7f3a85aabb9b5e8ec575387a3879a15657ba6a19b2a2b5cbf6467fa42b7",
         "mesh_sha256": "8b9e742443c8153aca1f5afd3e68562d5cecd7ac9af010f2ede3b0162fa200c1",
         "model_path": "Kk4a/Kk4a.stl",
         "run_path": "Kk4a/simulations/20261209_impulse_10000/100mm_s",
         "workers": 24,
-        "commit": "f4e674dd085b000a17d1411daee5c2729ad76009"
+        "commit": "f4e674dd085b000a17d1411daee5c2729ad76009",
+        "grouping_classifier_revision": "e572835fffac9d88d171aa83f5a6b3e5bf7cd1c4"
       },
       "stationary": {
         "path": "Kk4a/catalogue/grouped_10000/stationary/catalogue.json",
@@ -864,15 +870,16 @@
         "unsettled": 534,
         "poses": 5,
         "groups": 5,
-        "grouping_model": "geometry-rounded-support-families-v1",
+        "grouping_model": "geometry-rounded-support-families-v2",
         "raw_trials_sha256": "5315153876b6dfa9db8a30eb8e625016a0b84da01b9c54ab1ddc5520e67fb1fc",
-        "catalogue_sha256": "5b2221b893f3c273238bc66e86f5dc79c04bb191efabebbb9c9aa37e10761197",
+        "catalogue_sha256": "64dba6afde750257488a6eb0d40c78f8f94b66555b960a24abccca6276da5c20",
         "group_memberships_sha256": "8849a990530ea9b64fe2b145b19a42b1d59fa58acc2e3241aab18df7dee81883",
         "mesh_sha256": "920ebed11289ff32d7dc0bab88a34e01e0fe5a57dd1fd4abc89360b83f595037",
         "model_path": "Kl1i/Kl1i.stl",
         "run_path": "Kl1i/simulations/20261209_impulse_10000/100mm_s",
         "workers": 24,
-        "commit": "32eaed188a6f3d2cb3c4c9fa958c35f76057e2b4"
+        "commit": "32eaed188a6f3d2cb3c4c9fa958c35f76057e2b4",
+        "grouping_classifier_revision": "e572835fffac9d88d171aa83f5a6b3e5bf7cd1c4"
       },
       "stationary": {
         "path": "Kl1i/catalogue/grouped_10000/stationary/catalogue.json",
@@ -918,16 +925,17 @@
         "settled": 9633,
         "unsettled": 367,
         "poses": 50,
-        "groups": 50,
-        "grouping_model": "geometry-rounded-support-families-v1",
+        "groups": 10,
+        "grouping_model": "geometry-rounded-support-families-v2",
         "raw_trials_sha256": "26b15f0706bec056133222c6ce167d94759fbead0b8206d3b7323f760f867569",
-        "catalogue_sha256": "1d94e3caee11acfe1ec8a0eb1d31f1b2c88ea368d40762fb908e850e6495cf83",
-        "group_memberships_sha256": "69fcbaa3a49fa497170b11a4c1616c8573008b364219822f376125b052281903",
+        "catalogue_sha256": "95456a970bf92ee07efc88f9e1996b5796744e41ae5932fc295ab2f1cb521bbd",
+        "group_memberships_sha256": "c2884c2b83d63fe10b99330ac057e2f915a4b8aeb376135c1912fe5940757fb5",
         "mesh_sha256": "f874e82aea3486c1887ad267db840f2cd2899527241407e5f142bc8bcf70a5fe",
         "model_path": "Kl2a/Kl2a.stl",
         "run_path": "Kl2a/simulations/20261209_impulse_10000/100mm_s",
         "workers": 24,
-        "commit": "88b87d61d029662931367bd8ec7c5a40e3ccc951"
+        "commit": "88b87d61d029662931367bd8ec7c5a40e3ccc951",
+        "grouping_classifier_revision": "e572835fffac9d88d171aa83f5a6b3e5bf7cd1c4"
       },
       "stationary": {
         "path": "Kl2a/catalogue/grouped_10000/stationary/catalogue.json",
@@ -973,16 +981,17 @@
         "settled": 9643,
         "unsettled": 357,
         "poses": 75,
-        "groups": 75,
-        "grouping_model": "geometry-rounded-support-families-v1",
+        "groups": 6,
+        "grouping_model": "geometry-rounded-support-families-v2",
         "raw_trials_sha256": "f0653952cac7df6d387fec8a94b045e0f309a167313f8e997ed4a1ddb0f1851a",
-        "catalogue_sha256": "ee9651d221d9d61d5ee597cde95db0e56c9570c429101a405caf4dfa264bfb1e",
-        "group_memberships_sha256": "183b788085b92112a51c53e11340ffc46fca65f1520f41e33e5d4e441e93e47d",
+        "catalogue_sha256": "06a49b100a9debe8a2940983e1ca866686c047032937d58de90d68b4c791e4b6",
+        "group_memberships_sha256": "714b21dc9102f472d32726e0d24fe5dc595438d61ad1afd22c719bd9d536a369",
         "mesh_sha256": "3b1586a009406e6108f590bbe6316004d9a6a18944d92b64d5f2e5acdff6e831",
         "model_path": "Kl4i/Kl4i.stl",
         "run_path": "Kl4i/simulations/20261209_impulse_10000/100mm_s",
         "workers": 24,
-        "commit": "40f4942baabade33f0bb87b098d3a29287a0b52a"
+        "commit": "40f4942baabade33f0bb87b098d3a29287a0b52a",
+        "grouping_classifier_revision": "e572835fffac9d88d171aa83f5a6b3e5bf7cd1c4"
       },
       "stationary": {
         "path": "Kl4i/catalogue/grouped_10000/stationary/catalogue.json",
@@ -1964,15 +1973,16 @@
         "unsettled": 684,
         "poses": 15,
         "groups": 15,
-        "grouping_model": "geometry-rounded-support-families-v1",
+        "grouping_model": "geometry-rounded-support-families-v2",
         "raw_trials_sha256": "86206e1dac2f3fe4125816624c686e2b4dc6514f1cda2b1dfa4ce1f298e1d371",
-        "catalogue_sha256": "22120db5d728ea35a99e16ddc4af90e9aedf32a20e565dfd45150c698c41488c",
+        "catalogue_sha256": "2eff8b418371a61da65468c6e9979165cfcb925dad3c5514ba709e147ddc3ee0",
         "group_memberships_sha256": "bf8a6012e7945a7ed84bca00ca62ffd2025e464d5de06eca2d40c40f4bc29e78",
         "mesh_sha256": "c1c451567811fd06e5ff20ff1d1636c5c9e6edf195ed7188dfda97a20023b99b",
         "model_path": "Rl1a/Rl1a.stl",
         "run_path": "Rl1a/simulations/20261209_impulse_10000/100mm_s",
         "workers": 24,
-        "commit": "4c7d9e7bc01348094e255ad5fd80e99beec2c783"
+        "commit": "4c7d9e7bc01348094e255ad5fd80e99beec2c783",
+        "grouping_classifier_revision": "e572835fffac9d88d171aa83f5a6b3e5bf7cd1c4"
       },
       "stationary": {
         "path": "Rl1a/catalogue/grouped_10000/stationary/catalogue.json",
@@ -2194,7 +2204,7 @@
       "poses": 5,
       "groups": 5,
       "source_orientation_classes": 126,
-      "classification": "scoped-rounded-support-families-v3",
+      "classification": "geometry-rounded-support-families-v2",
       "belt_mode": "running",
       "belt_speed_mm_s": 100.0,
       "belt_speed_variation_mm_s": 3.0,
@@ -2209,7 +2219,8 @@
       "published_path": "Connector/README.md",
       "path": "Connector/README.md",
       "catalogue": "Connector/poses.json",
-      "industrial_folder_catalogue": "Connector/poses.json"
+      "industrial_folder_catalogue": "Connector/poses.json",
+      "grouping_classifier_revision": "e572835fffac9d88d171aa83f5a6b3e5bf7cd1c4"
     },
     {
       "workpiece": "MetalBracket",
@@ -2274,5 +2285,33 @@
     }
   ],
   "combined_moving_total_trials": 420000,
-  "combined_moving_workpieces": 42
+  "combined_moving_workpieces": 42,
+  "rounded_grouping_update": {
+    "model": "geometry-rounded-support-families-v2",
+    "classifier_revision": "e572835fffac9d88d171aa83f5a6b3e5bf7cd1c4",
+    "modules_sha256": {
+      "grouping.py": "f8ad8377f33da2ea0cc78e31491493515a27e374a62cd03e9fbd9bb21aee9bc4",
+      "rounded_grouping.py": "698570e96a9697864785ae1d0b90f967e9bed4515c7d7a6a1d9dd7993f083bfa",
+      "round_geometry.py": "742e9df8b3e37b84cc1cebcecb614ef0f3fac28902195b00b0e1ad372b25da4c",
+      "physical_allocation.py": "0b6b3a032d6b33a226cd59437cecc389e0dcb6ac27ff6cacded4b16bcf6c4d4c"
+    },
+    "rounded_workpieces": [
+      "Kf1i",
+      "Kf2a",
+      "Kf4i",
+      "Kk1a",
+      "Kk2i",
+      "Kk4a",
+      "Kl1i",
+      "Kl2a",
+      "Kl4i",
+      "Rl1a",
+      "Connector"
+    ],
+    "policy": "10-degree complete-link axis direction and 5-degree ordered wall/belt support features; distinct geometric flats and ends retained; axial clocking and internal mass-offset direction ignored",
+    "energy_barrier_applied": false,
+    "exact_recognition_changed": false,
+    "additional_drop_trials": 0,
+    "additional_disturbance_trials": 0
+  }
 }

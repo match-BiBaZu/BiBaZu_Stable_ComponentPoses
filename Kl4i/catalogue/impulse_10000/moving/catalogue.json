@@ -38,7 +38,7 @@
     "symmetry_symbol": "C1",
     "tolerance_deg": 5.0
   },
-  "model": "geometry-rounded-support-families-v1",
+  "model": "geometry-rounded-support-families-v2",
   "source": {
     "reference_revision": "37258791c28013ef76321456770de902edf7ae43",
     "reference_poses_path": "ImpulseTest/Kl4i/reference_poses.json",
@@ -82,7 +82,8 @@
     "frequency_cutoff_applied": false,
     "disturbance_assessment_performed": false,
     "observation": "transport_exit",
-    "energy_barrier_applied": false
+    "energy_barrier_applied": false,
+    "grouping_selection": "One shared rounded support-family rule: 10-degree complete-link shaft direction, 5-degree wall/belt support matching, distinct geometric flats and ends, with axial clocking and internal mass-offset direction excluded. This is coarse support classification, not exact rotational symmetry or an energy-barrier claim. All source orientations and trial memberships are retained; no new drop or disturbance trials were run."
   },
   "source_drop_group_poses": false,
   "grouping_postprocessing": true,
@@ -92,675 +93,123 @@
     {
       "id": "G0",
       "rank": 1,
-      "count": 1780,
-      "incidence_percent": 17.8,
+      "count": 4679,
+      "incidence_percent": 46.79,
       "members": [
-        "Kl4i_0003"
+        "Kl4i_0001",
+        "Kl4i_0002",
+        "Kl4i_0003",
+        "Kl4i_0005",
+        "Kl4i_0009",
+        "Kl4i_0011",
+        "Kl4i_0013",
+        "Kl4i_0025",
+        "Kl4i_0027",
+        "Kl4i_0042",
+        "Kl4i_0057",
+        "Kl4i_0070",
+        "Kl4i_0074"
       ]
     },
     {
       "id": "G1",
       "rank": 2,
-      "count": 1595,
-      "incidence_percent": 15.95,
+      "count": 4654,
+      "incidence_percent": 46.54,
       "members": [
-        "Kl4i_0002"
+        "Kl4i_0004",
+        "Kl4i_0007",
+        "Kl4i_0008",
+        "Kl4i_0010",
+        "Kl4i_0012",
+        "Kl4i_0014",
+        "Kl4i_0015",
+        "Kl4i_0020",
+        "Kl4i_0029",
+        "Kl4i_0032",
+        "Kl4i_0035",
+        "Kl4i_0040",
+        "Kl4i_0064",
+        "Kl4i_0067"
       ]
     },
     {
       "id": "G2",
       "rank": 3,
-      "count": 1577,
-      "incidence_percent": 15.77,
+      "count": 134,
+      "incidence_percent": 1.34,
       "members": [
-        "Kl4i_0012"
+        "Kl4i_0006",
+        "Kl4i_0043",
+        "Kl4i_0044",
+        "Kl4i_0045",
+        "Kl4i_0046",
+        "Kl4i_0047",
+        "Kl4i_0048",
+        "Kl4i_0049",
+        "Kl4i_0050",
+        "Kl4i_0051",
+        "Kl4i_0052",
+        "Kl4i_0053",
+        "Kl4i_0054",
+        "Kl4i_0055",
+        "Kl4i_0056"
       ]
     },
     {
       "id": "G3",
       "rank": 4,
-      "count": 1534,
-      "incidence_percent": 15.34,
+      "count": 92,
+      "incidence_percent": 0.92,
       "members": [
-        "Kl4i_0010"
+        "Kl4i_0023",
+        "Kl4i_0024",
+        "Kl4i_0026",
+        "Kl4i_0028",
+        "Kl4i_0030",
+        "Kl4i_0031",
+        "Kl4i_0033",
+        "Kl4i_0034",
+        "Kl4i_0036",
+        "Kl4i_0037",
+        "Kl4i_0038",
+        "Kl4i_0039",
+        "Kl4i_0041"
       ]
     },
     {
       "id": "G4",
       "rank": 5,
-      "count": 674,
-      "incidence_percent": 6.74,
+      "count": 49,
+      "incidence_percent": 0.49,
       "members": [
-        "Kl4i_0008"
+        "Kl4i_0016",
+        "Kl4i_0017",
+        "Kl4i_0018",
+        "Kl4i_0019",
+        "Kl4i_0021",
+        "Kl4i_0022",
+        "Kl4i_0065",
+        "Kl4i_0069",
+        "Kl4i_0075"
       ]
     },
     {
       "id": "G5",
       "rank": 6,
-      "count": 576,
-      "incidence_percent": 5.76,
-      "members": [
-        "Kl4i_0014"
-      ]
-    },
-    {
-      "id": "G6",
-      "rank": 7,
-      "count": 550,
-      "incidence_percent": 5.5,
-      "members": [
-        "Kl4i_0001"
-      ]
-    },
-    {
-      "id": "G7",
-      "rank": 8,
-      "count": 505,
-      "incidence_percent": 5.05,
-      "members": [
-        "Kl4i_0005"
-      ]
-    },
-    {
-      "id": "G8",
-      "rank": 9,
-      "count": 71,
-      "incidence_percent": 0.71,
-      "members": [
-        "Kl4i_0007"
-      ]
-    },
-    {
-      "id": "G9",
-      "rank": 10,
-      "count": 65,
-      "incidence_percent": 0.65,
-      "members": [
-        "Kl4i_0027"
-      ]
-    },
-    {
-      "id": "G10",
-      "rank": 11,
-      "count": 53,
-      "incidence_percent": 0.53,
-      "members": [
-        "Kl4i_0015"
-      ]
-    },
-    {
-      "id": "G11",
-      "rank": 12,
-      "count": 53,
-      "incidence_percent": 0.53,
-      "members": [
-        "Kl4i_0042"
-      ]
-    },
-    {
-      "id": "G12",
-      "rank": 13,
-      "count": 45,
-      "incidence_percent": 0.45,
-      "members": [
-        "Kl4i_0032"
-      ]
-    },
-    {
-      "id": "G13",
-      "rank": 14,
-      "count": 44,
-      "incidence_percent": 0.44,
-      "members": [
-        "Kl4i_0035"
-      ]
-    },
-    {
-      "id": "G14",
-      "rank": 15,
-      "count": 41,
-      "incidence_percent": 0.41,
-      "members": [
-        "Kl4i_0006"
-      ]
-    },
-    {
-      "id": "G15",
-      "rank": 16,
       "count": 35,
       "incidence_percent": 0.35,
       "members": [
-        "Kl4i_0009"
-      ]
-    },
-    {
-      "id": "G16",
-      "rank": 17,
-      "count": 34,
-      "incidence_percent": 0.34,
-      "members": [
-        "Kl4i_0011"
-      ]
-    },
-    {
-      "id": "G17",
-      "rank": 18,
-      "count": 31,
-      "incidence_percent": 0.31,
-      "members": [
-        "Kl4i_0043"
-      ]
-    },
-    {
-      "id": "G18",
-      "rank": 19,
-      "count": 29,
-      "incidence_percent": 0.29,
-      "members": [
-        "Kl4i_0004"
-      ]
-    },
-    {
-      "id": "G19",
-      "rank": 20,
-      "count": 29,
-      "incidence_percent": 0.29,
-      "members": [
-        "Kl4i_0013"
-      ]
-    },
-    {
-      "id": "G20",
-      "rank": 21,
-      "count": 24,
-      "incidence_percent": 0.24,
-      "members": [
-        "Kl4i_0028"
-      ]
-    },
-    {
-      "id": "G21",
-      "rank": 22,
-      "count": 22,
-      "incidence_percent": 0.22,
-      "members": [
-        "Kl4i_0067"
-      ]
-    },
-    {
-      "id": "G22",
-      "rank": 23,
-      "count": 20,
-      "incidence_percent": 0.2,
-      "members": [
-        "Kl4i_0045"
-      ]
-    },
-    {
-      "id": "G23",
-      "rank": 24,
-      "count": 17,
-      "incidence_percent": 0.17,
-      "members": [
-        "Kl4i_0046"
-      ]
-    },
-    {
-      "id": "G24",
-      "rank": 25,
-      "count": 16,
-      "incidence_percent": 0.16,
-      "members": [
-        "Kl4i_0031"
-      ]
-    },
-    {
-      "id": "G25",
-      "rank": 26,
-      "count": 15,
-      "incidence_percent": 0.15,
-      "members": [
-        "Kl4i_0026"
-      ]
-    },
-    {
-      "id": "G26",
-      "rank": 27,
-      "count": 14,
-      "incidence_percent": 0.14,
-      "members": [
-        "Kl4i_0019"
-      ]
-    },
-    {
-      "id": "G27",
-      "rank": 28,
-      "count": 14,
-      "incidence_percent": 0.14,
-      "members": [
-        "Kl4i_0057"
-      ]
-    },
-    {
-      "id": "G28",
-      "rank": 29,
-      "count": 12,
-      "incidence_percent": 0.12,
-      "members": [
-        "Kl4i_0021"
-      ]
-    },
-    {
-      "id": "G29",
-      "rank": 30,
-      "count": 11,
-      "incidence_percent": 0.11,
-      "members": [
-        "Kl4i_0023"
-      ]
-    },
-    {
-      "id": "G30",
-      "rank": 31,
-      "count": 11,
-      "incidence_percent": 0.11,
-      "members": [
-        "Kl4i_0029"
-      ]
-    },
-    {
-      "id": "G31",
-      "rank": 32,
-      "count": 10,
-      "incidence_percent": 0.1,
-      "members": [
-        "Kl4i_0070"
-      ]
-    },
-    {
-      "id": "G32",
-      "rank": 33,
-      "count": 9,
-      "incidence_percent": 0.09,
-      "members": [
-        "Kl4i_0034"
-      ]
-    },
-    {
-      "id": "G33",
-      "rank": 34,
-      "count": 9,
-      "incidence_percent": 0.09,
-      "members": [
-        "Kl4i_0040"
-      ]
-    },
-    {
-      "id": "G34",
-      "rank": 35,
-      "count": 9,
-      "incidence_percent": 0.09,
-      "members": [
-        "Kl4i_0069"
-      ]
-    },
-    {
-      "id": "G35",
-      "rank": 36,
-      "count": 8,
-      "incidence_percent": 0.08,
-      "members": [
-        "Kl4i_0020"
-      ]
-    },
-    {
-      "id": "G36",
-      "rank": 37,
-      "count": 8,
-      "incidence_percent": 0.08,
-      "members": [
-        "Kl4i_0068"
-      ]
-    },
-    {
-      "id": "G37",
-      "rank": 38,
-      "count": 7,
-      "incidence_percent": 0.07,
-      "members": [
-        "Kl4i_0025"
-      ]
-    },
-    {
-      "id": "G38",
-      "rank": 39,
-      "count": 6,
-      "incidence_percent": 0.06,
-      "members": [
-        "Kl4i_0047"
-      ]
-    },
-    {
-      "id": "G39",
-      "rank": 40,
-      "count": 6,
-      "incidence_percent": 0.06,
-      "members": [
-        "Kl4i_0066"
-      ]
-    },
-    {
-      "id": "G40",
-      "rank": 41,
-      "count": 5,
-      "incidence_percent": 0.05,
-      "members": [
-        "Kl4i_0044"
-      ]
-    },
-    {
-      "id": "G41",
-      "rank": 42,
-      "count": 5,
-      "incidence_percent": 0.05,
-      "members": [
-        "Kl4i_0049"
-      ]
-    },
-    {
-      "id": "G42",
-      "rank": 43,
-      "count": 5,
-      "incidence_percent": 0.05,
-      "members": [
-        "Kl4i_0061"
-      ]
-    },
-    {
-      "id": "G43",
-      "rank": 44,
-      "count": 4,
-      "incidence_percent": 0.04,
-      "members": [
-        "Kl4i_0037"
-      ]
-    },
-    {
-      "id": "G44",
-      "rank": 45,
-      "count": 4,
-      "incidence_percent": 0.04,
-      "members": [
-        "Kl4i_0063"
-      ]
-    },
-    {
-      "id": "G45",
-      "rank": 46,
-      "count": 4,
-      "incidence_percent": 0.04,
-      "members": [
-        "Kl4i_0065"
-      ]
-    },
-    {
-      "id": "G46",
-      "rank": 47,
-      "count": 4,
-      "incidence_percent": 0.04,
-      "members": [
-        "Kl4i_0072"
-      ]
-    },
-    {
-      "id": "G47",
-      "rank": 48,
-      "count": 3,
-      "incidence_percent": 0.03,
-      "members": [
-        "Kl4i_0016"
-      ]
-    },
-    {
-      "id": "G48",
-      "rank": 49,
-      "count": 3,
-      "incidence_percent": 0.03,
-      "members": [
-        "Kl4i_0017"
-      ]
-    },
-    {
-      "id": "G49",
-      "rank": 50,
-      "count": 3,
-      "incidence_percent": 0.03,
-      "members": [
-        "Kl4i_0030"
-      ]
-    },
-    {
-      "id": "G50",
-      "rank": 51,
-      "count": 3,
-      "incidence_percent": 0.03,
-      "members": [
-        "Kl4i_0038"
-      ]
-    },
-    {
-      "id": "G51",
-      "rank": 52,
-      "count": 3,
-      "incidence_percent": 0.03,
-      "members": [
-        "Kl4i_0071"
-      ]
-    },
-    {
-      "id": "G52",
-      "rank": 53,
-      "count": 2,
-      "incidence_percent": 0.02,
-      "members": [
-        "Kl4i_0033"
-      ]
-    },
-    {
-      "id": "G53",
-      "rank": 54,
-      "count": 2,
-      "incidence_percent": 0.02,
-      "members": [
-        "Kl4i_0039"
-      ]
-    },
-    {
-      "id": "G54",
-      "rank": 55,
-      "count": 2,
-      "incidence_percent": 0.02,
-      "members": [
-        "Kl4i_0052"
-      ]
-    },
-    {
-      "id": "G55",
-      "rank": 56,
-      "count": 2,
-      "incidence_percent": 0.02,
-      "members": [
-        "Kl4i_0074"
-      ]
-    },
-    {
-      "id": "G56",
-      "rank": 57,
-      "count": 2,
-      "incidence_percent": 0.02,
-      "members": [
-        "Kl4i_0075"
-      ]
-    },
-    {
-      "id": "G57",
-      "rank": 58,
-      "count": 1,
-      "incidence_percent": 0.01,
-      "members": [
-        "Kl4i_0018"
-      ]
-    },
-    {
-      "id": "G58",
-      "rank": 59,
-      "count": 1,
-      "incidence_percent": 0.01,
-      "members": [
-        "Kl4i_0022"
-      ]
-    },
-    {
-      "id": "G59",
-      "rank": 60,
-      "count": 1,
-      "incidence_percent": 0.01,
-      "members": [
-        "Kl4i_0024"
-      ]
-    },
-    {
-      "id": "G60",
-      "rank": 61,
-      "count": 1,
-      "incidence_percent": 0.01,
-      "members": [
-        "Kl4i_0036"
-      ]
-    },
-    {
-      "id": "G61",
-      "rank": 62,
-      "count": 1,
-      "incidence_percent": 0.01,
-      "members": [
-        "Kl4i_0041"
-      ]
-    },
-    {
-      "id": "G62",
-      "rank": 63,
-      "count": 1,
-      "incidence_percent": 0.01,
-      "members": [
-        "Kl4i_0048"
-      ]
-    },
-    {
-      "id": "G63",
-      "rank": 64,
-      "count": 1,
-      "incidence_percent": 0.01,
-      "members": [
-        "Kl4i_0050"
-      ]
-    },
-    {
-      "id": "G64",
-      "rank": 65,
-      "count": 1,
-      "incidence_percent": 0.01,
-      "members": [
-        "Kl4i_0051"
-      ]
-    },
-    {
-      "id": "G65",
-      "rank": 66,
-      "count": 1,
-      "incidence_percent": 0.01,
-      "members": [
-        "Kl4i_0053"
-      ]
-    },
-    {
-      "id": "G66",
-      "rank": 67,
-      "count": 1,
-      "incidence_percent": 0.01,
-      "members": [
-        "Kl4i_0054"
-      ]
-    },
-    {
-      "id": "G67",
-      "rank": 68,
-      "count": 1,
-      "incidence_percent": 0.01,
-      "members": [
-        "Kl4i_0055"
-      ]
-    },
-    {
-      "id": "G68",
-      "rank": 69,
-      "count": 1,
-      "incidence_percent": 0.01,
-      "members": [
-        "Kl4i_0056"
-      ]
-    },
-    {
-      "id": "G69",
-      "rank": 70,
-      "count": 1,
-      "incidence_percent": 0.01,
-      "members": [
-        "Kl4i_0058"
-      ]
-    },
-    {
-      "id": "G70",
-      "rank": 71,
-      "count": 1,
-      "incidence_percent": 0.01,
-      "members": [
-        "Kl4i_0059"
-      ]
-    },
-    {
-      "id": "G71",
-      "rank": 72,
-      "count": 1,
-      "incidence_percent": 0.01,
-      "members": [
-        "Kl4i_0060"
-      ]
-    },
-    {
-      "id": "G72",
-      "rank": 73,
-      "count": 1,
-      "incidence_percent": 0.01,
-      "members": [
-        "Kl4i_0062"
-      ]
-    },
-    {
-      "id": "G73",
-      "rank": 74,
-      "count": 1,
-      "incidence_percent": 0.01,
-      "members": [
-        "Kl4i_0064"
-      ]
-    },
-    {
-      "id": "G74",
-      "rank": 75,
-      "count": 1,
-      "incidence_percent": 0.01,
-      "members": [
+        "Kl4i_0058",
+        "Kl4i_0059",
+        "Kl4i_0060",
+        "Kl4i_0061",
+        "Kl4i_0062",
+        "Kl4i_0063",
+        "Kl4i_0066",
+        "Kl4i_0068",
+        "Kl4i_0071",
+        "Kl4i_0072",
         "Kl4i_0073"
       ]
     }
@@ -24506,7 +23955,7 @@
       ],
       "image": "images/P001_Kl4i_0002.png",
       "image_sha256": "50a77745c6a721a1370ffd6f79e40e86824b8dcfa7d05ea2f6ba96fa82860d51",
-      "group_id": "G1",
+      "group_id": "G0",
       "rank": 2
     },
     {
@@ -35604,7 +35053,7 @@
       ],
       "image": "images/P002_Kl4i_0012.png",
       "image_sha256": "6804dad07e3af3e61f5ace838a6e55a6ac7003b32ea29d7c61e61a810d55781e",
-      "group_id": "G2",
+      "group_id": "G1",
       "rank": 3
     },
     {
@@ -46401,7 +45850,7 @@
       ],
       "image": "images/P003_Kl4i_0010.png",
       "image_sha256": "7cfc0c263b738c683e4d44af286124589cbe4b1375a1e4697282356f75cf5091",
-      "group_id": "G3",
+      "group_id": "G1",
       "rank": 4
     },
     {
@@ -51178,7 +50627,7 @@
       ],
       "image": "images/P004_Kl4i_0008.png",
       "image_sha256": "dd9bae7a90172f50f4d2e69282401c2f23d8bad7dbd4049069664b1b369d7713",
-      "group_id": "G4",
+      "group_id": "G1",
       "rank": 5
     },
     {
@@ -55269,7 +54718,7 @@
       ],
       "image": "images/P005_Kl4i_0014.png",
       "image_sha256": "1c0e1a3392ce241d465fac501f214536e55a3aa2567c117042d81c9ca73ee80c",
-      "group_id": "G5",
+      "group_id": "G1",
       "rank": 6
     },
     {
@@ -59178,7 +58627,7 @@
       ],
       "image": "images/P006_Kl4i_0001.png",
       "image_sha256": "e5a283c1601111231be8591056d94913fc22a2f1c2b1040a9178b38c601621f3",
-      "group_id": "G6",
+      "group_id": "G0",
       "rank": 7
     },
     {
@@ -62772,7 +62221,7 @@
       ],
       "image": "images/P007_Kl4i_0005.png",
       "image_sha256": "f579b4d079c413a9d3cda122cb7e8b0b51ae9448dee9efb3ae31d34e577c5537",
-      "group_id": "G7",
+      "group_id": "G0",
       "rank": 8
     },
     {
@@ -63328,7 +62777,7 @@
       ],
       "image": "images/P008_Kl4i_0007.png",
       "image_sha256": "7a02acf62cb696b5b7067cdbce3edc31f47c2b8f370c8625275bcc258e73722c",
-      "group_id": "G8",
+      "group_id": "G1",
       "rank": 9
     },
     {
@@ -63806,7 +63255,7 @@
         9704
       ],
       "source_trial": 794,
-      "group_id": "G9",
+      "group_id": "G0",
       "display_pose_id": 9,
       "label": "P009",
       "rank": 10,
@@ -64272,7 +63721,7 @@
       ],
       "image": "images/P010_Kl4i_0015.png",
       "image_sha256": "73853e75c9b7f03e3319c0c501b4058fd82cbbab16763da513dce6179938c6df",
-      "group_id": "G10",
+      "group_id": "G1",
       "rank": 11
     },
     {
@@ -64666,7 +64115,7 @@
         9962
       ],
       "source_trial": 326,
-      "group_id": "G11",
+      "group_id": "G0",
       "display_pose_id": 11,
       "label": "P011",
       "rank": 12,
@@ -65040,7 +64489,7 @@
         9976
       ],
       "source_trial": 160,
-      "group_id": "G12",
+      "group_id": "G1",
       "display_pose_id": 12,
       "label": "P012",
       "rank": 13,
@@ -65407,7 +64856,7 @@
         9975
       ],
       "source_trial": 164,
-      "group_id": "G13",
+      "group_id": "G1",
       "display_pose_id": 13,
       "label": "P013",
       "rank": 14,
@@ -65789,7 +65238,7 @@
       ],
       "image": "images/P014_Kl4i_0006.png",
       "image_sha256": "2eb186b86a371e381f0d3b65a92a7cb6554f3ea1bbdf2609924707a686ef209b",
-      "group_id": "G14",
+      "group_id": "G2",
       "rank": 15
     },
     {
@@ -66093,7 +65542,7 @@
       ],
       "image": "images/P015_Kl4i_0009.png",
       "image_sha256": "f64f306c984981abfe7d19145ce5c415e035fb0fefac87bd0d7242c6a54b4274",
-      "group_id": "G15",
+      "group_id": "G0",
       "rank": 16
     },
     {
@@ -66390,7 +65839,7 @@
       ],
       "image": "images/P016_Kl4i_0011.png",
       "image_sha256": "eabd89d41ed41a419f466f46c159f5ac74aac4e3c1c88aa0932d6f295d211b87",
-      "group_id": "G16",
+      "group_id": "G0",
       "rank": 17
     },
     {
@@ -66630,7 +66079,7 @@
         9978
       ],
       "source_trial": 250,
-      "group_id": "G17",
+      "group_id": "G2",
       "display_pose_id": 17,
       "label": "P017",
       "rank": 18,
@@ -66928,7 +66377,7 @@
       ],
       "image": "images/P018_Kl4i_0004.png",
       "image_sha256": "d0eb857b974ac25a835588e4d4b591cb3665d8f47d53f1b94f103c7c7456b4a3",
-      "group_id": "G18",
+      "group_id": "G1",
       "rank": 19
     },
     {
@@ -67190,7 +66639,7 @@
       ],
       "image": "images/P019_Kl4i_0013.png",
       "image_sha256": "11f4c8a8416e51705463ed6d93c9356d36f8b649c9e6434fd096139aefe8bf85",
-      "group_id": "G19",
+      "group_id": "G0",
       "rank": 20
     },
     {
@@ -67381,7 +66830,7 @@
         9974
       ],
       "source_trial": 148,
-      "group_id": "G20",
+      "group_id": "G3",
       "display_pose_id": 20,
       "label": "P020",
       "rank": 21,
@@ -67594,7 +67043,7 @@
         9827
       ],
       "source_trial": 1228,
-      "group_id": "G21",
+      "group_id": "G1",
       "display_pose_id": 21,
       "label": "P021",
       "rank": 22,
@@ -67793,7 +67242,7 @@
         9968
       ],
       "source_trial": 1001,
-      "group_id": "G22",
+      "group_id": "G2",
       "display_pose_id": 22,
       "label": "P022",
       "rank": 23,
@@ -67971,7 +67420,7 @@
         9630
       ],
       "source_trial": 895,
-      "group_id": "G23",
+      "group_id": "G2",
       "display_pose_id": 23,
       "label": "P023",
       "rank": 24,
@@ -68142,7 +67591,7 @@
         9254
       ],
       "source_trial": 759,
-      "group_id": "G24",
+      "group_id": "G3",
       "display_pose_id": 24,
       "label": "P024",
       "rank": 25,
@@ -68306,7 +67755,7 @@
         9000
       ],
       "source_trial": 757,
-      "group_id": "G25",
+      "group_id": "G3",
       "display_pose_id": 25,
       "label": "P025",
       "rank": 26,
@@ -68463,7 +67912,7 @@
         9871
       ],
       "source_trial": 275,
-      "group_id": "G26",
+      "group_id": "G4",
       "display_pose_id": 26,
       "label": "P026",
       "rank": 27,
@@ -68620,7 +68069,7 @@
         9660
       ],
       "source_trial": 145,
-      "group_id": "G27",
+      "group_id": "G0",
       "display_pose_id": 27,
       "label": "P027",
       "rank": 28,
@@ -68763,7 +68212,7 @@
         9311
       ],
       "source_trial": 1692,
-      "group_id": "G28",
+      "group_id": "G4",
       "display_pose_id": 28,
       "label": "P028",
       "rank": 29,
@@ -68899,7 +68348,7 @@
         9947
       ],
       "source_trial": 498,
-      "group_id": "G29",
+      "group_id": "G3",
       "display_pose_id": 29,
       "label": "P029",
       "rank": 30,
@@ -69035,7 +68484,7 @@
         9282
       ],
       "source_trial": 1034,
-      "group_id": "G30",
+      "group_id": "G1",
       "display_pose_id": 30,
       "label": "P030",
       "rank": 31,
@@ -69164,7 +68613,7 @@
         8606
       ],
       "source_trial": 1087,
-      "group_id": "G31",
+      "group_id": "G0",
       "display_pose_id": 31,
       "label": "P031",
       "rank": 32,
@@ -69286,7 +68735,7 @@
         9352
       ],
       "source_trial": 1212,
-      "group_id": "G32",
+      "group_id": "G3",
       "display_pose_id": 32,
       "label": "P032",
       "rank": 33,
@@ -69408,7 +68857,7 @@
         9074
       ],
       "source_trial": 1378,
-      "group_id": "G33",
+      "group_id": "G1",
       "display_pose_id": 33,
       "label": "P033",
       "rank": 34,
@@ -69530,7 +68979,7 @@
         9633
       ],
       "source_trial": 2503,
-      "group_id": "G34",
+      "group_id": "G4",
       "display_pose_id": 34,
       "label": "P034",
       "rank": 35,
@@ -69645,7 +69094,7 @@
         9676
       ],
       "source_trial": 1053,
-      "group_id": "G35",
+      "group_id": "G1",
       "display_pose_id": 35,
       "label": "P035",
       "rank": 36,
@@ -69760,7 +69209,7 @@
         9307
       ],
       "source_trial": 1262,
-      "group_id": "G36",
+      "group_id": "G5",
       "display_pose_id": 36,
       "label": "P036",
       "rank": 37,
@@ -69868,7 +69317,7 @@
         8998
       ],
       "source_trial": 699,
-      "group_id": "G37",
+      "group_id": "G0",
       "display_pose_id": 37,
       "label": "P037",
       "rank": 38,
@@ -69969,7 +69418,7 @@
         4725
       ],
       "source_trial": 719,
-      "group_id": "G38",
+      "group_id": "G2",
       "display_pose_id": 38,
       "label": "P038",
       "rank": 39,
@@ -70070,7 +69519,7 @@
         8945
       ],
       "source_trial": 542,
-      "group_id": "G39",
+      "group_id": "G5",
       "display_pose_id": 39,
       "label": "P039",
       "rank": 40,
@@ -70164,7 +69613,7 @@
         9504
       ],
       "source_trial": 4785,
-      "group_id": "G40",
+      "group_id": "G2",
       "display_pose_id": 40,
       "label": "P040",
       "rank": 41,
@@ -70258,7 +69707,7 @@
         9155
       ],
       "source_trial": 1589,
-      "group_id": "G41",
+      "group_id": "G2",
       "display_pose_id": 41,
       "label": "P041",
       "rank": 42,
@@ -70352,7 +69801,7 @@
         9012
       ],
       "source_trial": 2148,
-      "group_id": "G42",
+      "group_id": "G5",
       "display_pose_id": 42,
       "label": "P042",
       "rank": 43,
@@ -70439,7 +69888,7 @@
         9621
       ],
       "source_trial": 2969,
-      "group_id": "G43",
+      "group_id": "G3",
       "display_pose_id": 43,
       "label": "P043",
       "rank": 44,
@@ -70526,7 +69975,7 @@
         9891
       ],
       "source_trial": 743,
-      "group_id": "G44",
+      "group_id": "G5",
       "display_pose_id": 44,
       "label": "P044",
       "rank": 45,
@@ -70613,7 +70062,7 @@
         7437
       ],
       "source_trial": 3556,
-      "group_id": "G45",
+      "group_id": "G4",
       "display_pose_id": 45,
       "label": "P045",
       "rank": 46,
@@ -70700,7 +70149,7 @@
         7708
       ],
       "source_trial": 1196,
-      "group_id": "G46",
+      "group_id": "G5",
       "display_pose_id": 46,
       "label": "P046",
       "rank": 47,
@@ -70780,7 +70229,7 @@
         6590
       ],
       "source_trial": 1750,
-      "group_id": "G47",
+      "group_id": "G4",
       "display_pose_id": 47,
       "label": "P047",
       "rank": 48,
@@ -70860,7 +70309,7 @@
         8906
       ],
       "source_trial": 2025,
-      "group_id": "G48",
+      "group_id": "G4",
       "display_pose_id": 48,
       "label": "P048",
       "rank": 49,
@@ -70940,7 +70389,7 @@
         8769
       ],
       "source_trial": 2319,
-      "group_id": "G49",
+      "group_id": "G3",
       "display_pose_id": 49,
       "label": "P049",
       "rank": 50,
@@ -71020,7 +70469,7 @@
         7424
       ],
       "source_trial": 1223,
-      "group_id": "G50",
+      "group_id": "G3",
       "display_pose_id": 50,
       "label": "P050",
       "rank": 51,
@@ -71100,7 +70549,7 @@
         7160
       ],
       "source_trial": 3285,
-      "group_id": "G51",
+      "group_id": "G5",
       "display_pose_id": 51,
       "label": "P051",
       "rank": 52,
@@ -71173,7 +70622,7 @@
         8602
       ],
       "source_trial": 389,
-      "group_id": "G52",
+      "group_id": "G3",
       "display_pose_id": 52,
       "label": "P052",
       "rank": 53,
@@ -71246,7 +70695,7 @@
         640
       ],
       "source_trial": 480,
-      "group_id": "G53",
+      "group_id": "G3",
       "display_pose_id": 53,
       "label": "P053",
       "rank": 54,
@@ -71319,7 +70768,7 @@
         5930
       ],
       "source_trial": 225,
-      "group_id": "G54",
+      "group_id": "G2",
       "display_pose_id": 54,
       "label": "P054",
       "rank": 55,
@@ -71392,7 +70841,7 @@
         2493
       ],
       "source_trial": 1204,
-      "group_id": "G55",
+      "group_id": "G0",
       "display_pose_id": 55,
       "label": "P055",
       "rank": 56,
@@ -71465,7 +70914,7 @@
         7808
       ],
       "source_trial": 2198,
-      "group_id": "G56",
+      "group_id": "G4",
       "display_pose_id": 56,
       "label": "P056",
       "rank": 57,
@@ -71531,7 +70980,7 @@
         4455
       ],
       "source_trial": 4455,
-      "group_id": "G57",
+      "group_id": "G4",
       "display_pose_id": 57,
       "label": "P057",
       "rank": 58,
@@ -71597,7 +71046,7 @@
         5900
       ],
       "source_trial": 5900,
-      "group_id": "G58",
+      "group_id": "G4",
       "display_pose_id": 58,
       "label": "P058",
       "rank": 59,
@@ -71663,7 +71112,7 @@
         5513
       ],
       "source_trial": 5513,
-      "group_id": "G59",
+      "group_id": "G3",
       "display_pose_id": 59,
       "label": "P059",
       "rank": 60,
@@ -71729,7 +71178,7 @@
         4175
       ],
       "source_trial": 4175,
-      "group_id": "G60",
+      "group_id": "G3",
       "display_pose_id": 60,
       "label": "P060",
       "rank": 61,
@@ -71795,7 +71244,7 @@
         3445
       ],
       "source_trial": 3445,
-      "group_id": "G61",
+      "group_id": "G3",
       "display_pose_id": 61,
       "label": "P061",
       "rank": 62,
@@ -71861,7 +71310,7 @@
         8185
       ],
       "source_trial": 8185,
-      "group_id": "G62",
+      "group_id": "G2",
       "display_pose_id": 62,
       "label": "P062",
       "rank": 63,
@@ -71927,7 +71376,7 @@
         1429
       ],
       "source_trial": 1429,
-      "group_id": "G63",
+      "group_id": "G2",
       "display_pose_id": 63,
       "label": "P063",
       "rank": 64,
@@ -71993,7 +71442,7 @@
         7371
       ],
       "source_trial": 7371,
-      "group_id": "G64",
+      "group_id": "G2",
       "display_pose_id": 64,
       "label": "P064",
       "rank": 65,
@@ -72059,7 +71508,7 @@
         5649
       ],
       "source_trial": 5649,
-      "group_id": "G65",
+      "group_id": "G2",
       "display_pose_id": 65,
       "label": "P065",
       "rank": 66,
@@ -72125,7 +71574,7 @@
         7950
       ],
       "source_trial": 7950,
-      "group_id": "G66",
+      "group_id": "G2",
       "display_pose_id": 66,
       "label": "P066",
       "rank": 67,
@@ -72191,7 +71640,7 @@
         6979
       ],
       "source_trial": 6979,
-      "group_id": "G67",
+      "group_id": "G2",
       "display_pose_id": 67,
       "label": "P067",
       "rank": 68,
@@ -72257,7 +71706,7 @@
         7420
       ],
       "source_trial": 7420,
-      "group_id": "G68",
+      "group_id": "G2",
       "display_pose_id": 68,
       "label": "P068",
       "rank": 69,
@@ -72323,7 +71772,7 @@
         863
       ],
       "source_trial": 863,
-      "group_id": "G69",
+      "group_id": "G5",
       "display_pose_id": 69,
       "label": "P069",
       "rank": 70,
@@ -72389,7 +71838,7 @@
         8893
       ],
       "source_trial": 8893,
-      "group_id": "G70",
+      "group_id": "G5",
       "display_pose_id": 70,
       "label": "P070",
       "rank": 71,
@@ -72455,7 +71904,7 @@
         8389
       ],
       "source_trial": 8389,
-      "group_id": "G71",
+      "group_id": "G5",
       "display_pose_id": 71,
       "label": "P071",
       "rank": 72,
@@ -72521,7 +71970,7 @@
         4586
       ],
       "source_trial": 4586,
-      "group_id": "G72",
+      "group_id": "G5",
       "display_pose_id": 72,
       "label": "P072",
       "rank": 73,
@@ -72587,7 +72036,7 @@
         3376
       ],
       "source_trial": 3376,
-      "group_id": "G73",
+      "group_id": "G1",
       "display_pose_id": 73,
       "label": "P073",
       "rank": 74,
@@ -72653,7 +72102,7 @@
         9457
       ],
       "source_trial": 9457,
-      "group_id": "G74",
+      "group_id": "G5",
       "display_pose_id": 74,
       "label": "P074",
       "rank": 75,
@@ -72692,5 +72141,21 @@
       "image": "images/P074_Kl4i_0073.png",
       "image_sha256": "d1ea6cc66cbc4e8f5f98881a4698d6e8df1c31452584dfe95c45e7fe753abc15"
     }
-  ]
+  ],
+  "grouping_update": {
+    "simulator_revision": "e572835fffac9d88d171aa83f5a6b3e5bf7cd1c4",
+    "source_catalogue_commit": "3949324c526bd9ed7e5fe2f707e3a8deca292a88",
+    "previous_catalogue_sha256": "ee9651d221d9d61d5ee597cde95db0e56c9570c429101a405caf4dfa264bfb1e",
+    "modules_sha256": {
+      "grouping.py": "f8ad8377f33da2ea0cc78e31491493515a27e374a62cd03e9fbd9bb21aee9bc4",
+      "rounded_grouping.py": "698570e96a9697864785ae1d0b90f967e9bed4515c7d7a6a1d9dd7993f083bfa",
+      "round_geometry.py": "742e9df8b3e37b84cc1cebcecb614ef0f3fac28902195b00b0e1ad372b25da4c",
+      "physical_allocation.py": "0b6b3a032d6b33a226cd59437cecc389e0dcb6ac27ff6cacded4b16bcf6c4d4c"
+    },
+    "builder_sha256": "060ed8c687f212b5d4c4d05067a5bdbbf4ca8ed7334f4aa87800fc8a06600ad2",
+    "rule": "geometry-rounded-support-families-v2",
+    "reference_dataset": "older moving 10000-drop catalogue; one shared support rule",
+    "additional_drop_trials": 0,
+    "additional_disturbance_trials": 0
+  }
 }

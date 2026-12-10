@@ -4,6 +4,8 @@
 
 **10,000 moving-belt drops**. 8,900 settled at the virtual exit. The catalogue contains 5 geometric groups across 126 observed orientations.
 
+The families use `geometry-rounded-support-families-v2`, the same geometry-derived axis and flat/end support rule used for all rounded workpieces. Axial clocking does not split a family; axis direction and distinct flat/end contacts remain significant. Applying this rule to the 126 saved orientations retains the same five families, representatives and previews. All 10,000 native drops and the 577 ambiguous settled observations are unchanged; no simulations were repeated. [Grouping evidence](grouping_evidence.json) · [Classification provenance](classification.json).
+
 | Pose | Group | Preview | Drops | Incidence | Source orientations |
 | --- | ---: | --- | ---: | ---: | ---: |
 | Pose 0 | 0 | ![Pose 0](images/P000_Connector_0005.png) | 4,097 | 40.97% | 52 |

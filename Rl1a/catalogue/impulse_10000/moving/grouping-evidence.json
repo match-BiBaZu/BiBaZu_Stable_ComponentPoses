@@ -1,10 +1,10 @@
 {
-  "model": "geometry-rounded-support-families-v1",
+  "model": "geometry-rounded-support-families-v2",
   "geometry": {
     "model": "geometry-rounded-large-features-v1",
     "axis_part": [
-      1.0699036151272916e-09,
-      2.0807453537940997e-09,
+      1.0699036151272784e-09,
+      2.0807454927701487e-09,
       1.0
     ],
     "directed_axis": true,
@@ -66,17 +66,17 @@
       [
         [
           -0.9999999999999998,
-          -1.3081281202255978e-10,
-          2.139807230526771e-09
+          -1.3081281202255947e-10,
+          2.1398072305267442e-09
         ],
         [
-          1.3081282092734767e-10,
+          1.3081282092734798e-10,
           -0.9999999999999998,
-          4.161490707448241e-09
+          4.1614909854003385e-09
         ],
         [
-          2.1398072299823944e-09,
-          4.161490707728156e-09,
+          2.1398072299823676e-09,
+          4.161490985680253e-09,
           0.9999999999999998
         ]
       ]
@@ -379,25 +379,25 @@
       2.7971433011903883
     ],
     "internal_radial_mass_offset_part_mm": [
-      4.9450567131093756e-08,
-      1.3286259170162125e-07,
+      4.9450567131093795e-08,
+      1.3286259131288533e-07,
       -4.440892098500626e-16
     ],
-    "internal_radial_mass_offset_mm": 1.4176680451804832e-07,
+    "internal_radial_mass_offset_mm": 1.4176680415372846e-07,
     "significant_internal_eccentricity": false,
     "axis_origin_source_mm": [
       14.999999955883569,
-      14.999999773479583,
-      42.49999999697894
+      14.999999773479589,
+      42.499999996978936
     ],
     "center_mass_offset_from_axis_part": [
-      2.8684306398701928e-08,
-      1.9722204005990689e-07,
+      2.868430639870188e-08,
+      1.9722203513512874e-07,
       -4.440892098500626e-16
     ],
-    "radial_mass_offset_mm": 1.99297071024554e-07,
+    "radial_mass_offset_mm": 1.9929706615105143e-07,
     "significant_eccentricity": false,
-    "axial_mass_offset_mm": -2.9090794941251517,
+    "axial_mass_offset_mm": -2.9090794941251445,
     "end_flip_error_mm": null,
     "end_flip_surface_error_mm": null,
     "circle_radius_mm": 14.999999908288315,
@@ -406,60 +406,60 @@
     "axial_radius_profile": [
       {
         "axial_fraction": 0.0,
-        "radius_mm": 15.03776495761419
+        "radius_mm": 15.037765082267104
       },
       {
         "axial_fraction": 0.125,
-        "radius_mm": 14.82357975823856
+        "radius_mm": 14.823579758238559
       },
       {
         "axial_fraction": 0.25,
-        "radius_mm": 14.49056724516112
+        "radius_mm": 14.490567245161118
       },
       {
         "axial_fraction": 0.375,
-        "radius_mm": 14.15787029663896
+        "radius_mm": 14.157870296638956
       },
       {
         "axial_fraction": 0.5,
-        "radius_mm": 13.825511693915924
+        "radius_mm": 13.825511693915919
       },
       {
         "axial_fraction": 0.625,
-        "radius_mm": 13.493516438386221
+        "radius_mm": 13.493516438386216
       },
       {
         "axial_fraction": 0.75,
-        "radius_mm": 13.161912025220017
+        "radius_mm": 13.16191202522001
       },
       {
         "axial_fraction": 0.875,
-        "radius_mm": 12.830728757888314
+        "radius_mm": 12.830728757888306
       },
       {
         "axial_fraction": 1.0,
-        "radius_mm": 12.500000109658307
+        "radius_mm": 12.5000001096583
       }
     ],
     "rounded_arc_fraction": 1.0,
     "rounded_arc_degrees": 360.00020184339917,
     "rounded_boundary_coverage_fraction": 1.0,
     "unexplained_boundary_fraction": 0.0,
-    "circle_fit_residual_mm": 3.7138388516869523e-07,
+    "circle_fit_residual_mm": 3.713838852321365e-07,
     "axis_basis_part": [
       [
         1.0,
         0.0,
-        1.0699036151272916e-09
+        1.0699036151272784e-09
       ],
       [
-        -2.2261969761836226e-18,
+        -2.2261971248745725e-18,
         1.0,
-        2.0807453537940997e-09
+        2.0807454927701487e-09
       ],
       [
-        -1.0699036151272916e-09,
-        -2.0807453537940997e-09,
+        -1.0699036151272784e-09,
+        -2.0807454927701487e-09,
         1.0
       ]
     ],
@@ -531,7 +531,7 @@
       "axis_chute": [
         0.9937845816247993,
         -0.0933573535295104,
-        -0.060635054768577716
+        -0.06063505476857758
       ],
       "support_signature": [
         "rounded",
@@ -566,7 +566,7 @@
       "axis_chute": [
         -0.9938021110432215,
         -0.09322467681747963,
-        -0.06055182671326616
+        -0.06055182671326602
       ],
       "support_signature": [
         "rounded",
@@ -600,7 +600,7 @@
     "Rl1a_0003": {
       "axis_chute": [
         0.9938127901021493,
-        -0.06091388324780586,
+        -0.06091388324780572,
         -0.09287430784158916
       ],
       "support_signature": [
@@ -635,7 +635,7 @@
     "Rl1a_0004": {
       "axis_chute": [
         -0.9938301724024151,
-        -0.060891658829528676,
+        -0.060891658829528815,
         -0.09270272006567223
       ],
       "support_signature": [
@@ -669,7 +669,7 @@
     },
     "Rl1a_0005": {
       "axis_chute": [
-        4.455838556284996e-06,
+        4.4558385564239725e-06,
         -0.9956372783644822,
         -0.09330814493447251
       ],
@@ -705,7 +705,7 @@
       "axis_chute": [
         0.0007045576869813892,
         0.9981327447206589,
-        -0.06107804445846459
+        -0.06107804445846445
       ],
       "support_signature": [
         "end:-",
@@ -738,7 +738,7 @@
     },
     "Rl1a_0007": {
       "axis_chute": [
-        0.011343716626117344,
+        0.011343716626117205,
         0.9955623474748012,
         -0.09341805170077942
       ],
@@ -773,8 +773,8 @@
     "Rl1a_0008": {
       "axis_chute": [
         0.998944409579843,
-        -0.030425489130737327,
-        -0.03441447631934063
+        -0.030425489130737223,
+        -0.03441447631934072
       ],
       "support_signature": [
         "rounded",
@@ -807,8 +807,8 @@
     "Rl1a_0009": {
       "axis_chute": [
         -0.9989450239840035,
-        -0.030439361273851877,
-        -0.034384361893731154
+        -0.030439361273851773,
+        -0.034384361893731244
       ],
       "support_signature": [
         "rounded",
@@ -840,9 +840,9 @@
     },
     "Rl1a_0010": {
       "axis_chute": [
-        7.86810134633842e-09,
+        7.868101346341059e-09,
         -0.9981348759131843,
-        -0.0610472725498257
+        -0.06104727254982584
       ],
       "support_signature": [
         "end:+",
@@ -876,7 +876,7 @@
     "Rl1a_0011": {
       "axis_chute": [
         -0.0003447463133878008,
-        -0.061076281100869455,
+        -0.061076281100869594,
         0.9981330417518836
       ],
       "support_signature": [
@@ -911,8 +911,8 @@
     "Rl1a_0012": {
       "axis_chute": [
         0.0007511802853421201,
-        -0.06077967756076374,
-        -0.9981509237203503
+        -0.06077967756076388,
+        -0.9981509237203502
       ],
       "support_signature": [
         "flat:0",
@@ -945,8 +945,8 @@
     },
     "Rl1a_0013": {
       "axis_chute": [
-        -4.100595190937766e-05,
-        -0.03194320231397115,
+        -4.100595190944228e-05,
+        -0.031943202313971034,
         0.99948968486145
       ],
       "support_signature": [
@@ -979,7 +979,7 @@
     },
     "Rl1a_0014": {
       "axis_chute": [
-        -0.011373976014939556,
+        -0.011373976014939417,
         -0.09346274652313959,
         0.9955578073030028
       ],
@@ -1013,7 +1013,7 @@
     },
     "Rl1a_0015": {
       "axis_chute": [
-        9.432515451397504e-06,
+        9.432515451258528e-06,
         -0.09337516306201844,
         -0.995630995316121
       ],
@@ -1081,8 +1081,8 @@
     "Rl1a_0015": 40.74315952072723
   },
   "axis_part": [
-    1.0699036151272916e-09,
-    2.0807453537940997e-09,
+    1.0699036151272784e-09,
+    2.0807454927701487e-09,
     1.0
   ],
   "axis_tolerance_deg": 10.0,
@@ -1093,8 +1093,10 @@
   "barrier_mm": 0.5,
   "max_angle_deg": 60.0,
   "sampling_step_deg": 0.1,
-  "angle_limit_scope": "pairwise axis and significant support features; axial clocking excluded",
+  "angle_limit_scope": "pairwise axis and distinct flat/end supports; axial clocking excluded",
   "energy_barrier_applied": false,
   "recognition_changed": false,
-  "interpretation": "Geometry-derived support equivalence, not a proof of zero energy barrier or exact rotational symmetry."
+  "interpretation": "Geometry-derived support equivalence, not a proof of zero energy barrier or exact rotational symmetry.",
+  "internal_mass_offset_direction_applied": false,
+  "axial_clocking_policy": "ignored within the same axis and flat/end support family"
 }

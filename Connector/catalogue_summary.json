@@ -12,7 +12,7 @@
   "poses": 5,
   "groups": 5,
   "source_orientation_classes": 126,
-  "classification": "scoped-rounded-support-families-v3",
+  "classification": "geometry-rounded-support-families-v2",
   "belt_mode": "running",
   "belt_speed_mm_s": 100.0,
   "belt_speed_variation_mm_s": 3.0,
@@ -23,5 +23,26 @@
     "simulator_commit": "b71a97298109d958b9468448b55b59bba899a907",
     "settings_reference": "f748937da3b7c486696a9ef98198bc107e48c62c",
     "settings_path": "IndustrialComponents/Connector/native_config.json"
+  },
+  "classification_provenance": {
+    "model": "geometry-rounded-support-families-v2",
+    "classifier_commit": "e572835fffac9d88d171aa83f5a6b3e5bf7cd1c4",
+    "classifier_files_sha256": {
+      "grouping.py": "f8ad8377f33da2ea0cc78e31491493515a27e374a62cd03e9fbd9bb21aee9bc4",
+      "rounded_grouping.py": "698570e96a9697864785ae1d0b90f967e9bed4515c7d7a6a1d9dd7993f083bfa",
+      "physical_allocation.py": "0b6b3a032d6b33a226cd59437cecc389e0dcb6ac27ff6cacded4b16bcf6c4d4c",
+      "round_geometry.py": "742e9df8b3e37b84cc1cebcecb614ef0f3fac28902195b00b0e1ad372b25da4c"
+    },
+    "previous_publication_commit": "3949324c526bd9ed7e5fe2f707e3a8deca292a88",
+    "observation": "transport_exit",
+    "source_orientation_classes": 126,
+    "geometric_groups": 5,
+    "ambiguous_settled_trials": 577,
+    "source_orientations_reused": true,
+    "native_trials_rerun": false,
+    "native_physics_records_changed": false,
+    "recognition_changed": false,
+    "source_to_family_mapping_changed": false,
+    "policy": "One geometry-derived axis and flat/end support policy for all rounded workpieces; axial clocking is ignored within a family."
   }
 }

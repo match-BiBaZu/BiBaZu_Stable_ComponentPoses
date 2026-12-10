@@ -1,5 +1,5 @@
 {
-  "model": "geometry-rounded-support-families-v1",
+  "model": "geometry-rounded-support-families-v2",
   "geometry": {
     "model": "geometry-rounded-large-features-v1",
     "axis_part": [
@@ -432,12 +432,12 @@
     "significant_internal_eccentricity": false,
     "axis_origin_source_mm": [
       9.999999626294327,
-      9.99999968336959,
+      9.999999683369595,
       20.0
     ],
     "center_mass_offset_from_axis_part": [
       0.20025053433619178,
-      1.2390533044026597e-09,
+      1.2390479753321415e-09,
       0.0
     ],
     "radial_mass_offset_mm": 0.20025053433619178,
@@ -451,31 +451,31 @@
     "axial_radius_profile": [
       {
         "axial_fraction": 0.0,
-        "radius_mm": 10.000000423500586
+        "radius_mm": 10.000000423500582
       },
       {
         "axial_fraction": 0.125,
-        "radius_mm": 10.000000423500586
+        "radius_mm": 10.000000423500582
       },
       {
         "axial_fraction": 0.25,
-        "radius_mm": 10.000000423500586
+        "radius_mm": 10.000000423500582
       },
       {
         "axial_fraction": 0.375,
-        "radius_mm": 10.000000423500586
+        "radius_mm": 10.000000423500582
       },
       {
         "axial_fraction": 0.5,
-        "radius_mm": 10.000000423500586
+        "radius_mm": 10.000000423500582
       },
       {
         "axial_fraction": 0.625,
-        "radius_mm": 10.000000423500586
+        "radius_mm": 10.000000423500582
       },
       {
         "axial_fraction": 0.75,
-        "radius_mm": 10.000000423500586
+        "radius_mm": 10.000000423500582
       },
       {
         "axial_fraction": 0.875,
@@ -490,7 +490,7 @@
     "rounded_arc_degrees": 360.0002818214878,
     "rounded_boundary_coverage_fraction": 1.0,
     "unexplained_boundary_fraction": 0.0,
-    "circle_fit_residual_mm": 2.407644387266335e-07,
+    "circle_fit_residual_mm": 2.407644393187525e-07,
     "axis_basis_part": [
       [
         1.0,
@@ -6840,7 +6840,7 @@
     0.08506431471781777,
     0.10549212561593854,
     0.3638197329220067,
-    0.3330631049942404
+    0.3330631049931461
   ],
   "observed_heights_mm": {
     "Kk4a_0001": 14.248734250047649,
@@ -7037,8 +7037,10 @@
   "barrier_mm": 0.5,
   "max_angle_deg": 60.0,
   "sampling_step_deg": 0.1,
-  "angle_limit_scope": "pairwise axis and significant support features; axial clocking excluded",
+  "angle_limit_scope": "pairwise axis and distinct flat/end supports; axial clocking excluded",
   "energy_barrier_applied": false,
   "recognition_changed": false,
-  "interpretation": "Geometry-derived support equivalence, not a proof of zero energy barrier or exact rotational symmetry."
+  "interpretation": "Geometry-derived support equivalence, not a proof of zero energy barrier or exact rotational symmetry.",
+  "internal_mass_offset_direction_applied": false,
+  "axial_clocking_policy": "ignored within the same axis and flat/end support family"
 }

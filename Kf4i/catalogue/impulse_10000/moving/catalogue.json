@@ -39,7 +39,7 @@
     "symmetry_symbol": "C1",
     "tolerance_deg": 5.0
   },
-  "model": "geometry-rounded-support-families-v1",
+  "model": "geometry-rounded-support-families-v2",
   "source": {
     "reference_revision": "37258791c28013ef76321456770de902edf7ae43",
     "reference_poses_path": "ImpulseTest/Kf4i/reference_poses.json",
@@ -83,7 +83,8 @@
     "frequency_cutoff_applied": false,
     "disturbance_assessment_performed": false,
     "observation": "transport_exit",
-    "energy_barrier_applied": false
+    "energy_barrier_applied": false,
+    "grouping_selection": "One shared rounded support-family rule: 10-degree complete-link shaft direction, 5-degree wall/belt support matching, distinct geometric flats and ends, with axial clocking and internal mass-offset direction excluded. This is coarse support classification, not exact rotational symmetry or an energy-barrier claim. All source orientations and trial memberships are retained; no new drop or disturbance trials were run."
   },
   "source_drop_group_poses": false,
   "grouping_postprocessing": true,
@@ -93,507 +94,139 @@
     {
       "id": "G0",
       "rank": 1,
-      "count": 746,
-      "incidence_percent": 7.46,
+      "count": 1471,
+      "incidence_percent": 14.71,
       "members": [
+        "Kf4i_0003",
+        "Kf4i_0004",
         "Kf4i_0005",
-        "Kf4i_0040"
+        "Kf4i_0006",
+        "Kf4i_0028",
+        "Kf4i_0030",
+        "Kf4i_0031",
+        "Kf4i_0032",
+        "Kf4i_0034",
+        "Kf4i_0036",
+        "Kf4i_0039",
+        "Kf4i_0040",
+        "Kf4i_0042"
       ]
     },
     {
       "id": "G1",
       "rank": 2,
-      "count": 534,
-      "incidence_percent": 5.34,
+      "count": 1459,
+      "incidence_percent": 14.59,
       "members": [
-        "Kf4i_0008",
-        "Kf4i_0011"
-      ]
-    },
-    {
-      "id": "G2",
-      "rank": 3,
-      "count": 517,
-      "incidence_percent": 5.17,
-      "members": [
+        "Kf4i_0017",
         "Kf4i_0018",
-        "Kf4i_0075"
-      ]
-    },
-    {
-      "id": "G3",
-      "rank": 4,
-      "count": 473,
-      "incidence_percent": 4.73,
-      "members": [
-        "Kf4i_0017"
-      ]
-    },
-    {
-      "id": "G4",
-      "rank": 5,
-      "count": 413,
-      "incidence_percent": 4.13,
-      "members": [
-        "Kf4i_0003",
-        "Kf4i_0004"
-      ]
-    },
-    {
-      "id": "G5",
-      "rank": 6,
-      "count": 411,
-      "incidence_percent": 4.11,
-      "members": [
-        "Kf4i_0029",
-        "Kf4i_0035"
-      ]
-    },
-    {
-      "id": "G6",
-      "rank": 7,
-      "count": 385,
-      "incidence_percent": 3.85,
-      "members": [
-        "Kf4i_0020",
-        "Kf4i_0021"
-      ]
-    },
-    {
-      "id": "G7",
-      "rank": 8,
-      "count": 358,
-      "incidence_percent": 3.58,
-      "members": [
-        "Kf4i_0001"
-      ]
-    },
-    {
-      "id": "G8",
-      "rank": 9,
-      "count": 317,
-      "incidence_percent": 3.17,
-      "members": [
-        "Kf4i_0009",
-        "Kf4i_0061"
-      ]
-    },
-    {
-      "id": "G9",
-      "rank": 10,
-      "count": 230,
-      "incidence_percent": 2.3,
-      "members": [
-        "Kf4i_0038",
-        "Kf4i_0043"
-      ]
-    },
-    {
-      "id": "G10",
-      "rank": 11,
-      "count": 216,
-      "incidence_percent": 2.16,
-      "members": [
-        "Kf4i_0010",
-        "Kf4i_0013"
-      ]
-    },
-    {
-      "id": "G11",
-      "rank": 12,
-      "count": 210,
-      "incidence_percent": 2.1,
-      "members": [
-        "Kf4i_0006"
-      ]
-    },
-    {
-      "id": "G12",
-      "rank": 13,
-      "count": 138,
-      "incidence_percent": 1.38,
-      "members": [
-        "Kf4i_0012",
-        "Kf4i_0015"
-      ]
-    },
-    {
-      "id": "G13",
-      "rank": 14,
-      "count": 95,
-      "incidence_percent": 0.95,
-      "members": [
-        "Kf4i_0007",
-        "Kf4i_0047"
-      ]
-    },
-    {
-      "id": "G14",
-      "rank": 15,
-      "count": 63,
-      "incidence_percent": 0.63,
-      "members": [
-        "Kf4i_0023",
-        "Kf4i_0089"
-      ]
-    },
-    {
-      "id": "G15",
-      "rank": 16,
-      "count": 63,
-      "incidence_percent": 0.63,
-      "members": [
-        "Kf4i_0026",
-        "Kf4i_0027"
-      ]
-    },
-    {
-      "id": "G16",
-      "rank": 17,
-      "count": 45,
-      "incidence_percent": 0.45,
-      "members": [
-        "Kf4i_0058",
-        "Kf4i_0063"
-      ]
-    },
-    {
-      "id": "G17",
-      "rank": 18,
-      "count": 39,
-      "incidence_percent": 0.39,
-      "members": [
-        "Kf4i_0056",
-        "Kf4i_0062"
-      ]
-    },
-    {
-      "id": "G18",
-      "rank": 19,
-      "count": 36,
-      "incidence_percent": 0.36,
-      "members": [
-        "Kf4i_0014",
-        "Kf4i_0059"
-      ]
-    },
-    {
-      "id": "G19",
-      "rank": 20,
-      "count": 35,
-      "incidence_percent": 0.35,
-      "members": [
-        "Kf4i_0002",
-        "Kf4i_0033"
-      ]
-    },
-    {
-      "id": "G20",
-      "rank": 21,
-      "count": 34,
-      "incidence_percent": 0.34,
-      "members": [
-        "Kf4i_0036",
-        "Kf4i_0039"
-      ]
-    },
-    {
-      "id": "G21",
-      "rank": 22,
-      "count": 32,
-      "incidence_percent": 0.32,
-      "members": [
-        "Kf4i_0037",
-        "Kf4i_0041"
-      ]
-    },
-    {
-      "id": "G22",
-      "rank": 23,
-      "count": 30,
-      "incidence_percent": 0.3,
-      "members": [
         "Kf4i_0019",
-        "Kf4i_0077"
-      ]
-    },
-    {
-      "id": "G23",
-      "rank": 24,
-      "count": 29,
-      "incidence_percent": 0.29,
-      "members": [
-        "Kf4i_0016",
-        "Kf4i_0064"
-      ]
-    },
-    {
-      "id": "G24",
-      "rank": 25,
-      "count": 27,
-      "incidence_percent": 0.27,
-      "members": [
-        "Kf4i_0028",
-        "Kf4i_0031"
-      ]
-    },
-    {
-      "id": "G25",
-      "rank": 26,
-      "count": 26,
-      "incidence_percent": 0.26,
-      "members": [
-        "Kf4i_0034"
-      ]
-    },
-    {
-      "id": "G26",
-      "rank": 27,
-      "count": 24,
-      "incidence_percent": 0.24,
-      "members": [
+        "Kf4i_0020",
+        "Kf4i_0021",
+        "Kf4i_0022",
+        "Kf4i_0073",
         "Kf4i_0074",
-        "Kf4i_0076"
-      ]
-    },
-    {
-      "id": "G27",
-      "rank": 28,
-      "count": 20,
-      "incidence_percent": 0.2,
-      "members": [
-        "Kf4i_0024",
-        "Kf4i_0025"
-      ]
-    },
-    {
-      "id": "G28",
-      "rank": 29,
-      "count": 20,
-      "incidence_percent": 0.2,
-      "members": [
-        "Kf4i_0050",
-        "Kf4i_0053"
-      ]
-    },
-    {
-      "id": "G29",
-      "rank": 30,
-      "count": 19,
-      "incidence_percent": 0.19,
-      "members": [
+        "Kf4i_0075",
+        "Kf4i_0076",
+        "Kf4i_0077",
+        "Kf4i_0079",
         "Kf4i_0080",
         "Kf4i_0084"
       ]
     },
     {
-      "id": "G30",
-      "rank": 31,
-      "count": 17,
-      "incidence_percent": 0.17,
+      "id": "G2",
+      "rank": 3,
+      "count": 1399,
+      "incidence_percent": 13.99,
       "members": [
-        "Kf4i_0044",
-        "Kf4i_0072"
-      ]
-    },
-    {
-      "id": "G31",
-      "rank": 32,
-      "count": 14,
-      "incidence_percent": 0.14,
-      "members": [
-        "Kf4i_0030",
-        "Kf4i_0032"
-      ]
-    },
-    {
-      "id": "G32",
-      "rank": 33,
-      "count": 14,
-      "incidence_percent": 0.14,
-      "members": [
-        "Kf4i_0060",
-        "Kf4i_0067"
-      ]
-    },
-    {
-      "id": "G33",
-      "rank": 34,
-      "count": 11,
-      "incidence_percent": 0.11,
-      "members": [
-        "Kf4i_0068"
-      ]
-    },
-    {
-      "id": "G34",
-      "rank": 35,
-      "count": 10,
-      "incidence_percent": 0.1,
-      "members": [
-        "Kf4i_0022",
-        "Kf4i_0079"
-      ]
-    },
-    {
-      "id": "G35",
-      "rank": 36,
-      "count": 9,
-      "incidence_percent": 0.09,
-      "members": [
+        "Kf4i_0008",
+        "Kf4i_0009",
+        "Kf4i_0010",
+        "Kf4i_0011",
+        "Kf4i_0012",
+        "Kf4i_0013",
+        "Kf4i_0014",
+        "Kf4i_0015",
+        "Kf4i_0016",
+        "Kf4i_0056",
         "Kf4i_0057",
-        "Kf4i_0066"
-      ]
-    },
-    {
-      "id": "G36",
-      "rank": 37,
-      "count": 8,
-      "incidence_percent": 0.08,
-      "members": [
-        "Kf4i_0049",
-        "Kf4i_0051"
-      ]
-    },
-    {
-      "id": "G37",
-      "rank": 38,
-      "count": 8,
-      "incidence_percent": 0.08,
-      "members": [
+        "Kf4i_0058",
+        "Kf4i_0059",
+        "Kf4i_0060",
+        "Kf4i_0061",
+        "Kf4i_0062",
+        "Kf4i_0063",
+        "Kf4i_0064",
         "Kf4i_0065",
+        "Kf4i_0066",
+        "Kf4i_0067",
+        "Kf4i_0068",
+        "Kf4i_0069",
         "Kf4i_0070"
       ]
     },
     {
-      "id": "G38",
-      "rank": 39,
-      "count": 6,
-      "incidence_percent": 0.06,
+      "id": "G3",
+      "rank": 4,
+      "count": 1357,
+      "incidence_percent": 13.57,
       "members": [
+        "Kf4i_0001",
+        "Kf4i_0002",
+        "Kf4i_0007",
+        "Kf4i_0023",
+        "Kf4i_0024",
+        "Kf4i_0025",
+        "Kf4i_0026",
+        "Kf4i_0027",
+        "Kf4i_0029",
+        "Kf4i_0033",
+        "Kf4i_0035",
+        "Kf4i_0037",
+        "Kf4i_0038",
+        "Kf4i_0041",
+        "Kf4i_0043",
+        "Kf4i_0044",
+        "Kf4i_0047",
+        "Kf4i_0049",
+        "Kf4i_0050",
+        "Kf4i_0051",
+        "Kf4i_0053",
+        "Kf4i_0055",
+        "Kf4i_0071",
+        "Kf4i_0072",
+        "Kf4i_0088",
+        "Kf4i_0089",
+        "Kf4i_0090"
+      ]
+    },
+    {
+      "id": "G4",
+      "rank": 5,
+      "count": 14,
+      "incidence_percent": 0.14,
+      "members": [
+        "Kf4i_0078",
+        "Kf4i_0081",
+        "Kf4i_0083",
+        "Kf4i_0085",
         "Kf4i_0086",
         "Kf4i_0087"
       ]
     },
     {
-      "id": "G39",
-      "rank": 40,
-      "count": 5,
-      "incidence_percent": 0.05,
+      "id": "G5",
+      "rank": 6,
+      "count": 13,
+      "incidence_percent": 0.13,
       "members": [
-        "Kf4i_0045"
-      ]
-    },
-    {
-      "id": "G40",
-      "rank": 41,
-      "count": 5,
-      "incidence_percent": 0.05,
-      "members": [
-        "Kf4i_0052",
-        "Kf4i_0054"
-      ]
-    },
-    {
-      "id": "G41",
-      "rank": 42,
-      "count": 5,
-      "incidence_percent": 0.05,
-      "members": [
-        "Kf4i_0081",
-        "Kf4i_0083"
-      ]
-    },
-    {
-      "id": "G42",
-      "rank": 43,
-      "count": 3,
-      "incidence_percent": 0.03,
-      "members": [
-        "Kf4i_0055",
-        "Kf4i_0071"
-      ]
-    },
-    {
-      "id": "G43",
-      "rank": 44,
-      "count": 3,
-      "incidence_percent": 0.03,
-      "members": [
-        "Kf4i_0069"
-      ]
-    },
-    {
-      "id": "G44",
-      "rank": 45,
-      "count": 2,
-      "incidence_percent": 0.02,
-      "members": [
+        "Kf4i_0045",
         "Kf4i_0046",
-        "Kf4i_0048"
-      ]
-    },
-    {
-      "id": "G45",
-      "rank": 46,
-      "count": 2,
-      "incidence_percent": 0.02,
-      "members": [
-        "Kf4i_0085"
-      ]
-    },
-    {
-      "id": "G46",
-      "rank": 47,
-      "count": 1,
-      "incidence_percent": 0.01,
-      "members": [
-        "Kf4i_0042"
-      ]
-    },
-    {
-      "id": "G47",
-      "rank": 48,
-      "count": 1,
-      "incidence_percent": 0.01,
-      "members": [
-        "Kf4i_0073"
-      ]
-    },
-    {
-      "id": "G48",
-      "rank": 49,
-      "count": 1,
-      "incidence_percent": 0.01,
-      "members": [
-        "Kf4i_0078"
-      ]
-    },
-    {
-      "id": "G49",
-      "rank": 50,
-      "count": 1,
-      "incidence_percent": 0.01,
-      "members": [
+        "Kf4i_0048",
+        "Kf4i_0052",
+        "Kf4i_0054",
         "Kf4i_0082"
-      ]
-    },
-    {
-      "id": "G50",
-      "rank": 51,
-      "count": 1,
-      "incidence_percent": 0.01,
-      "members": [
-        "Kf4i_0088"
-      ]
-    },
-    {
-      "id": "G51",
-      "rank": 52,
-      "count": 1,
-      "incidence_percent": 0.01,
-      "members": [
-        "Kf4i_0090"
       ]
     }
   ],
@@ -9281,7 +8914,7 @@
       ],
       "image": "images/P001_Kf4i_0018.png",
       "image_sha256": "b06d84c8c9aa995895478b4a66754c50209698df6be5dbf758442ef8204a00d5",
-      "group_id": "G2",
+      "group_id": "G1",
       "rank": 2
     },
     {
@@ -12651,7 +12284,7 @@
       ],
       "image": "images/P002_Kf4i_0017.png",
       "image_sha256": "ad79f2371cddf161d71cbdfb65551b5c2093deefa50675b45517c79b406e5a1f",
-      "group_id": "G3",
+      "group_id": "G1",
       "rank": 3
     },
     {
@@ -15300,7 +14933,7 @@
       ],
       "image": "images/P003_Kf4i_0011.png",
       "image_sha256": "a36ec038500eb603d4e6e952914586f15eb215e8fb7c80acc0d5bb1476e9e084",
-      "group_id": "G1",
+      "group_id": "G2",
       "rank": 4
     },
     {
@@ -17865,7 +17498,7 @@
       ],
       "image": "images/P004_Kf4i_0001.png",
       "image_sha256": "acca1512ae7cbbee91675727d2243395d4fc88054ab68d9664fff61a2b04d9ba",
-      "group_id": "G7",
+      "group_id": "G3",
       "rank": 5
     },
     {
@@ -20073,7 +19706,7 @@
       ],
       "image": "images/P005_Kf4i_0009.png",
       "image_sha256": "0462aeff10d6ca1baa3122139b30f56248a3d36eae6e71a204dec656d85f773e",
-      "group_id": "G8",
+      "group_id": "G2",
       "rank": 6
     },
     {
@@ -21986,7 +21619,7 @@
         9967
       ],
       "source_trial": 129,
-      "group_id": "G5",
+      "group_id": "G3",
       "display_pose_id": 6,
       "label": "P006",
       "rank": 7,
@@ -23838,7 +23471,7 @@
       ],
       "image": "images/P007_Kf4i_0004.png",
       "image_sha256": "89f1eaa9d690d6d63aff63d62c48672dcd057446c6cb29315ed1b8291c973e2e",
-      "group_id": "G4",
+      "group_id": "G0",
       "rank": 8
     },
     {
@@ -25472,7 +25105,7 @@
       ],
       "image": "images/P008_Kf4i_0020.png",
       "image_sha256": "a26b7cfad3ad53e8cafa062b7448a5b1c3eef9b6ac7fa122714eeb996095f558",
-      "group_id": "G6",
+      "group_id": "G1",
       "rank": 9
     },
     {
@@ -27001,7 +26634,7 @@
       ],
       "image": "images/P009_Kf4i_0006.png",
       "image_sha256": "fc2f20c19b93efb6cce09170579ae2870c62b54b5a7fa30b175ffce2f6a979d0",
-      "group_id": "G11",
+      "group_id": "G0",
       "rank": 10
     },
     {
@@ -28208,7 +27841,7 @@
       ],
       "image": "images/P010_Kf4i_0008.png",
       "image_sha256": "5cef3ca8ea2d90e0924cb56cdedd0ea14a55bc8fcec5a3033370555f624501a4",
-      "group_id": "G1",
+      "group_id": "G2",
       "rank": 11
     },
     {
@@ -29401,7 +29034,7 @@
       ],
       "image": "images/P011_Kf4i_0003.png",
       "image_sha256": "f6983cd857914bbd6d414834be12608caad8c131d6a90bdef3794b0381545624",
-      "group_id": "G4",
+      "group_id": "G0",
       "rank": 12
     },
     {
@@ -30580,7 +30213,7 @@
       ],
       "image": "images/P012_Kf4i_0021.png",
       "image_sha256": "d5c60d6f15c6e36cc2635ab4095b7c471bc4160c2af390e432a3f4c192ff45d3",
-      "group_id": "G6",
+      "group_id": "G1",
       "rank": 13
     },
     {
@@ -31590,7 +31223,7 @@
         9975
       ],
       "source_trial": 118,
-      "group_id": "G5",
+      "group_id": "G3",
       "display_pose_id": 13,
       "label": "P013",
       "rank": 14,
@@ -32594,7 +32227,7 @@
         9911
       ],
       "source_trial": 116,
-      "group_id": "G9",
+      "group_id": "G3",
       "display_pose_id": 14,
       "label": "P014",
       "rank": 15,
@@ -33515,7 +33148,7 @@
       ],
       "image": "images/P015_Kf4i_0010.png",
       "image_sha256": "5323499bfd87ece6997736cd9df79ce6cc506fb62c8be4ddddb0d48202db3161",
-      "group_id": "G10",
+      "group_id": "G2",
       "rank": 16
     },
     {
@@ -34260,7 +33893,7 @@
       ],
       "image": "images/P016_Kf4i_0013.png",
       "image_sha256": "a624a49c32313f310b7b8cea567183755d2aacce85b2317f2f7d37082a5951dd",
-      "group_id": "G10",
+      "group_id": "G2",
       "rank": 17
     },
     {
@@ -34948,7 +34581,7 @@
         9912
       ],
       "source_trial": 143,
-      "group_id": "G9",
+      "group_id": "G3",
       "display_pose_id": 17,
       "label": "P017",
       "rank": 18,
@@ -35631,7 +35264,7 @@
       ],
       "image": "images/P018_Kf4i_0012.png",
       "image_sha256": "df367aaa54dacc01626e6729826758296d74774083b84f3ee5c7a9d58fa83fdf",
-      "group_id": "G12",
+      "group_id": "G2",
       "rank": 19
     },
     {
@@ -36145,7 +35778,7 @@
       ],
       "image": "images/P019_Kf4i_0007.png",
       "image_sha256": "0afe2bd57d08465799ba20e71ba7043f7e09e90ea4e5a8d461c50a5623b924f3",
-      "group_id": "G13",
+      "group_id": "G3",
       "rank": 20
     },
     {
@@ -36638,7 +36271,7 @@
       ],
       "image": "images/P020_Kf4i_0023.png",
       "image_sha256": "cb754de5833eccb97f76f4c7d3ff2c3b6be28e7a39edb215f15f82da3cc1a5a9",
-      "group_id": "G14",
+      "group_id": "G3",
       "rank": 21
     },
     {
@@ -37053,7 +36686,7 @@
         9997
       ],
       "source_trial": 109,
-      "group_id": "G15",
+      "group_id": "G3",
       "display_pose_id": 21,
       "label": "P021",
       "rank": 22,
@@ -37526,7 +37159,7 @@
       ],
       "image": "images/P022_Kf4i_0015.png",
       "image_sha256": "409cbafeaffd6eeead09c313aa3faa383d3cae863ad2aed857d49f32d29273da",
-      "group_id": "G12",
+      "group_id": "G2",
       "rank": 23
     },
     {
@@ -37794,7 +37427,7 @@
         9813
       ],
       "source_trial": 167,
-      "group_id": "G2",
+      "group_id": "G1",
       "display_pose_id": 23,
       "label": "P023",
       "rank": 24,
@@ -38077,7 +37710,7 @@
         9783
       ],
       "source_trial": 111,
-      "group_id": "G16",
+      "group_id": "G2",
       "display_pose_id": 24,
       "label": "P024",
       "rank": 25,
@@ -38346,7 +37979,7 @@
         9801
       ],
       "source_trial": 208,
-      "group_id": "G13",
+      "group_id": "G3",
       "display_pose_id": 25,
       "label": "P025",
       "rank": 26,
@@ -38587,7 +38220,7 @@
         9968
       ],
       "source_trial": 485,
-      "group_id": "G24",
+      "group_id": "G0",
       "display_pose_id": 26,
       "label": "P026",
       "rank": 27,
@@ -38828,7 +38461,7 @@
         9871
       ],
       "source_trial": 1647,
-      "group_id": "G25",
+      "group_id": "G0",
       "display_pose_id": 27,
       "label": "P027",
       "rank": 28,
@@ -39062,7 +38695,7 @@
         9656
       ],
       "source_trial": 180,
-      "group_id": "G19",
+      "group_id": "G3",
       "display_pose_id": 28,
       "label": "P028",
       "rank": 29,
@@ -39296,7 +38929,7 @@
         9913
       ],
       "source_trial": 205,
-      "group_id": "G17",
+      "group_id": "G2",
       "display_pose_id": 29,
       "label": "P029",
       "rank": 30,
@@ -39509,7 +39142,7 @@
         8540
       ],
       "source_trial": 166,
-      "group_id": "G20",
+      "group_id": "G0",
       "display_pose_id": 30,
       "label": "P030",
       "rank": 31,
@@ -39715,7 +39348,7 @@
         9629
       ],
       "source_trial": 893,
-      "group_id": "G22",
+      "group_id": "G1",
       "display_pose_id": 31,
       "label": "P031",
       "rank": 32,
@@ -39914,7 +39547,7 @@
         9964
       ],
       "source_trial": 803,
-      "group_id": "G21",
+      "group_id": "G3",
       "display_pose_id": 32,
       "label": "P032",
       "rank": 33,
@@ -40106,7 +39739,7 @@
         9346
       ],
       "source_trial": 1484,
-      "group_id": "G18",
+      "group_id": "G2",
       "display_pose_id": 33,
       "label": "P033",
       "rank": 34,
@@ -40291,7 +39924,7 @@
         9486
       ],
       "source_trial": 160,
-      "group_id": "G27",
+      "group_id": "G3",
       "display_pose_id": 34,
       "label": "P034",
       "rank": 35,
@@ -40476,7 +40109,7 @@
         9613
       ],
       "source_trial": 739,
-      "group_id": "G29",
+      "group_id": "G1",
       "display_pose_id": 35,
       "label": "P035",
       "rank": 36,
@@ -40690,7 +40323,7 @@
       ],
       "image": "images/P036_Kf4i_0014.png",
       "image_sha256": "f52a779f28f3d7c4a13cb0c8918862e787a647dc0682f5e63bcdc285608edccf",
-      "group_id": "G18",
+      "group_id": "G2",
       "rank": 37
     },
     {
@@ -40825,7 +40458,7 @@
         8758
       ],
       "source_trial": 154,
-      "group_id": "G23",
+      "group_id": "G2",
       "display_pose_id": 37,
       "label": "P037",
       "rank": 38,
@@ -40996,7 +40629,7 @@
         9369
       ],
       "source_trial": 395,
-      "group_id": "G26",
+      "group_id": "G1",
       "display_pose_id": 38,
       "label": "P038",
       "rank": 39,
@@ -41153,7 +40786,7 @@
         9841
       ],
       "source_trial": 399,
-      "group_id": "G28",
+      "group_id": "G3",
       "display_pose_id": 39,
       "label": "P039",
       "rank": 40,
@@ -41310,7 +40943,7 @@
         9869
       ],
       "source_trial": 2064,
-      "group_id": "G17",
+      "group_id": "G2",
       "display_pose_id": 40,
       "label": "P040",
       "rank": 41,
@@ -41496,7 +41129,7 @@
       ],
       "image": "images/P041_Kf4i_0016.png",
       "image_sha256": "e6de3513d9eecd2db23b25c96cf0f5d092a0f788c1faa93d5af7c6d3c6223544",
-      "group_id": "G23",
+      "group_id": "G2",
       "rank": 42
     },
     {
@@ -41610,7 +41243,7 @@
         9922
       ],
       "source_trial": 157,
-      "group_id": "G31",
+      "group_id": "G0",
       "display_pose_id": 42,
       "label": "P042",
       "rank": 43,
@@ -41760,7 +41393,7 @@
         9320
       ],
       "source_trial": 1654,
-      "group_id": "G30",
+      "group_id": "G3",
       "display_pose_id": 43,
       "label": "P043",
       "rank": 44,
@@ -41910,7 +41543,7 @@
         9563
       ],
       "source_trial": 1377,
-      "group_id": "G16",
+      "group_id": "G2",
       "display_pose_id": 44,
       "label": "P044",
       "rank": 45,
@@ -42053,7 +41686,7 @@
         9915
       ],
       "source_trial": 1174,
-      "group_id": "G21",
+      "group_id": "G3",
       "display_pose_id": 45,
       "label": "P045",
       "rank": 46,
@@ -42196,7 +41829,7 @@
         9483
       ],
       "source_trial": 771,
-      "group_id": "G20",
+      "group_id": "G0",
       "display_pose_id": 46,
       "label": "P046",
       "rank": 47,
@@ -42332,7 +41965,7 @@
         9639
       ],
       "source_trial": 2290,
-      "group_id": "G33",
+      "group_id": "G2",
       "display_pose_id": 47,
       "label": "P047",
       "rank": 48,
@@ -42497,7 +42130,7 @@
       ],
       "image": "images/P048_Kf4i_0002.png",
       "image_sha256": "66f16749b7c4a69e89a999092e29f72ff7fc46f73703d66969a7e7d5f4f24667",
-      "group_id": "G19",
+      "group_id": "G3",
       "rank": 49
     },
     {
@@ -42590,7 +42223,7 @@
         9995
       ],
       "source_trial": 1396,
-      "group_id": "G8",
+      "group_id": "G2",
       "display_pose_id": 49,
       "label": "P049",
       "rank": 50,
@@ -42748,7 +42381,7 @@
       ],
       "image": "images/P050_Kf4i_0019.png",
       "image_sha256": "32ac98db97880922d664ed49b56f079756ac208a6ec3e14b0d1b70bcf4122882",
-      "group_id": "G22",
+      "group_id": "G1",
       "rank": 51
     },
     {
@@ -42827,7 +42460,7 @@
         9854
       ],
       "source_trial": 1513,
-      "group_id": "G32",
+      "group_id": "G2",
       "display_pose_id": 51,
       "label": "P051",
       "rank": 52,
@@ -42942,7 +42575,7 @@
         9332
       ],
       "source_trial": 2392,
-      "group_id": "G26",
+      "group_id": "G1",
       "display_pose_id": 52,
       "label": "P052",
       "rank": 53,
@@ -43050,7 +42683,7 @@
         9017
       ],
       "source_trial": 497,
-      "group_id": "G15",
+      "group_id": "G3",
       "display_pose_id": 53,
       "label": "P053",
       "rank": 54,
@@ -43151,7 +42784,7 @@
         6216
       ],
       "source_trial": 525,
-      "group_id": "G36",
+      "group_id": "G3",
       "display_pose_id": 54,
       "label": "P054",
       "rank": 55,
@@ -43252,7 +42885,7 @@
         8545
       ],
       "source_trial": 137,
-      "group_id": "G28",
+      "group_id": "G3",
       "display_pose_id": 55,
       "label": "P055",
       "rank": 56,
@@ -43353,7 +42986,7 @@
         7601
       ],
       "source_trial": 3388,
-      "group_id": "G32",
+      "group_id": "G2",
       "display_pose_id": 56,
       "label": "P056",
       "rank": 57,
@@ -43454,7 +43087,7 @@
         9455
       ],
       "source_trial": 1584,
-      "group_id": "G34",
+      "group_id": "G1",
       "display_pose_id": 57,
       "label": "P057",
       "rank": 58,
@@ -43548,7 +43181,7 @@
         3358
       ],
       "source_trial": 1728,
-      "group_id": "G39",
+      "group_id": "G5",
       "display_pose_id": 58,
       "label": "P058",
       "rank": 59,
@@ -43642,7 +43275,7 @@
         9715
       ],
       "source_trial": 3266,
-      "group_id": "G35",
+      "group_id": "G2",
       "display_pose_id": 59,
       "label": "P059",
       "rank": 60,
@@ -43736,7 +43369,7 @@
         9386
       ],
       "source_trial": 873,
-      "group_id": "G37",
+      "group_id": "G2",
       "display_pose_id": 60,
       "label": "P060",
       "rank": 61,
@@ -43830,7 +43463,7 @@
         9345
       ],
       "source_trial": 2252,
-      "group_id": "G38",
+      "group_id": "G4",
       "display_pose_id": 61,
       "label": "P061",
       "rank": 62,
@@ -43953,7 +43586,7 @@
       ],
       "image": "images/P062_Kf4i_0022.png",
       "image_sha256": "c578ce0fb66c7908c25424e451bd21c385640108262ecf6551fa9bd3cdc242cd",
-      "group_id": "G34",
+      "group_id": "G1",
       "rank": 63
     },
     {
@@ -44091,7 +43724,7 @@
         8001
       ],
       "source_trial": 4941,
-      "group_id": "G40",
+      "group_id": "G5",
       "display_pose_id": 64,
       "label": "P064",
       "rank": 65,
@@ -44178,7 +43811,7 @@
         4872
       ],
       "source_trial": 781,
-      "group_id": "G35",
+      "group_id": "G2",
       "display_pose_id": 65,
       "label": "P065",
       "rank": 66,
@@ -44265,7 +43898,7 @@
         9993
       ],
       "source_trial": 1298,
-      "group_id": "G30",
+      "group_id": "G3",
       "display_pose_id": 66,
       "label": "P066",
       "rank": 67,
@@ -44345,7 +43978,7 @@
         7553
       ],
       "source_trial": 1001,
-      "group_id": "G37",
+      "group_id": "G2",
       "display_pose_id": 67,
       "label": "P067",
       "rank": 68,
@@ -44425,7 +44058,7 @@
         4938
       ],
       "source_trial": 721,
-      "group_id": "G43",
+      "group_id": "G2",
       "display_pose_id": 68,
       "label": "P068",
       "rank": 69,
@@ -44505,7 +44138,7 @@
         7739
       ],
       "source_trial": 594,
-      "group_id": "G41",
+      "group_id": "G4",
       "display_pose_id": 69,
       "label": "P069",
       "rank": 70,
@@ -44578,7 +44211,7 @@
         6563
       ],
       "source_trial": 1567,
-      "group_id": "G27",
+      "group_id": "G3",
       "display_pose_id": 70,
       "label": "P070",
       "rank": 71,
@@ -44651,7 +44284,7 @@
         6061
       ],
       "source_trial": 1164,
-      "group_id": "G36",
+      "group_id": "G3",
       "display_pose_id": 71,
       "label": "P071",
       "rank": 72,
@@ -44724,7 +44357,7 @@
         7731
       ],
       "source_trial": 1969,
-      "group_id": "G42",
+      "group_id": "G3",
       "display_pose_id": 72,
       "label": "P072",
       "rank": 73,
@@ -44797,7 +44430,7 @@
         442
       ],
       "source_trial": 188,
-      "group_id": "G41",
+      "group_id": "G4",
       "display_pose_id": 73,
       "label": "P073",
       "rank": 74,
@@ -44870,7 +44503,7 @@
         5983
       ],
       "source_trial": 5538,
-      "group_id": "G45",
+      "group_id": "G4",
       "display_pose_id": 74,
       "label": "P074",
       "rank": 75,
@@ -44936,7 +44569,7 @@
         8121
       ],
       "source_trial": 8121,
-      "group_id": "G24",
+      "group_id": "G0",
       "display_pose_id": 75,
       "label": "P075",
       "rank": 76,
@@ -45002,7 +44635,7 @@
         8813
       ],
       "source_trial": 8813,
-      "group_id": "G31",
+      "group_id": "G0",
       "display_pose_id": 76,
       "label": "P076",
       "rank": 77,
@@ -45068,7 +44701,7 @@
         981
       ],
       "source_trial": 981,
-      "group_id": "G46",
+      "group_id": "G0",
       "display_pose_id": 77,
       "label": "P077",
       "rank": 78,
@@ -45134,7 +44767,7 @@
         9734
       ],
       "source_trial": 9734,
-      "group_id": "G44",
+      "group_id": "G5",
       "display_pose_id": 78,
       "label": "P078",
       "rank": 79,
@@ -45200,7 +44833,7 @@
         8798
       ],
       "source_trial": 8798,
-      "group_id": "G44",
+      "group_id": "G5",
       "display_pose_id": 79,
       "label": "P079",
       "rank": 80,
@@ -45266,7 +44899,7 @@
         9935
       ],
       "source_trial": 9935,
-      "group_id": "G40",
+      "group_id": "G5",
       "display_pose_id": 80,
       "label": "P080",
       "rank": 81,
@@ -45332,7 +44965,7 @@
         6110
       ],
       "source_trial": 6110,
-      "group_id": "G42",
+      "group_id": "G3",
       "display_pose_id": 81,
       "label": "P081",
       "rank": 82,
@@ -45398,7 +45031,7 @@
         9672
       ],
       "source_trial": 9672,
-      "group_id": "G47",
+      "group_id": "G1",
       "display_pose_id": 82,
       "label": "P082",
       "rank": 83,
@@ -45464,7 +45097,7 @@
         5569
       ],
       "source_trial": 5569,
-      "group_id": "G48",
+      "group_id": "G4",
       "display_pose_id": 83,
       "label": "P083",
       "rank": 84,
@@ -45530,7 +45163,7 @@
         6848
       ],
       "source_trial": 6848,
-      "group_id": "G49",
+      "group_id": "G5",
       "display_pose_id": 84,
       "label": "P084",
       "rank": 85,
@@ -45596,7 +45229,7 @@
         2179
       ],
       "source_trial": 2179,
-      "group_id": "G29",
+      "group_id": "G1",
       "display_pose_id": 85,
       "label": "P085",
       "rank": 86,
@@ -45662,7 +45295,7 @@
         8826
       ],
       "source_trial": 8826,
-      "group_id": "G38",
+      "group_id": "G4",
       "display_pose_id": 86,
       "label": "P086",
       "rank": 87,
@@ -45728,7 +45361,7 @@
         8474
       ],
       "source_trial": 8474,
-      "group_id": "G50",
+      "group_id": "G3",
       "display_pose_id": 87,
       "label": "P087",
       "rank": 88,
@@ -45794,7 +45427,7 @@
         3773
       ],
       "source_trial": 3773,
-      "group_id": "G14",
+      "group_id": "G3",
       "display_pose_id": 88,
       "label": "P088",
       "rank": 89,
@@ -45860,7 +45493,7 @@
         1038
       ],
       "source_trial": 1038,
-      "group_id": "G51",
+      "group_id": "G3",
       "display_pose_id": 89,
       "label": "P089",
       "rank": 90,
@@ -45899,5 +45532,21 @@
       "image": "images/P089_Kf4i_0090.png",
       "image_sha256": "55b84c65e3cc94eab5db600c805cb120179f7f54c981048811437ec97c4fb91a"
     }
-  ]
+  ],
+  "grouping_update": {
+    "simulator_revision": "e572835fffac9d88d171aa83f5a6b3e5bf7cd1c4",
+    "source_catalogue_commit": "3949324c526bd9ed7e5fe2f707e3a8deca292a88",
+    "previous_catalogue_sha256": "a4bf27798cffe096dac1546f2eedb86eeb2702146c17cc17f383b57348f00b7c",
+    "modules_sha256": {
+      "grouping.py": "f8ad8377f33da2ea0cc78e31491493515a27e374a62cd03e9fbd9bb21aee9bc4",
+      "rounded_grouping.py": "698570e96a9697864785ae1d0b90f967e9bed4515c7d7a6a1d9dd7993f083bfa",
+      "round_geometry.py": "742e9df8b3e37b84cc1cebcecb614ef0f3fac28902195b00b0e1ad372b25da4c",
+      "physical_allocation.py": "0b6b3a032d6b33a226cd59437cecc389e0dcb6ac27ff6cacded4b16bcf6c4d4c"
+    },
+    "builder_sha256": "060ed8c687f212b5d4c4d05067a5bdbbf4ca8ed7334f4aa87800fc8a06600ad2",
+    "rule": "geometry-rounded-support-families-v2",
+    "reference_dataset": "older moving 10000-drop catalogue; one shared support rule",
+    "additional_drop_trials": 0,
+    "additional_disturbance_trials": 0
+  }
 }

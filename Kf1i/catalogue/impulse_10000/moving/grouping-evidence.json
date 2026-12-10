@@ -1,10 +1,10 @@
 {
-  "model": "geometry-rounded-support-families-v1",
+  "model": "geometry-rounded-support-families-v2",
   "geometry": {
     "model": "geometry-rounded-large-features-v1",
     "axis_part": [
       -9.477495661358943e-17,
-      -3.308722450212111e-23,
+      -3.2088620096292505e-23,
       1.0
     ],
     "directed_axis": true,
@@ -998,17 +998,17 @@
     "circle_fit_residual_mm": 1.1982225422777695e-06,
     "axis_basis_part": [
       [
-        -3.135840266652622e-39,
+        -3.0411975774160765e-39,
         -1.0,
         -9.477495661358943e-17
       ],
       [
         1.0,
         0.0,
-        -3.308722450212111e-23
+        -3.2088620096292505e-23
       ],
       [
-        3.308722450212111e-23,
+        3.2088620096292505e-23,
         -9.477495661358943e-17,
         1.0
       ]
@@ -1273,7 +1273,7 @@
   },
   "axis_part": [
     -9.477495661358943e-17,
-    -3.308722450212111e-23,
+    -3.2088620096292505e-23,
     1.0
   ],
   "axis_tolerance_deg": 10.0,
@@ -1284,8 +1284,10 @@
   "barrier_mm": 0.5,
   "max_angle_deg": 60.0,
   "sampling_step_deg": 0.1,
-  "angle_limit_scope": "pairwise axis and significant support features; axial clocking excluded",
+  "angle_limit_scope": "pairwise axis and distinct flat/end supports; axial clocking excluded",
   "energy_barrier_applied": false,
   "recognition_changed": false,
-  "interpretation": "Geometry-derived support equivalence, not a proof of zero energy barrier or exact rotational symmetry."
+  "interpretation": "Geometry-derived support equivalence, not a proof of zero energy barrier or exact rotational symmetry.",
+  "internal_mass_offset_direction_applied": false,
+  "axial_clocking_policy": "ignored within the same axis and flat/end support family"
 }

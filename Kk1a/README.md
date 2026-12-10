@@ -10,6 +10,8 @@ Each condition has its own pose ranks (`P000` first) and group IDs (`G0` first),
 
 4,953 of 10,000 trials settled. The catalogue contains 5 poses in 5 groups.
 
+One shared rounded support-family rule: 10-degree complete-link shaft direction, 5-degree wall/belt support matching, distinct geometric flats and ends, with axial clocking and internal mass-offset direction excluded. This is coarse support classification, not exact rotational symmetry or an energy-barrier claim. All source orientations and trial memberships are retained; no new drop or disturbance trials were run.
+
 | Pose | Group | Preview | Pose drops | Pose incidence | Group drops | Group incidence |
 | --- | --- | --- | ---: | ---: | ---: | ---: |
 | P000<br><code>Kk1a_0001</code> | G0 | [<img src="catalogue/impulse_10000/moving/images/P000_Kk1a_0001.png" width="180" alt="P000">](catalogue/impulse_10000/moving/images/P000_Kk1a_0001.png) | 2,425 | 24.25% | 2,425 | 24.25% |
