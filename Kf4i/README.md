@@ -2,43 +2,108 @@
 
 [Workpiece index](../README.md#workpieces)
 
-The current moving-belt catalogue uses **100 drops** with 55% longitudinal impulses throughout transport. Moving outcomes are measured at the virtual exit while the belt runs. The stationary catalogue retains its original **10,000-drop** run with a 10 s stopped-from-release observation.
+The current moving-belt catalogue uses **10,000 drops** with 55% longitudinal impulses throughout transport. Moving outcomes are measured at the virtual exit while the belt runs. The stationary catalogue retains its original **10,000-drop** run with a 10 s stopped-from-release observation.
 
 Each condition has its own pose ranks (`P000` first) and group IDs (`G0` first), ordered by descending incidence. Every observed source pose remains visible, with its original quaternion and trial membership. Incidence uses all trials in the condition; group totals repeat on each member row.
 
 ## Moving belt
 
-52 of 100 trials settled. The catalogue contains 23 poses in 17 groups. Group assignments were calculated from the saved orientations using the simulator's current geometric procedure; no new drop or disturbance trials were performed for this catalogue update.
+5,714 of 10,000 trials settled. The catalogue contains 90 poses in 52 groups.
 
 | Pose | Group | Preview | Pose drops | Pose incidence | Group drops | Group incidence |
 | --- | --- | --- | ---: | ---: | ---: | ---: |
-| P000<br><code>Kf4i_0005</code> | G0 | [<img src="catalogue/impulse_100/moving/images/P000_Kf4i_0005.png" width="180" alt="P000">](catalogue/impulse_100/moving/images/P000_Kf4i_0005.png) | 9 | 9.00% | 9 | 9.00% |
-| P001<br><code>Kf4i_0018</code> | G2 | [<img src="catalogue/impulse_100/moving/images/P001_Kf4i_0018.png" width="180" alt="P001">](catalogue/impulse_100/moving/images/P001_Kf4i_0018.png) | 5 | 5.00% | 6 | 6.00% |
-| P002<br><code>Kf4i_0008</code> | G1 | [<img src="catalogue/impulse_100/moving/images/P002_Kf4i_0008.png" width="180" alt="P002">](catalogue/impulse_100/moving/images/P002_Kf4i_0008.png) | 4 | 4.00% | 6 | 6.00% |
-| P003<br><code>Kf4i_0017</code> | G6 | [<img src="catalogue/impulse_100/moving/images/P003_Kf4i_0017.png" width="180" alt="P003">](catalogue/impulse_100/moving/images/P003_Kf4i_0017.png) | 4 | 4.00% | 4 | 4.00% |
-| P004<br><code>Kf4i_0006</code> | G8 | [<img src="catalogue/impulse_100/moving/images/P004_Kf4i_0006.png" width="180" alt="P004">](catalogue/impulse_100/moving/images/P004_Kf4i_0006.png) | 3 | 3.00% | 3 | 3.00% |
-| P005<br><code>Kf4i_0010</code> | G4 | [<img src="catalogue/impulse_100/moving/images/P005_Kf4i_0010.png" width="180" alt="P005">](catalogue/impulse_100/moving/images/P005_Kf4i_0010.png) | 3 | 3.00% | 4 | 4.00% |
-| P006<br><code>Kf4i_0003</code> | G3 | [<img src="catalogue/impulse_100/moving/images/P006_Kf4i_0003.png" width="180" alt="P006">](catalogue/impulse_100/moving/images/P006_Kf4i_0003.png) | 2 | 2.00% | 4 | 4.00% |
-| P007<br><code>Kf4i_0004</code> | G3 | [<img src="catalogue/impulse_100/moving/images/P007_Kf4i_0004.png" width="180" alt="P007">](catalogue/impulse_100/moving/images/P007_Kf4i_0004.png) | 2 | 2.00% | 4 | 4.00% |
-| P008<br><code>Kf4i_0009</code> | G9 | [<img src="catalogue/impulse_100/moving/images/P008_Kf4i_0009.png" width="180" alt="P008">](catalogue/impulse_100/moving/images/P008_Kf4i_0009.png) | 2 | 2.00% | 2 | 2.00% |
-| P009<br><code>Kf4i_0011</code> | G1 | [<img src="catalogue/impulse_100/moving/images/P009_Kf4i_0011.png" width="180" alt="P009">](catalogue/impulse_100/moving/images/P009_Kf4i_0011.png) | 2 | 2.00% | 6 | 6.00% |
-| P010<br><code>Kf4i_0012</code> | G5 | [<img src="catalogue/impulse_100/moving/images/P010_Kf4i_0012.png" width="180" alt="P010">](catalogue/impulse_100/moving/images/P010_Kf4i_0012.png) | 2 | 2.00% | 4 | 4.00% |
-| P011<br><code>Kf4i_0015</code> | G5 | [<img src="catalogue/impulse_100/moving/images/P011_Kf4i_0015.png" width="180" alt="P011">](catalogue/impulse_100/moving/images/P011_Kf4i_0015.png) | 2 | 2.00% | 4 | 4.00% |
-| P012<br><code>Kf4i_0023</code> | G7 | [<img src="catalogue/impulse_100/moving/images/P012_Kf4i_0023.png" width="180" alt="P012">](catalogue/impulse_100/moving/images/P012_Kf4i_0023.png) | 2 | 2.00% | 3 | 3.00% |
-| P013<br><code>Kf4i_0001</code> | G7 | [<img src="catalogue/impulse_100/moving/images/P013_Kf4i_0001.png" width="180" alt="P013">](catalogue/impulse_100/moving/images/P013_Kf4i_0001.png) | 1 | 1.00% | 3 | 3.00% |
-| P014<br><code>Kf4i_0002</code> | G10 | [<img src="catalogue/impulse_100/moving/images/P014_Kf4i_0002.png" width="180" alt="P014">](catalogue/impulse_100/moving/images/P014_Kf4i_0002.png) | 1 | 1.00% | 1 | 1.00% |
-| P015<br><code>Kf4i_0007</code> | G11 | [<img src="catalogue/impulse_100/moving/images/P015_Kf4i_0007.png" width="180" alt="P015">](catalogue/impulse_100/moving/images/P015_Kf4i_0007.png) | 1 | 1.00% | 1 | 1.00% |
-| P016<br><code>Kf4i_0013</code> | G4 | [<img src="catalogue/impulse_100/moving/images/P016_Kf4i_0013.png" width="180" alt="P016">](catalogue/impulse_100/moving/images/P016_Kf4i_0013.png) | 1 | 1.00% | 4 | 4.00% |
-| P017<br><code>Kf4i_0014</code> | G12 | [<img src="catalogue/impulse_100/moving/images/P017_Kf4i_0014.png" width="180" alt="P017">](catalogue/impulse_100/moving/images/P017_Kf4i_0014.png) | 1 | 1.00% | 1 | 1.00% |
-| P018<br><code>Kf4i_0016</code> | G13 | [<img src="catalogue/impulse_100/moving/images/P018_Kf4i_0016.png" width="180" alt="P018">](catalogue/impulse_100/moving/images/P018_Kf4i_0016.png) | 1 | 1.00% | 1 | 1.00% |
-| P019<br><code>Kf4i_0019</code> | G14 | [<img src="catalogue/impulse_100/moving/images/P019_Kf4i_0019.png" width="180" alt="P019">](catalogue/impulse_100/moving/images/P019_Kf4i_0019.png) | 1 | 1.00% | 1 | 1.00% |
-| P020<br><code>Kf4i_0020</code> | G2 | [<img src="catalogue/impulse_100/moving/images/P020_Kf4i_0020.png" width="180" alt="P020">](catalogue/impulse_100/moving/images/P020_Kf4i_0020.png) | 1 | 1.00% | 6 | 6.00% |
-| P021<br><code>Kf4i_0021</code> | G15 | [<img src="catalogue/impulse_100/moving/images/P021_Kf4i_0021.png" width="180" alt="P021">](catalogue/impulse_100/moving/images/P021_Kf4i_0021.png) | 1 | 1.00% | 1 | 1.00% |
-| P022<br><code>Kf4i_0022</code> | G16 | [<img src="catalogue/impulse_100/moving/images/P022_Kf4i_0022.png" width="180" alt="P022">](catalogue/impulse_100/moving/images/P022_Kf4i_0022.png) | 1 | 1.00% | 1 | 1.00% |
+| P000<br><code>Kf4i_0005</code> | G0 | [<img src="catalogue/impulse_10000/moving/images/P000_Kf4i_0005.png" width="180" alt="P000">](catalogue/impulse_10000/moving/images/P000_Kf4i_0005.png) | 742 | 7.42% | 746 | 7.46% |
+| P001<br><code>Kf4i_0018</code> | G2 | [<img src="catalogue/impulse_10000/moving/images/P001_Kf4i_0018.png" width="180" alt="P001">](catalogue/impulse_10000/moving/images/P001_Kf4i_0018.png) | 482 | 4.82% | 517 | 5.17% |
+| P002<br><code>Kf4i_0017</code> | G3 | [<img src="catalogue/impulse_10000/moving/images/P002_Kf4i_0017.png" width="180" alt="P002">](catalogue/impulse_10000/moving/images/P002_Kf4i_0017.png) | 473 | 4.73% | 473 | 4.73% |
+| P003<br><code>Kf4i_0011</code> | G1 | [<img src="catalogue/impulse_10000/moving/images/P003_Kf4i_0011.png" width="180" alt="P003">](catalogue/impulse_10000/moving/images/P003_Kf4i_0011.png) | 370 | 3.70% | 534 | 5.34% |
+| P004<br><code>Kf4i_0001</code> | G7 | [<img src="catalogue/impulse_10000/moving/images/P004_Kf4i_0001.png" width="180" alt="P004">](catalogue/impulse_10000/moving/images/P004_Kf4i_0001.png) | 358 | 3.58% | 358 | 3.58% |
+| P005<br><code>Kf4i_0009</code> | G8 | [<img src="catalogue/impulse_10000/moving/images/P005_Kf4i_0009.png" width="180" alt="P005">](catalogue/impulse_10000/moving/images/P005_Kf4i_0009.png) | 307 | 3.07% | 317 | 3.17% |
+| P006<br><code>Kf4i_0029</code> | G5 | [<img src="catalogue/impulse_10000/moving/images/P006_Kf4i_0029.png" width="180" alt="P006">](catalogue/impulse_10000/moving/images/P006_Kf4i_0029.png) | 270 | 2.70% | 411 | 4.11% |
+| P007<br><code>Kf4i_0004</code> | G4 | [<img src="catalogue/impulse_10000/moving/images/P007_Kf4i_0004.png" width="180" alt="P007">](catalogue/impulse_10000/moving/images/P007_Kf4i_0004.png) | 251 | 2.51% | 413 | 4.13% |
+| P008<br><code>Kf4i_0020</code> | G6 | [<img src="catalogue/impulse_10000/moving/images/P008_Kf4i_0020.png" width="180" alt="P008">](catalogue/impulse_10000/moving/images/P008_Kf4i_0020.png) | 225 | 2.25% | 385 | 3.85% |
+| P009<br><code>Kf4i_0006</code> | G11 | [<img src="catalogue/impulse_10000/moving/images/P009_Kf4i_0006.png" width="180" alt="P009">](catalogue/impulse_10000/moving/images/P009_Kf4i_0006.png) | 210 | 2.10% | 210 | 2.10% |
+| P010<br><code>Kf4i_0008</code> | G1 | [<img src="catalogue/impulse_10000/moving/images/P010_Kf4i_0008.png" width="180" alt="P010">](catalogue/impulse_10000/moving/images/P010_Kf4i_0008.png) | 164 | 1.64% | 534 | 5.34% |
+| P011<br><code>Kf4i_0003</code> | G4 | [<img src="catalogue/impulse_10000/moving/images/P011_Kf4i_0003.png" width="180" alt="P011">](catalogue/impulse_10000/moving/images/P011_Kf4i_0003.png) | 162 | 1.62% | 413 | 4.13% |
+| P012<br><code>Kf4i_0021</code> | G6 | [<img src="catalogue/impulse_10000/moving/images/P012_Kf4i_0021.png" width="180" alt="P012">](catalogue/impulse_10000/moving/images/P012_Kf4i_0021.png) | 160 | 1.60% | 385 | 3.85% |
+| P013<br><code>Kf4i_0035</code> | G5 | [<img src="catalogue/impulse_10000/moving/images/P013_Kf4i_0035.png" width="180" alt="P013">](catalogue/impulse_10000/moving/images/P013_Kf4i_0035.png) | 141 | 1.41% | 411 | 4.11% |
+| P014<br><code>Kf4i_0038</code> | G9 | [<img src="catalogue/impulse_10000/moving/images/P014_Kf4i_0038.png" width="180" alt="P014">](catalogue/impulse_10000/moving/images/P014_Kf4i_0038.png) | 135 | 1.35% | 230 | 2.30% |
+| P015<br><code>Kf4i_0010</code> | G10 | [<img src="catalogue/impulse_10000/moving/images/P015_Kf4i_0010.png" width="180" alt="P015">](catalogue/impulse_10000/moving/images/P015_Kf4i_0010.png) | 118 | 1.18% | 216 | 2.16% |
+| P016<br><code>Kf4i_0013</code> | G10 | [<img src="catalogue/impulse_10000/moving/images/P016_Kf4i_0013.png" width="180" alt="P016">](catalogue/impulse_10000/moving/images/P016_Kf4i_0013.png) | 98 | 0.98% | 216 | 2.16% |
+| P017<br><code>Kf4i_0043</code> | G9 | [<img src="catalogue/impulse_10000/moving/images/P017_Kf4i_0043.png" width="180" alt="P017">](catalogue/impulse_10000/moving/images/P017_Kf4i_0043.png) | 95 | 0.95% | 230 | 2.30% |
+| P018<br><code>Kf4i_0012</code> | G12 | [<img src="catalogue/impulse_10000/moving/images/P018_Kf4i_0012.png" width="180" alt="P018">](catalogue/impulse_10000/moving/images/P018_Kf4i_0012.png) | 84 | 0.84% | 138 | 1.38% |
+| P019<br><code>Kf4i_0007</code> | G13 | [<img src="catalogue/impulse_10000/moving/images/P019_Kf4i_0007.png" width="180" alt="P019">](catalogue/impulse_10000/moving/images/P019_Kf4i_0007.png) | 65 | 0.65% | 95 | 0.95% |
+| P020<br><code>Kf4i_0023</code> | G14 | [<img src="catalogue/impulse_10000/moving/images/P020_Kf4i_0023.png" width="180" alt="P020">](catalogue/impulse_10000/moving/images/P020_Kf4i_0023.png) | 62 | 0.62% | 63 | 0.63% |
+| P021<br><code>Kf4i_0027</code> | G15 | [<img src="catalogue/impulse_10000/moving/images/P021_Kf4i_0027.png" width="180" alt="P021">](catalogue/impulse_10000/moving/images/P021_Kf4i_0027.png) | 56 | 0.56% | 63 | 0.63% |
+| P022<br><code>Kf4i_0015</code> | G12 | [<img src="catalogue/impulse_10000/moving/images/P022_Kf4i_0015.png" width="180" alt="P022">](catalogue/impulse_10000/moving/images/P022_Kf4i_0015.png) | 54 | 0.54% | 138 | 1.38% |
+| P023<br><code>Kf4i_0075</code> | G2 | [<img src="catalogue/impulse_10000/moving/images/P023_Kf4i_0075.png" width="180" alt="P023">](catalogue/impulse_10000/moving/images/P023_Kf4i_0075.png) | 35 | 0.35% | 517 | 5.17% |
+| P024<br><code>Kf4i_0058</code> | G16 | [<img src="catalogue/impulse_10000/moving/images/P024_Kf4i_0058.png" width="180" alt="P024">](catalogue/impulse_10000/moving/images/P024_Kf4i_0058.png) | 32 | 0.32% | 45 | 0.45% |
+| P025<br><code>Kf4i_0047</code> | G13 | [<img src="catalogue/impulse_10000/moving/images/P025_Kf4i_0047.png" width="180" alt="P025">](catalogue/impulse_10000/moving/images/P025_Kf4i_0047.png) | 30 | 0.30% | 95 | 0.95% |
+| P026<br><code>Kf4i_0031</code> | G24 | [<img src="catalogue/impulse_10000/moving/images/P026_Kf4i_0031.png" width="180" alt="P026">](catalogue/impulse_10000/moving/images/P026_Kf4i_0031.png) | 26 | 0.26% | 27 | 0.27% |
+| P027<br><code>Kf4i_0034</code> | G25 | [<img src="catalogue/impulse_10000/moving/images/P027_Kf4i_0034.png" width="180" alt="P027">](catalogue/impulse_10000/moving/images/P027_Kf4i_0034.png) | 26 | 0.26% | 26 | 0.26% |
+| P028<br><code>Kf4i_0033</code> | G19 | [<img src="catalogue/impulse_10000/moving/images/P028_Kf4i_0033.png" width="180" alt="P028">](catalogue/impulse_10000/moving/images/P028_Kf4i_0033.png) | 25 | 0.25% | 35 | 0.35% |
+| P029<br><code>Kf4i_0056</code> | G17 | [<img src="catalogue/impulse_10000/moving/images/P029_Kf4i_0056.png" width="180" alt="P029">](catalogue/impulse_10000/moving/images/P029_Kf4i_0056.png) | 25 | 0.25% | 39 | 0.39% |
+| P030<br><code>Kf4i_0036</code> | G20 | [<img src="catalogue/impulse_10000/moving/images/P030_Kf4i_0036.png" width="180" alt="P030">](catalogue/impulse_10000/moving/images/P030_Kf4i_0036.png) | 22 | 0.22% | 34 | 0.34% |
+| P031<br><code>Kf4i_0077</code> | G22 | [<img src="catalogue/impulse_10000/moving/images/P031_Kf4i_0077.png" width="180" alt="P031">](catalogue/impulse_10000/moving/images/P031_Kf4i_0077.png) | 21 | 0.21% | 30 | 0.30% |
+| P032<br><code>Kf4i_0041</code> | G21 | [<img src="catalogue/impulse_10000/moving/images/P032_Kf4i_0041.png" width="180" alt="P032">](catalogue/impulse_10000/moving/images/P032_Kf4i_0041.png) | 20 | 0.20% | 32 | 0.32% |
+| P033<br><code>Kf4i_0059</code> | G18 | [<img src="catalogue/impulse_10000/moving/images/P033_Kf4i_0059.png" width="180" alt="P033">](catalogue/impulse_10000/moving/images/P033_Kf4i_0059.png) | 19 | 0.19% | 36 | 0.36% |
+| P034<br><code>Kf4i_0025</code> | G27 | [<img src="catalogue/impulse_10000/moving/images/P034_Kf4i_0025.png" width="180" alt="P034">](catalogue/impulse_10000/moving/images/P034_Kf4i_0025.png) | 18 | 0.18% | 20 | 0.20% |
+| P035<br><code>Kf4i_0080</code> | G29 | [<img src="catalogue/impulse_10000/moving/images/P035_Kf4i_0080.png" width="180" alt="P035">](catalogue/impulse_10000/moving/images/P035_Kf4i_0080.png) | 18 | 0.18% | 19 | 0.19% |
+| P036<br><code>Kf4i_0014</code> | G18 | [<img src="catalogue/impulse_10000/moving/images/P036_Kf4i_0014.png" width="180" alt="P036">](catalogue/impulse_10000/moving/images/P036_Kf4i_0014.png) | 17 | 0.17% | 36 | 0.36% |
+| P037<br><code>Kf4i_0064</code> | G23 | [<img src="catalogue/impulse_10000/moving/images/P037_Kf4i_0064.png" width="180" alt="P037">](catalogue/impulse_10000/moving/images/P037_Kf4i_0064.png) | 16 | 0.16% | 29 | 0.29% |
+| P038<br><code>Kf4i_0076</code> | G26 | [<img src="catalogue/impulse_10000/moving/images/P038_Kf4i_0076.png" width="180" alt="P038">](catalogue/impulse_10000/moving/images/P038_Kf4i_0076.png) | 16 | 0.16% | 24 | 0.24% |
+| P039<br><code>Kf4i_0050</code> | G28 | [<img src="catalogue/impulse_10000/moving/images/P039_Kf4i_0050.png" width="180" alt="P039">](catalogue/impulse_10000/moving/images/P039_Kf4i_0050.png) | 14 | 0.14% | 20 | 0.20% |
+| P040<br><code>Kf4i_0062</code> | G17 | [<img src="catalogue/impulse_10000/moving/images/P040_Kf4i_0062.png" width="180" alt="P040">](catalogue/impulse_10000/moving/images/P040_Kf4i_0062.png) | 14 | 0.14% | 39 | 0.39% |
+| P041<br><code>Kf4i_0016</code> | G23 | [<img src="catalogue/impulse_10000/moving/images/P041_Kf4i_0016.png" width="180" alt="P041">](catalogue/impulse_10000/moving/images/P041_Kf4i_0016.png) | 13 | 0.13% | 29 | 0.29% |
+| P042<br><code>Kf4i_0032</code> | G31 | [<img src="catalogue/impulse_10000/moving/images/P042_Kf4i_0032.png" width="180" alt="P042">](catalogue/impulse_10000/moving/images/P042_Kf4i_0032.png) | 13 | 0.13% | 14 | 0.14% |
+| P043<br><code>Kf4i_0044</code> | G30 | [<img src="catalogue/impulse_10000/moving/images/P043_Kf4i_0044.png" width="180" alt="P043">](catalogue/impulse_10000/moving/images/P043_Kf4i_0044.png) | 13 | 0.13% | 17 | 0.17% |
+| P044<br><code>Kf4i_0063</code> | G16 | [<img src="catalogue/impulse_10000/moving/images/P044_Kf4i_0063.png" width="180" alt="P044">](catalogue/impulse_10000/moving/images/P044_Kf4i_0063.png) | 13 | 0.13% | 45 | 0.45% |
+| P045<br><code>Kf4i_0037</code> | G21 | [<img src="catalogue/impulse_10000/moving/images/P045_Kf4i_0037.png" width="180" alt="P045">](catalogue/impulse_10000/moving/images/P045_Kf4i_0037.png) | 12 | 0.12% | 32 | 0.32% |
+| P046<br><code>Kf4i_0039</code> | G20 | [<img src="catalogue/impulse_10000/moving/images/P046_Kf4i_0039.png" width="180" alt="P046">](catalogue/impulse_10000/moving/images/P046_Kf4i_0039.png) | 12 | 0.12% | 34 | 0.34% |
+| P047<br><code>Kf4i_0068</code> | G33 | [<img src="catalogue/impulse_10000/moving/images/P047_Kf4i_0068.png" width="180" alt="P047">](catalogue/impulse_10000/moving/images/P047_Kf4i_0068.png) | 11 | 0.11% | 11 | 0.11% |
+| P048<br><code>Kf4i_0002</code> | G19 | [<img src="catalogue/impulse_10000/moving/images/P048_Kf4i_0002.png" width="180" alt="P048">](catalogue/impulse_10000/moving/images/P048_Kf4i_0002.png) | 10 | 0.10% | 35 | 0.35% |
+| P049<br><code>Kf4i_0061</code> | G8 | [<img src="catalogue/impulse_10000/moving/images/P049_Kf4i_0061.png" width="180" alt="P049">](catalogue/impulse_10000/moving/images/P049_Kf4i_0061.png) | 10 | 0.10% | 317 | 3.17% |
+| P050<br><code>Kf4i_0019</code> | G22 | [<img src="catalogue/impulse_10000/moving/images/P050_Kf4i_0019.png" width="180" alt="P050">](catalogue/impulse_10000/moving/images/P050_Kf4i_0019.png) | 9 | 0.09% | 30 | 0.30% |
+| P051<br><code>Kf4i_0060</code> | G32 | [<img src="catalogue/impulse_10000/moving/images/P051_Kf4i_0060.png" width="180" alt="P051">](catalogue/impulse_10000/moving/images/P051_Kf4i_0060.png) | 8 | 0.08% | 14 | 0.14% |
+| P052<br><code>Kf4i_0074</code> | G26 | [<img src="catalogue/impulse_10000/moving/images/P052_Kf4i_0074.png" width="180" alt="P052">](catalogue/impulse_10000/moving/images/P052_Kf4i_0074.png) | 8 | 0.08% | 24 | 0.24% |
+| P053<br><code>Kf4i_0026</code> | G15 | [<img src="catalogue/impulse_10000/moving/images/P053_Kf4i_0026.png" width="180" alt="P053">](catalogue/impulse_10000/moving/images/P053_Kf4i_0026.png) | 7 | 0.07% | 63 | 0.63% |
+| P054<br><code>Kf4i_0049</code> | G36 | [<img src="catalogue/impulse_10000/moving/images/P054_Kf4i_0049.png" width="180" alt="P054">](catalogue/impulse_10000/moving/images/P054_Kf4i_0049.png) | 6 | 0.06% | 8 | 0.08% |
+| P055<br><code>Kf4i_0053</code> | G28 | [<img src="catalogue/impulse_10000/moving/images/P055_Kf4i_0053.png" width="180" alt="P055">](catalogue/impulse_10000/moving/images/P055_Kf4i_0053.png) | 6 | 0.06% | 20 | 0.20% |
+| P056<br><code>Kf4i_0067</code> | G32 | [<img src="catalogue/impulse_10000/moving/images/P056_Kf4i_0067.png" width="180" alt="P056">](catalogue/impulse_10000/moving/images/P056_Kf4i_0067.png) | 6 | 0.06% | 14 | 0.14% |
+| P057<br><code>Kf4i_0079</code> | G34 | [<img src="catalogue/impulse_10000/moving/images/P057_Kf4i_0079.png" width="180" alt="P057">](catalogue/impulse_10000/moving/images/P057_Kf4i_0079.png) | 6 | 0.06% | 10 | 0.10% |
+| P058<br><code>Kf4i_0045</code> | G39 | [<img src="catalogue/impulse_10000/moving/images/P058_Kf4i_0045.png" width="180" alt="P058">](catalogue/impulse_10000/moving/images/P058_Kf4i_0045.png) | 5 | 0.05% | 5 | 0.05% |
+| P059<br><code>Kf4i_0057</code> | G35 | [<img src="catalogue/impulse_10000/moving/images/P059_Kf4i_0057.png" width="180" alt="P059">](catalogue/impulse_10000/moving/images/P059_Kf4i_0057.png) | 5 | 0.05% | 9 | 0.09% |
+| P060<br><code>Kf4i_0070</code> | G37 | [<img src="catalogue/impulse_10000/moving/images/P060_Kf4i_0070.png" width="180" alt="P060">](catalogue/impulse_10000/moving/images/P060_Kf4i_0070.png) | 5 | 0.05% | 8 | 0.08% |
+| P061<br><code>Kf4i_0086</code> | G38 | [<img src="catalogue/impulse_10000/moving/images/P061_Kf4i_0086.png" width="180" alt="P061">](catalogue/impulse_10000/moving/images/P061_Kf4i_0086.png) | 5 | 0.05% | 6 | 0.06% |
+| P062<br><code>Kf4i_0022</code> | G34 | [<img src="catalogue/impulse_10000/moving/images/P062_Kf4i_0022.png" width="180" alt="P062">](catalogue/impulse_10000/moving/images/P062_Kf4i_0022.png) | 4 | 0.04% | 10 | 0.10% |
+| P063<br><code>Kf4i_0040</code> | G0 | [<img src="catalogue/impulse_10000/moving/images/P063_Kf4i_0040.png" width="180" alt="P063">](catalogue/impulse_10000/moving/images/P063_Kf4i_0040.png) | 4 | 0.04% | 746 | 7.46% |
+| P064<br><code>Kf4i_0052</code> | G40 | [<img src="catalogue/impulse_10000/moving/images/P064_Kf4i_0052.png" width="180" alt="P064">](catalogue/impulse_10000/moving/images/P064_Kf4i_0052.png) | 4 | 0.04% | 5 | 0.05% |
+| P065<br><code>Kf4i_0066</code> | G35 | [<img src="catalogue/impulse_10000/moving/images/P065_Kf4i_0066.png" width="180" alt="P065">](catalogue/impulse_10000/moving/images/P065_Kf4i_0066.png) | 4 | 0.04% | 9 | 0.09% |
+| P066<br><code>Kf4i_0072</code> | G30 | [<img src="catalogue/impulse_10000/moving/images/P066_Kf4i_0072.png" width="180" alt="P066">](catalogue/impulse_10000/moving/images/P066_Kf4i_0072.png) | 4 | 0.04% | 17 | 0.17% |
+| P067<br><code>Kf4i_0065</code> | G37 | [<img src="catalogue/impulse_10000/moving/images/P067_Kf4i_0065.png" width="180" alt="P067">](catalogue/impulse_10000/moving/images/P067_Kf4i_0065.png) | 3 | 0.03% | 8 | 0.08% |
+| P068<br><code>Kf4i_0069</code> | G43 | [<img src="catalogue/impulse_10000/moving/images/P068_Kf4i_0069.png" width="180" alt="P068">](catalogue/impulse_10000/moving/images/P068_Kf4i_0069.png) | 3 | 0.03% | 3 | 0.03% |
+| P069<br><code>Kf4i_0083</code> | G41 | [<img src="catalogue/impulse_10000/moving/images/P069_Kf4i_0083.png" width="180" alt="P069">](catalogue/impulse_10000/moving/images/P069_Kf4i_0083.png) | 3 | 0.03% | 5 | 0.05% |
+| P070<br><code>Kf4i_0024</code> | G27 | [<img src="catalogue/impulse_10000/moving/images/P070_Kf4i_0024.png" width="180" alt="P070">](catalogue/impulse_10000/moving/images/P070_Kf4i_0024.png) | 2 | 0.02% | 20 | 0.20% |
+| P071<br><code>Kf4i_0051</code> | G36 | [<img src="catalogue/impulse_10000/moving/images/P071_Kf4i_0051.png" width="180" alt="P071">](catalogue/impulse_10000/moving/images/P071_Kf4i_0051.png) | 2 | 0.02% | 8 | 0.08% |
+| P072<br><code>Kf4i_0055</code> | G42 | [<img src="catalogue/impulse_10000/moving/images/P072_Kf4i_0055.png" width="180" alt="P072">](catalogue/impulse_10000/moving/images/P072_Kf4i_0055.png) | 2 | 0.02% | 3 | 0.03% |
+| P073<br><code>Kf4i_0081</code> | G41 | [<img src="catalogue/impulse_10000/moving/images/P073_Kf4i_0081.png" width="180" alt="P073">](catalogue/impulse_10000/moving/images/P073_Kf4i_0081.png) | 2 | 0.02% | 5 | 0.05% |
+| P074<br><code>Kf4i_0085</code> | G45 | [<img src="catalogue/impulse_10000/moving/images/P074_Kf4i_0085.png" width="180" alt="P074">](catalogue/impulse_10000/moving/images/P074_Kf4i_0085.png) | 2 | 0.02% | 2 | 0.02% |
+| P075<br><code>Kf4i_0028</code> | G24 | [<img src="catalogue/impulse_10000/moving/images/P075_Kf4i_0028.png" width="180" alt="P075">](catalogue/impulse_10000/moving/images/P075_Kf4i_0028.png) | 1 | 0.01% | 27 | 0.27% |
+| P076<br><code>Kf4i_0030</code> | G31 | [<img src="catalogue/impulse_10000/moving/images/P076_Kf4i_0030.png" width="180" alt="P076">](catalogue/impulse_10000/moving/images/P076_Kf4i_0030.png) | 1 | 0.01% | 14 | 0.14% |
+| P077<br><code>Kf4i_0042</code> | G46 | [<img src="catalogue/impulse_10000/moving/images/P077_Kf4i_0042.png" width="180" alt="P077">](catalogue/impulse_10000/moving/images/P077_Kf4i_0042.png) | 1 | 0.01% | 1 | 0.01% |
+| P078<br><code>Kf4i_0046</code> | G44 | [<img src="catalogue/impulse_10000/moving/images/P078_Kf4i_0046.png" width="180" alt="P078">](catalogue/impulse_10000/moving/images/P078_Kf4i_0046.png) | 1 | 0.01% | 2 | 0.02% |
+| P079<br><code>Kf4i_0048</code> | G44 | [<img src="catalogue/impulse_10000/moving/images/P079_Kf4i_0048.png" width="180" alt="P079">](catalogue/impulse_10000/moving/images/P079_Kf4i_0048.png) | 1 | 0.01% | 2 | 0.02% |
+| P080<br><code>Kf4i_0054</code> | G40 | [<img src="catalogue/impulse_10000/moving/images/P080_Kf4i_0054.png" width="180" alt="P080">](catalogue/impulse_10000/moving/images/P080_Kf4i_0054.png) | 1 | 0.01% | 5 | 0.05% |
+| P081<br><code>Kf4i_0071</code> | G42 | [<img src="catalogue/impulse_10000/moving/images/P081_Kf4i_0071.png" width="180" alt="P081">](catalogue/impulse_10000/moving/images/P081_Kf4i_0071.png) | 1 | 0.01% | 3 | 0.03% |
+| P082<br><code>Kf4i_0073</code> | G47 | [<img src="catalogue/impulse_10000/moving/images/P082_Kf4i_0073.png" width="180" alt="P082">](catalogue/impulse_10000/moving/images/P082_Kf4i_0073.png) | 1 | 0.01% | 1 | 0.01% |
+| P083<br><code>Kf4i_0078</code> | G48 | [<img src="catalogue/impulse_10000/moving/images/P083_Kf4i_0078.png" width="180" alt="P083">](catalogue/impulse_10000/moving/images/P083_Kf4i_0078.png) | 1 | 0.01% | 1 | 0.01% |
+| P084<br><code>Kf4i_0082</code> | G49 | [<img src="catalogue/impulse_10000/moving/images/P084_Kf4i_0082.png" width="180" alt="P084">](catalogue/impulse_10000/moving/images/P084_Kf4i_0082.png) | 1 | 0.01% | 1 | 0.01% |
+| P085<br><code>Kf4i_0084</code> | G29 | [<img src="catalogue/impulse_10000/moving/images/P085_Kf4i_0084.png" width="180" alt="P085">](catalogue/impulse_10000/moving/images/P085_Kf4i_0084.png) | 1 | 0.01% | 19 | 0.19% |
+| P086<br><code>Kf4i_0087</code> | G38 | [<img src="catalogue/impulse_10000/moving/images/P086_Kf4i_0087.png" width="180" alt="P086">](catalogue/impulse_10000/moving/images/P086_Kf4i_0087.png) | 1 | 0.01% | 6 | 0.06% |
+| P087<br><code>Kf4i_0088</code> | G50 | [<img src="catalogue/impulse_10000/moving/images/P087_Kf4i_0088.png" width="180" alt="P087">](catalogue/impulse_10000/moving/images/P087_Kf4i_0088.png) | 1 | 0.01% | 1 | 0.01% |
+| P088<br><code>Kf4i_0089</code> | G14 | [<img src="catalogue/impulse_10000/moving/images/P088_Kf4i_0089.png" width="180" alt="P088">](catalogue/impulse_10000/moving/images/P088_Kf4i_0089.png) | 1 | 0.01% | 63 | 0.63% |
+| P089<br><code>Kf4i_0090</code> | G51 | [<img src="catalogue/impulse_10000/moving/images/P089_Kf4i_0090.png" width="180" alt="P089">](catalogue/impulse_10000/moving/images/P089_Kf4i_0090.png) | 1 | 0.01% | 1 | 0.01% |
 
-Outcomes from the new moving run: settled 52, unsettled 48.
-
-[Active moving catalogue](catalogue/impulse_100/moving/catalogue.json) · [Group memberships](catalogue/impulse_100/moving/group_memberships.csv) · [Grouping evidence](catalogue/impulse_100/moving/grouping-evidence.json) · [Verified source results](../ImpulseTest/Kf4i/README.md)
+[Active moving catalogue](catalogue/impulse_10000/moving/README.md) · [Verified 10,000-drop run](simulations/20261209_impulse_10000/100mm_s/README.md) · [Previous 100-drop run](../ImpulseTest/Kf4i/README.md)
 
 [Previous 10,000-drop moving catalogue](catalogue/grouped_10000/moving/catalogue.json) · [Previous moving pose page](https://github.com/match-BiBaZu/BiBaZu_Stable_ComponentPoses/blob/b045887db591ff969b182d4a4ab1e9e14f11ab30/Kf4i/README.md#moving-belt) · [Original moving source run](simulations/20261110_10000/100mm_s/README.md)
 

@@ -1,23 +1,23 @@
 {
   "schema_version": 1,
-  "active_moving_dataset": "impulse_100",
-  "source_results_commit": "1cb9d2f652430f8ee38bc7e6edc9c016ed70208c",
-  "previous_main_snapshot": "b045887db591ff969b182d4a4ab1e9e14f11ab30",
-  "grouping_source_base_revision": "58e4b5ee54b564be6450cc51d1443f7f0a409d56",
+  "active_moving_dataset": "impulse_10000",
+  "source_results_commit": "ed928a7fe6164171638d846c08d9941cfdd76e2d",
+  "previous_main_snapshot": "37258791c28013ef76321456770de902edf7ae43",
+  "grouping_source_base_revision": "01de1c6b63fc62aba4897d75af6a07da26d5af8e",
   "grouping_modules_sha256": {
     "grouping.py": "8f4fd784599af1c30419cfb329435e9aef1d6578529b1405ed8b8ce0cc6025fc",
     "rounded_grouping.py": "28691cffbeb3cc1d061be2b1473ccf3c5eb5f26b64707bfb3ebac202b8227af2",
     "round_geometry.py": "742e9df8b3e37b84cc1cebcecb614ef0f3fac28902195b00b0e1ad372b25da4c",
     "pose_matching.py": "148565c16bac921df0277bc1c4903cb740a7b4c85f297397dbbd8c4b3af9f866",
-    "contact_families.py": "b0d620f5d61b9378068fc927c5348b53d93d3884beb858b6fa3b171e7d6e1ae2",
+    "observed.py": "6f4df29bcc29c179661f52af28095a03c8a61e0dc579536548041e2b6be207b9",
     "physics.py": "d7af8d040b3b6cd6a97d232094f5cb7b20aff9887e483fa63407e1b82e9450ec"
   },
-  "builder_sha256": "9decc4a1340d809640ed7e1dcf847a4ad74ba795951b0af97820a648cc885a6f",
-  "moving_total_trials": 3900,
-  "moving_settled": 3564,
-  "moving_unsettled": 336,
-  "moving_source_poses": 527,
-  "moving_groups": 425,
+  "builder_sha256": "10265b06290e3930c0a2b21e6c84be417199478b36cbdc94c08da0ffb4c0b4de",
+  "moving_total_trials": 390000,
+  "moving_settled": 357208,
+  "moving_unsettled": 32792,
+  "moving_source_poses": 1052,
+  "moving_groups": 752,
   "stationary_total_trials": 390000,
   "stationary_settled": 388069,
   "model_changes": [
@@ -33,18 +33,21 @@
     {
       "workpiece": "Df1a",
       "moving": {
-        "path": "Df1a/catalogue/impulse_100/moving/catalogue.json",
-        "trials": 100,
-        "settled": 100,
-        "unsettled": 0,
-        "poses": 5,
-        "groups": 5,
+        "path": "Df1a/catalogue/impulse_10000/moving/catalogue.json",
+        "trials": 10000,
+        "settled": 9975,
+        "unsettled": 25,
+        "poses": 8,
+        "groups": 8,
         "grouping_model": "observed-seated-geodesic-basins-v1",
-        "raw_trials_sha256": "878b932a41d1ffeb2d0ddf2071112a436efaad2070e9cf68c143fe5903cc2d38",
-        "catalogue_sha256": "fbfac3a7b22f856fed0c4a40105fac80c402a772bff2f1410d896ff0682c4cec",
-        "group_memberships_sha256": "6ae0a80f5e496f4f0bf05aad5c981d9be90e9451ba7e2b013b0c068cc3d1fd45",
+        "raw_trials_sha256": "c2e2dc5703a4e782caef557cf5a872a6363495d01bf54f576be10265f8258b61",
+        "catalogue_sha256": "d6962cf2008800e98fd351293758cbf53bcda5715a318ef1525d7b92009d1bff",
+        "group_memberships_sha256": "8b2211640207e7e9bf302e6960a7571aab976448ed50070a285deb9b1a294e19",
         "mesh_sha256": "a6775bc318480498f453913e46f3700d8a6e67e96b406bee34865dd91d9527d6",
-        "model_path": "Df1a/Df1a.stl"
+        "model_path": "Df1a/Df1a.stl",
+        "run_path": "Df1a/simulations/20261209_impulse_10000/100mm_s",
+        "workers": 24,
+        "commit": "ad6d366a00a1e1a5854be19c782448daa334b79c"
       },
       "stationary": {
         "path": "Df1a/catalogue/grouped_10000/stationary/catalogue.json",
@@ -66,23 +69,40 @@
         "mesh_sha256": "8ef45da56ee7d22fa2aba4ae3cffa0bf39a673d27172a994cdbfe9cb05ad6099",
         "model_path": "models/benchmark_10000/Df1a.stl"
       },
-      "stationary_section_sha256": "066b34e92ff4ed7dd8f40c1e5348f590adcc705ea098d92e2ab1bf5efd7744b1"
+      "stationary_section_sha256": "066b34e92ff4ed7dd8f40c1e5348f590adcc705ea098d92e2ab1bf5efd7744b1",
+      "archived_impulse_100_moving": {
+        "path": "Df1a/catalogue/impulse_100/moving/catalogue.json",
+        "trials": 100,
+        "settled": 100,
+        "unsettled": 0,
+        "poses": 5,
+        "groups": 5,
+        "grouping_model": "observed-seated-geodesic-basins-v1",
+        "raw_trials_sha256": "878b932a41d1ffeb2d0ddf2071112a436efaad2070e9cf68c143fe5903cc2d38",
+        "catalogue_sha256": "fbfac3a7b22f856fed0c4a40105fac80c402a772bff2f1410d896ff0682c4cec",
+        "group_memberships_sha256": "6ae0a80f5e496f4f0bf05aad5c981d9be90e9451ba7e2b013b0c068cc3d1fd45",
+        "mesh_sha256": "a6775bc318480498f453913e46f3700d8a6e67e96b406bee34865dd91d9527d6",
+        "model_path": "Df1a/Df1a.stl"
+      }
     },
     {
       "workpiece": "Df2i",
       "moving": {
-        "path": "Df2i/catalogue/impulse_100/moving/catalogue.json",
-        "trials": 100,
-        "settled": 100,
-        "unsettled": 0,
-        "poses": 6,
-        "groups": 6,
+        "path": "Df2i/catalogue/impulse_10000/moving/catalogue.json",
+        "trials": 10000,
+        "settled": 9987,
+        "unsettled": 13,
+        "poses": 8,
+        "groups": 8,
         "grouping_model": "observed-seated-geodesic-basins-v1",
-        "raw_trials_sha256": "1e6ce3f91c9f459b4ed5f04ae73a4958254c5777d95204e68453ddcdd9dce56f",
-        "catalogue_sha256": "81689c211c08a1cd0adb0b42396370e024893c6dabd87d89e0a559524227e28f",
-        "group_memberships_sha256": "f9ea3172bf1ec31fead360d6305e032feaa848b47246a3ad956ce05f48a113ba",
+        "raw_trials_sha256": "066b6b84529b20afaf7e4234d47e391e5da8e7e0ea711923585eb6399cd5c506",
+        "catalogue_sha256": "9d3c4923c78eeedc44db98a93cb3ca4b8a3acd8b66d721684557035e6d9378ff",
+        "group_memberships_sha256": "474b56942f3cf52deb64de3a74d0521374105b69220c70c8ab6ef4f7a9b5a8a9",
         "mesh_sha256": "3aa35f1bb2b117bf8205d9c424b9058933d67212a3bbd8bd73249bc82122142d",
-        "model_path": "Df2i/Df2i.stl"
+        "model_path": "Df2i/Df2i.stl",
+        "run_path": "Df2i/simulations/20261209_impulse_10000/100mm_s",
+        "workers": 24,
+        "commit": "13aaf426a6e801f1a3fe391caea4ed40b5dbc534"
       },
       "stationary": {
         "path": "Df2i/catalogue/grouped_10000/stationary/catalogue.json",
@@ -104,23 +124,40 @@
         "mesh_sha256": "3aa35f1bb2b117bf8205d9c424b9058933d67212a3bbd8bd73249bc82122142d",
         "model_path": "Df2i/Df2i.stl"
       },
-      "stationary_section_sha256": "1bd3a7965c15fc0641c7e84a03a96866824394276589889b955aeb4b2c9bcba0"
+      "stationary_section_sha256": "1bd3a7965c15fc0641c7e84a03a96866824394276589889b955aeb4b2c9bcba0",
+      "archived_impulse_100_moving": {
+        "path": "Df2i/catalogue/impulse_100/moving/catalogue.json",
+        "trials": 100,
+        "settled": 100,
+        "unsettled": 0,
+        "poses": 6,
+        "groups": 6,
+        "grouping_model": "observed-seated-geodesic-basins-v1",
+        "raw_trials_sha256": "1e6ce3f91c9f459b4ed5f04ae73a4958254c5777d95204e68453ddcdd9dce56f",
+        "catalogue_sha256": "81689c211c08a1cd0adb0b42396370e024893c6dabd87d89e0a559524227e28f",
+        "group_memberships_sha256": "f9ea3172bf1ec31fead360d6305e032feaa848b47246a3ad956ce05f48a113ba",
+        "mesh_sha256": "3aa35f1bb2b117bf8205d9c424b9058933d67212a3bbd8bd73249bc82122142d",
+        "model_path": "Df2i/Df2i.stl"
+      }
     },
     {
       "workpiece": "Df4a",
       "moving": {
-        "path": "Df4a/catalogue/impulse_100/moving/catalogue.json",
-        "trials": 100,
-        "settled": 99,
-        "unsettled": 1,
-        "poses": 12,
-        "groups": 12,
+        "path": "Df4a/catalogue/impulse_10000/moving/catalogue.json",
+        "trials": 10000,
+        "settled": 9988,
+        "unsettled": 12,
+        "poses": 15,
+        "groups": 15,
         "grouping_model": "observed-seated-geodesic-basins-v1",
-        "raw_trials_sha256": "d059cd918d63d30b6fb9dbfd275e8be92472cb0e1f560b74438db6ed71affaf0",
-        "catalogue_sha256": "55d779c28276a71add67d22fe9cc2b5fd2a890905ae50522aad702802d6d6665",
-        "group_memberships_sha256": "1f43d941c203848e434d90df0153665ad0728ceff1877abf475147996b8bad25",
+        "raw_trials_sha256": "ad2110e1bfe342829245bf4e5aa21abaa7d37f55b893ffe1056af5ccefa7c028",
+        "catalogue_sha256": "290ed0236bbcfa20ab8c1c242cacde5a2ea15ee4578d6342d3e06ab43c5d9aa9",
+        "group_memberships_sha256": "209a46c37fd7cd2d2eda1f86b62960ca231403733ece33214573e8a456fa8eb6",
         "mesh_sha256": "63441ecf57824628fdda55716ecbd09f4328256e13419d76b622c545dfa5f702",
-        "model_path": "Df4a/Df4a.stl"
+        "model_path": "Df4a/Df4a.stl",
+        "run_path": "Df4a/simulations/20261209_impulse_10000/100mm_s",
+        "workers": 24,
+        "commit": "060715d2f3efc10253ad9747d834795664f8d168"
       },
       "stationary": {
         "path": "Df4a/catalogue/grouped_10000/stationary/catalogue.json",
@@ -142,23 +179,40 @@
         "mesh_sha256": "63441ecf57824628fdda55716ecbd09f4328256e13419d76b622c545dfa5f702",
         "model_path": "Df4a/Df4a.stl"
       },
-      "stationary_section_sha256": "4b01dd8d939e7b7dd44b5e7f862deed110ec5d32ab1799a359a4d8f7f9ee92b5"
+      "stationary_section_sha256": "4b01dd8d939e7b7dd44b5e7f862deed110ec5d32ab1799a359a4d8f7f9ee92b5",
+      "archived_impulse_100_moving": {
+        "path": "Df4a/catalogue/impulse_100/moving/catalogue.json",
+        "trials": 100,
+        "settled": 99,
+        "unsettled": 1,
+        "poses": 12,
+        "groups": 12,
+        "grouping_model": "observed-seated-geodesic-basins-v1",
+        "raw_trials_sha256": "d059cd918d63d30b6fb9dbfd275e8be92472cb0e1f560b74438db6ed71affaf0",
+        "catalogue_sha256": "55d779c28276a71add67d22fe9cc2b5fd2a890905ae50522aad702802d6d6665",
+        "group_memberships_sha256": "1f43d941c203848e434d90df0153665ad0728ceff1877abf475147996b8bad25",
+        "mesh_sha256": "63441ecf57824628fdda55716ecbd09f4328256e13419d76b622c545dfa5f702",
+        "model_path": "Df4a/Df4a.stl"
+      }
     },
     {
       "workpiece": "Dk1i",
       "moving": {
-        "path": "Dk1i/catalogue/impulse_100/moving/catalogue.json",
-        "trials": 100,
-        "settled": 100,
-        "unsettled": 0,
+        "path": "Dk1i/catalogue/impulse_10000/moving/catalogue.json",
+        "trials": 10000,
+        "settled": 9979,
+        "unsettled": 21,
         "poses": 8,
         "groups": 6,
         "grouping_model": "observed-seated-geodesic-basins-v1",
-        "raw_trials_sha256": "cc787eea6db15b2392d1eeda59074a408d3c86bd38a439078eb33adee4b55b0f",
-        "catalogue_sha256": "8e74e842d864f4376e9dd0c6b30284f9938918caecd3b47db4a535ed1b50152c",
-        "group_memberships_sha256": "c4210b0e5be72145f969fbdeaac6a0bf1da6a84bf61f37b6d0b38e5c8d9984b6",
+        "raw_trials_sha256": "cdf0c2048179b4db3ff7bdce4ddb525816b1af1fd3f83f185f1f782c9bbc857c",
+        "catalogue_sha256": "52e51e3538c6f8b3257a7ecdc6183aa1efc074a65684ba4383194f74627e4a82",
+        "group_memberships_sha256": "84c0ab9e8e07a3b57a86882f6ef9868b582521f90090400c37e3f1ca7fe9ba25",
         "mesh_sha256": "3da2610e5110cf3be1897606d191a245f3ffab9e33fad9130fea6cab1fc17c48",
-        "model_path": "Dk1i/Dk1i.stl"
+        "model_path": "Dk1i/Dk1i.stl",
+        "run_path": "Dk1i/simulations/20261209_impulse_10000/100mm_s",
+        "workers": 24,
+        "commit": "23602429d8da248d24f9bae977dfcc9aad06f51f"
       },
       "stationary": {
         "path": "Dk1i/catalogue/grouped_10000/stationary/catalogue.json",
@@ -180,23 +234,40 @@
         "mesh_sha256": "3da2610e5110cf3be1897606d191a245f3ffab9e33fad9130fea6cab1fc17c48",
         "model_path": "Dk1i/Dk1i.stl"
       },
-      "stationary_section_sha256": "c56feccca378d11cb14f1814f78de5f196db2e64150e183fb07448636680a802"
+      "stationary_section_sha256": "c56feccca378d11cb14f1814f78de5f196db2e64150e183fb07448636680a802",
+      "archived_impulse_100_moving": {
+        "path": "Dk1i/catalogue/impulse_100/moving/catalogue.json",
+        "trials": 100,
+        "settled": 100,
+        "unsettled": 0,
+        "poses": 8,
+        "groups": 6,
+        "grouping_model": "observed-seated-geodesic-basins-v1",
+        "raw_trials_sha256": "cc787eea6db15b2392d1eeda59074a408d3c86bd38a439078eb33adee4b55b0f",
+        "catalogue_sha256": "8e74e842d864f4376e9dd0c6b30284f9938918caecd3b47db4a535ed1b50152c",
+        "group_memberships_sha256": "c4210b0e5be72145f969fbdeaac6a0bf1da6a84bf61f37b6d0b38e5c8d9984b6",
+        "mesh_sha256": "3da2610e5110cf3be1897606d191a245f3ffab9e33fad9130fea6cab1fc17c48",
+        "model_path": "Dk1i/Dk1i.stl"
+      }
     },
     {
       "workpiece": "Dk2a",
       "moving": {
-        "path": "Dk2a/catalogue/impulse_100/moving/catalogue.json",
-        "trials": 100,
-        "settled": 94,
-        "unsettled": 6,
-        "poses": 12,
-        "groups": 10,
+        "path": "Dk2a/catalogue/impulse_10000/moving/catalogue.json",
+        "trials": 10000,
+        "settled": 9642,
+        "unsettled": 358,
+        "poses": 16,
+        "groups": 12,
         "grouping_model": "observed-seated-geodesic-basins-v1",
-        "raw_trials_sha256": "39a9e923a89199f05b54094e18733bad52eab6ae4628bd9243d6da95f8d0e5f7",
-        "catalogue_sha256": "4d0377adb0c6a4bee422912bb315c9a1f7523de911b01eaff8a84114c29a525b",
-        "group_memberships_sha256": "d1d98a5997ebad9d0c20760a1e2705d76602c3c0554ef2cb226cf1044792a129",
+        "raw_trials_sha256": "c9f6ea09c406c25e5e8d932584f5c9dc97bb66fd6090da50b8c30c287806b1ca",
+        "catalogue_sha256": "5effe439632988dfe357426cf2975c4c2451e24c980287cefcbe067d3d5d6895",
+        "group_memberships_sha256": "2333e4061c991f5d62fc24aa83b123e7f8afb0621147e226a90368d3bf23718b",
         "mesh_sha256": "225bb021851adb82cfac72f2c21daa43a04aa807b319f636eb577d6d295a2ceb",
-        "model_path": "Dk2a/Dk2a.stl"
+        "model_path": "Dk2a/Dk2a.stl",
+        "run_path": "Dk2a/simulations/20261209_impulse_10000/100mm_s",
+        "workers": 24,
+        "commit": "12b95a7caef45b1dd98e5a822563b7e6b71655b4"
       },
       "stationary": {
         "path": "Dk2a/catalogue/grouped_10000/stationary/catalogue.json",
@@ -218,23 +289,40 @@
         "mesh_sha256": "225bb021851adb82cfac72f2c21daa43a04aa807b319f636eb577d6d295a2ceb",
         "model_path": "Dk2a/Dk2a.stl"
       },
-      "stationary_section_sha256": "4ebcf091b3f0037dbca22cfb2ac72d54f6077a2cf1f357a938e1cfb7562c82a9"
+      "stationary_section_sha256": "4ebcf091b3f0037dbca22cfb2ac72d54f6077a2cf1f357a938e1cfb7562c82a9",
+      "archived_impulse_100_moving": {
+        "path": "Dk2a/catalogue/impulse_100/moving/catalogue.json",
+        "trials": 100,
+        "settled": 94,
+        "unsettled": 6,
+        "poses": 12,
+        "groups": 10,
+        "grouping_model": "observed-seated-geodesic-basins-v1",
+        "raw_trials_sha256": "39a9e923a89199f05b54094e18733bad52eab6ae4628bd9243d6da95f8d0e5f7",
+        "catalogue_sha256": "4d0377adb0c6a4bee422912bb315c9a1f7523de911b01eaff8a84114c29a525b",
+        "group_memberships_sha256": "d1d98a5997ebad9d0c20760a1e2705d76602c3c0554ef2cb226cf1044792a129",
+        "mesh_sha256": "225bb021851adb82cfac72f2c21daa43a04aa807b319f636eb577d6d295a2ceb",
+        "model_path": "Dk2a/Dk2a.stl"
+      }
     },
     {
       "workpiece": "Dk4i",
       "moving": {
-        "path": "Dk4i/catalogue/impulse_100/moving/catalogue.json",
-        "trials": 100,
-        "settled": 98,
-        "unsettled": 2,
-        "poses": 23,
-        "groups": 17,
+        "path": "Dk4i/catalogue/impulse_10000/moving/catalogue.json",
+        "trials": 10000,
+        "settled": 9965,
+        "unsettled": 35,
+        "poses": 24,
+        "groups": 18,
         "grouping_model": "observed-seated-geodesic-basins-v1",
-        "raw_trials_sha256": "cb55e64c356eec92cfc99fb77ab671fcee0ab7fdab1c6ac8a4d54e8b12670702",
-        "catalogue_sha256": "d99ef51c07a4d8e9ff655dc54fcf0aa0039ec02a006929d6994647cdd475df92",
-        "group_memberships_sha256": "59fb66572c817a5af5f4e8128a4fcbc7aa0eaff5c01e3aa5344d817f1b749f11",
+        "raw_trials_sha256": "ead2ea740777ce1cff557e31afb5445dbbacf18b7f51b95abe4ba2e45e4a8d35",
+        "catalogue_sha256": "a59c08b340412785f4b7e9f1ca866c5972b4fb94569ef03f7a75da4678bc7e81",
+        "group_memberships_sha256": "25f05023c740b58ef51c7483792e5f585ef2f0e3f5c50f897e96fd434ae0a472",
         "mesh_sha256": "1a348103b8f27c47280a9ad2b4777e54d9fb3437fad8361da993f90b87c4f8cb",
-        "model_path": "Dk4i/Dk4i.stl"
+        "model_path": "Dk4i/Dk4i.stl",
+        "run_path": "Dk4i/simulations/20261209_impulse_10000/100mm_s",
+        "workers": 24,
+        "commit": "c4c91d74f2d37f49a9b018a268042d6cb99ca37b"
       },
       "stationary": {
         "path": "Dk4i/catalogue/grouped_10000/stationary/catalogue.json",
@@ -256,23 +344,40 @@
         "mesh_sha256": "1a348103b8f27c47280a9ad2b4777e54d9fb3437fad8361da993f90b87c4f8cb",
         "model_path": "Dk4i/Dk4i.stl"
       },
-      "stationary_section_sha256": "929b1b71d92ccb5d479950ec56f8a3fb38a6fddc9c6e08abec801055596f7d2d"
+      "stationary_section_sha256": "929b1b71d92ccb5d479950ec56f8a3fb38a6fddc9c6e08abec801055596f7d2d",
+      "archived_impulse_100_moving": {
+        "path": "Dk4i/catalogue/impulse_100/moving/catalogue.json",
+        "trials": 100,
+        "settled": 98,
+        "unsettled": 2,
+        "poses": 23,
+        "groups": 17,
+        "grouping_model": "observed-seated-geodesic-basins-v1",
+        "raw_trials_sha256": "cb55e64c356eec92cfc99fb77ab671fcee0ab7fdab1c6ac8a4d54e8b12670702",
+        "catalogue_sha256": "d99ef51c07a4d8e9ff655dc54fcf0aa0039ec02a006929d6994647cdd475df92",
+        "group_memberships_sha256": "59fb66572c817a5af5f4e8128a4fcbc7aa0eaff5c01e3aa5344d817f1b749f11",
+        "mesh_sha256": "1a348103b8f27c47280a9ad2b4777e54d9fb3437fad8361da993f90b87c4f8cb",
+        "model_path": "Dk4i/Dk4i.stl"
+      }
     },
     {
       "workpiece": "Dl1a",
       "moving": {
-        "path": "Dl1a/catalogue/impulse_100/moving/catalogue.json",
-        "trials": 100,
-        "settled": 99,
-        "unsettled": 1,
-        "poses": 7,
-        "groups": 5,
+        "path": "Dl1a/catalogue/impulse_10000/moving/catalogue.json",
+        "trials": 10000,
+        "settled": 9922,
+        "unsettled": 78,
+        "poses": 15,
+        "groups": 6,
         "grouping_model": "observed-seated-geodesic-basins-v1",
-        "raw_trials_sha256": "128c03e334f3c07186ef7be720b000dfd4317e48b725e7c773d7716332bbb793",
-        "catalogue_sha256": "69831dc9bfedada7e079017ec072f7455784b64bf25b209f4f407949fb41ebe1",
-        "group_memberships_sha256": "664b6774402d79c801bd74b325cec1348122d3039f631d2d79998854ddf887ed",
+        "raw_trials_sha256": "f6f77c2f73e8c1e58421fd67b697909d38851d0c61284fd702e5e143d765e584",
+        "catalogue_sha256": "48a23b9fd08a8eae8a380557da3e78d861331a30d37cd530808e272719305c18",
+        "group_memberships_sha256": "a086735b527d51d23ba2f5d20f94917fdeccc2926fb28391b4c09af756e82dbd",
         "mesh_sha256": "17a85e9638816fb25c36ddd65da6c4c9718db6d924b8d7ed5c3aec96d7a0f030",
-        "model_path": "Dl1a/Dl1a.stl"
+        "model_path": "Dl1a/Dl1a.stl",
+        "run_path": "Dl1a/simulations/20261209_impulse_10000/100mm_s",
+        "workers": 24,
+        "commit": "e40a4fb37cf8ea3eb62fd0b01fda4ca2c092dd16"
       },
       "stationary": {
         "path": "Dl1a/catalogue/grouped_10000/stationary/catalogue.json",
@@ -294,23 +399,40 @@
         "mesh_sha256": "17a85e9638816fb25c36ddd65da6c4c9718db6d924b8d7ed5c3aec96d7a0f030",
         "model_path": "Dl1a/Dl1a.stl"
       },
-      "stationary_section_sha256": "3c75c66f3901e701479635ae558c8c29a9688c9521710755a487f1f4c57bbf3e"
+      "stationary_section_sha256": "3c75c66f3901e701479635ae558c8c29a9688c9521710755a487f1f4c57bbf3e",
+      "archived_impulse_100_moving": {
+        "path": "Dl1a/catalogue/impulse_100/moving/catalogue.json",
+        "trials": 100,
+        "settled": 99,
+        "unsettled": 1,
+        "poses": 7,
+        "groups": 5,
+        "grouping_model": "observed-seated-geodesic-basins-v1",
+        "raw_trials_sha256": "128c03e334f3c07186ef7be720b000dfd4317e48b725e7c773d7716332bbb793",
+        "catalogue_sha256": "69831dc9bfedada7e079017ec072f7455784b64bf25b209f4f407949fb41ebe1",
+        "group_memberships_sha256": "664b6774402d79c801bd74b325cec1348122d3039f631d2d79998854ddf887ed",
+        "mesh_sha256": "17a85e9638816fb25c36ddd65da6c4c9718db6d924b8d7ed5c3aec96d7a0f030",
+        "model_path": "Dl1a/Dl1a.stl"
+      }
     },
     {
       "workpiece": "Dl2i",
       "moving": {
-        "path": "Dl2i/catalogue/impulse_100/moving/catalogue.json",
-        "trials": 100,
-        "settled": 100,
-        "unsettled": 0,
-        "poses": 7,
-        "groups": 4,
+        "path": "Dl2i/catalogue/impulse_10000/moving/catalogue.json",
+        "trials": 10000,
+        "settled": 9948,
+        "unsettled": 52,
+        "poses": 12,
+        "groups": 9,
         "grouping_model": "observed-seated-geodesic-basins-v1",
-        "raw_trials_sha256": "3ff4b799b5a3c1c81aa223e6814e5e7cc460e0c6382d8e6be84234b8052e5e73",
-        "catalogue_sha256": "cac957fa8fd806e9e31fd17a5a19883d11bfa775e84242dceb1105fc06301d22",
-        "group_memberships_sha256": "b980d5c714e1ae980ad5cae753600fff6b7eb3f2e9768e6383d014f53195d88e",
+        "raw_trials_sha256": "b14cd35f6437327ff98fa292ce28dfcfa0bc17c26914369cd101a95d051105ed",
+        "catalogue_sha256": "7c44548d591216d0f9962cafddce46054abbca985417f4ba3c6e08c09f176cfb",
+        "group_memberships_sha256": "20743e03e29e627a30fc66a183bced6389de61023123152abba1ce6733a7442f",
         "mesh_sha256": "5226f9340d3759acf29a9ea31944d9550e4c5c05b0151288b463071cd7473adc",
-        "model_path": "Dl2i/Dl2i.stl"
+        "model_path": "Dl2i/Dl2i.stl",
+        "run_path": "Dl2i/simulations/20261209_impulse_10000/100mm_s",
+        "workers": 24,
+        "commit": "57dd32890b37a1ac25391ab585adc81541ad504b"
       },
       "stationary": {
         "path": "Dl2i/catalogue/grouped_10000/stationary/catalogue.json",
@@ -332,23 +454,40 @@
         "mesh_sha256": "5226f9340d3759acf29a9ea31944d9550e4c5c05b0151288b463071cd7473adc",
         "model_path": "Dl2i/Dl2i.stl"
       },
-      "stationary_section_sha256": "f2582c25f6d03ae5d9f90d96b17443f73a0a446b94166429e590519b786ed230"
+      "stationary_section_sha256": "f2582c25f6d03ae5d9f90d96b17443f73a0a446b94166429e590519b786ed230",
+      "archived_impulse_100_moving": {
+        "path": "Dl2i/catalogue/impulse_100/moving/catalogue.json",
+        "trials": 100,
+        "settled": 100,
+        "unsettled": 0,
+        "poses": 7,
+        "groups": 4,
+        "grouping_model": "observed-seated-geodesic-basins-v1",
+        "raw_trials_sha256": "3ff4b799b5a3c1c81aa223e6814e5e7cc460e0c6382d8e6be84234b8052e5e73",
+        "catalogue_sha256": "cac957fa8fd806e9e31fd17a5a19883d11bfa775e84242dceb1105fc06301d22",
+        "group_memberships_sha256": "b980d5c714e1ae980ad5cae753600fff6b7eb3f2e9768e6383d014f53195d88e",
+        "mesh_sha256": "5226f9340d3759acf29a9ea31944d9550e4c5c05b0151288b463071cd7473adc",
+        "model_path": "Dl2i/Dl2i.stl"
+      }
     },
     {
       "workpiece": "Dl4a",
       "moving": {
-        "path": "Dl4a/catalogue/impulse_100/moving/catalogue.json",
-        "trials": 100,
-        "settled": 99,
-        "unsettled": 1,
-        "poses": 10,
-        "groups": 8,
+        "path": "Dl4a/catalogue/impulse_10000/moving/catalogue.json",
+        "trials": 10000,
+        "settled": 9969,
+        "unsettled": 31,
+        "poses": 24,
+        "groups": 18,
         "grouping_model": "observed-seated-geodesic-basins-v1",
-        "raw_trials_sha256": "bce82a534a6d0b8ceaa9868d4994adc31a43e06216f99ab86f4eb5729cb24e54",
-        "catalogue_sha256": "b5758cbb1fa1a23056e4e9615a67817a6d880be4bf3185d4be8396049eec0a0a",
-        "group_memberships_sha256": "f386dd6a6c9018d0d9059f2851d2026e0516844e34df924ebe216b9ffd7e29a1",
+        "raw_trials_sha256": "cd233ba03322e247cb8d0aec2a693733ddb42a8120c1a6a15e142e6c05b717c4",
+        "catalogue_sha256": "02dae5e17a3c45227c5829cf4912ac25d97950246e89fd6c34a2b419a9d570c0",
+        "group_memberships_sha256": "253a19d59e2051396293f0b91f200b11bd22f9f8e9f7a050abe6519cb96eea93",
         "mesh_sha256": "fd5e0f229cfe03b51b99337a49e6f0c30bfdfed5fab5d49ae2e33f649e164545",
-        "model_path": "Dl4a/Dl4a.stl"
+        "model_path": "Dl4a/Dl4a.stl",
+        "run_path": "Dl4a/simulations/20261209_impulse_10000/100mm_s",
+        "workers": 24,
+        "commit": "e960dce5ec1331a9ae81edf32f35142247749a1b"
       },
       "stationary": {
         "path": "Dl4a/catalogue/grouped_10000/stationary/catalogue.json",
@@ -370,23 +509,40 @@
         "mesh_sha256": "fd5e0f229cfe03b51b99337a49e6f0c30bfdfed5fab5d49ae2e33f649e164545",
         "model_path": "Dl4a/Dl4a.stl"
       },
-      "stationary_section_sha256": "9cc17bd8289072dfab6a5db3dc66f98f1d15f847db03de00e8dfdcd11097f42e"
+      "stationary_section_sha256": "9cc17bd8289072dfab6a5db3dc66f98f1d15f847db03de00e8dfdcd11097f42e",
+      "archived_impulse_100_moving": {
+        "path": "Dl4a/catalogue/impulse_100/moving/catalogue.json",
+        "trials": 100,
+        "settled": 99,
+        "unsettled": 1,
+        "poses": 10,
+        "groups": 8,
+        "grouping_model": "observed-seated-geodesic-basins-v1",
+        "raw_trials_sha256": "bce82a534a6d0b8ceaa9868d4994adc31a43e06216f99ab86f4eb5729cb24e54",
+        "catalogue_sha256": "b5758cbb1fa1a23056e4e9615a67817a6d880be4bf3185d4be8396049eec0a0a",
+        "group_memberships_sha256": "f386dd6a6c9018d0d9059f2851d2026e0516844e34df924ebe216b9ffd7e29a1",
+        "mesh_sha256": "fd5e0f229cfe03b51b99337a49e6f0c30bfdfed5fab5d49ae2e33f649e164545",
+        "model_path": "Dl4a/Dl4a.stl"
+      }
     },
     {
       "workpiece": "Kf1i",
       "moving": {
-        "path": "Kf1i/catalogue/impulse_100/moving/catalogue.json",
-        "trials": 100,
-        "settled": 6,
-        "unsettled": 94,
-        "poses": 2,
-        "groups": 2,
+        "path": "Kf1i/catalogue/impulse_10000/moving/catalogue.json",
+        "trials": 10000,
+        "settled": 523,
+        "unsettled": 9477,
+        "poses": 6,
+        "groups": 6,
         "grouping_model": "geometry-rounded-support-families-v1",
-        "raw_trials_sha256": "29ed1e74521ce5062f5efad2ec042e8cb3f5472688dd260bbc20ad05e3306650",
-        "catalogue_sha256": "b8455cbc93bb4995b3aca4f0763f1bd7e14e697eb6b7f369ee53562abc676a99",
-        "group_memberships_sha256": "1c8c61d055319320a6b2808af553c76cc6d54266a7940ce0fd597defbc3d0325",
+        "raw_trials_sha256": "977b5be1fb09f871e528371ad6d6bd025f439f09d8fe0d0c0f8c9942247f60c5",
+        "catalogue_sha256": "b2df434c7b93f26d0a6436133817254e3a5ce25ebf1e24e12544ab7c53dcc306",
+        "group_memberships_sha256": "d2a8dfd4755ae8c471439c5b4b87511b803f3262db6fe58e286e77bca7e70669",
         "mesh_sha256": "e87f5f88d802f8a85a2dee6c85f5306b1dd690860ddf9bb587ec1561e0e4097a",
-        "model_path": "Kf1i/Kf1i.stl"
+        "model_path": "Kf1i/Kf1i.stl",
+        "run_path": "Kf1i/simulations/20261209_impulse_10000/100mm_s",
+        "workers": 24,
+        "commit": "3bd3258e5820aab099c75687ee1345ea4154d769"
       },
       "stationary": {
         "path": "Kf1i/catalogue/grouped_10000/stationary/catalogue.json",
@@ -408,23 +564,40 @@
         "mesh_sha256": "e87f5f88d802f8a85a2dee6c85f5306b1dd690860ddf9bb587ec1561e0e4097a",
         "model_path": "Kf1i/Kf1i.stl"
       },
-      "stationary_section_sha256": "770e44109e16cec027c1cd16cabe3bdaa768567998d5910eb469a39eb25dc9fc"
+      "stationary_section_sha256": "770e44109e16cec027c1cd16cabe3bdaa768567998d5910eb469a39eb25dc9fc",
+      "archived_impulse_100_moving": {
+        "path": "Kf1i/catalogue/impulse_100/moving/catalogue.json",
+        "trials": 100,
+        "settled": 6,
+        "unsettled": 94,
+        "poses": 2,
+        "groups": 2,
+        "grouping_model": "geometry-rounded-support-families-v1",
+        "raw_trials_sha256": "29ed1e74521ce5062f5efad2ec042e8cb3f5472688dd260bbc20ad05e3306650",
+        "catalogue_sha256": "b8455cbc93bb4995b3aca4f0763f1bd7e14e697eb6b7f369ee53562abc676a99",
+        "group_memberships_sha256": "1c8c61d055319320a6b2808af553c76cc6d54266a7940ce0fd597defbc3d0325",
+        "mesh_sha256": "e87f5f88d802f8a85a2dee6c85f5306b1dd690860ddf9bb587ec1561e0e4097a",
+        "model_path": "Kf1i/Kf1i.stl"
+      }
     },
     {
       "workpiece": "Kf2a",
       "moving": {
-        "path": "Kf2a/catalogue/impulse_100/moving/catalogue.json",
-        "trials": 100,
-        "settled": 78,
-        "unsettled": 22,
-        "poses": 31,
-        "groups": 23,
+        "path": "Kf2a/catalogue/impulse_10000/moving/catalogue.json",
+        "trials": 10000,
+        "settled": 7269,
+        "unsettled": 2731,
+        "poses": 65,
+        "groups": 43,
         "grouping_model": "geometry-rounded-support-families-v1",
-        "raw_trials_sha256": "5ceee42a7d4c76a317c08e18c544eb433fe9f5fec5d3e292395f4bd525666869",
-        "catalogue_sha256": "5aa95ecd28e09386323f2e177595d3a88196df8ba516f7fe3c61cb5bccbb7529",
-        "group_memberships_sha256": "905eeeee3af779a28fafd1851e4a01c16f07fc19ce7b78324531a5188038f772",
+        "raw_trials_sha256": "4cb9e3423fd1833ca62df905c26fe6d4cd89d78a8e95cba2760e17f5e4fdef57",
+        "catalogue_sha256": "0ce3172d165690279f8d696219678c760615d70e04981fabec5b471d4e097077",
+        "group_memberships_sha256": "c18c17ad6771f22694e3307ecd3d1657e7ded847d5b8559db8f531674da41a8a",
         "mesh_sha256": "cd1bb04dda24ff3aa100827f1042e6abb2459c6bd1301fba1be041b49d1ab30c",
-        "model_path": "Kf2a/Kf2a.stl"
+        "model_path": "Kf2a/Kf2a.stl",
+        "run_path": "Kf2a/simulations/20261209_impulse_10000/100mm_s",
+        "workers": 24,
+        "commit": "6887937cfdab78aee909e63c922c73de06abc4cf"
       },
       "stationary": {
         "path": "Kf2a/catalogue/grouped_10000/stationary/catalogue.json",
@@ -446,23 +619,40 @@
         "mesh_sha256": "cd1bb04dda24ff3aa100827f1042e6abb2459c6bd1301fba1be041b49d1ab30c",
         "model_path": "Kf2a/Kf2a.stl"
       },
-      "stationary_section_sha256": "d3b547ce7d9b1e1bb742d2db07de41077328fcc54fb104b5079031844139a63a"
+      "stationary_section_sha256": "d3b547ce7d9b1e1bb742d2db07de41077328fcc54fb104b5079031844139a63a",
+      "archived_impulse_100_moving": {
+        "path": "Kf2a/catalogue/impulse_100/moving/catalogue.json",
+        "trials": 100,
+        "settled": 78,
+        "unsettled": 22,
+        "poses": 31,
+        "groups": 23,
+        "grouping_model": "geometry-rounded-support-families-v1",
+        "raw_trials_sha256": "5ceee42a7d4c76a317c08e18c544eb433fe9f5fec5d3e292395f4bd525666869",
+        "catalogue_sha256": "5aa95ecd28e09386323f2e177595d3a88196df8ba516f7fe3c61cb5bccbb7529",
+        "group_memberships_sha256": "905eeeee3af779a28fafd1851e4a01c16f07fc19ce7b78324531a5188038f772",
+        "mesh_sha256": "cd1bb04dda24ff3aa100827f1042e6abb2459c6bd1301fba1be041b49d1ab30c",
+        "model_path": "Kf2a/Kf2a.stl"
+      }
     },
     {
       "workpiece": "Kf4i",
       "moving": {
-        "path": "Kf4i/catalogue/impulse_100/moving/catalogue.json",
-        "trials": 100,
-        "settled": 52,
-        "unsettled": 48,
-        "poses": 23,
-        "groups": 17,
+        "path": "Kf4i/catalogue/impulse_10000/moving/catalogue.json",
+        "trials": 10000,
+        "settled": 5714,
+        "unsettled": 4286,
+        "poses": 90,
+        "groups": 52,
         "grouping_model": "geometry-rounded-support-families-v1",
-        "raw_trials_sha256": "cf69fe3d91ee68bbf7f24f73f71bcce29e8440fc4ccb8e424f3c0ca67ccbb819",
-        "catalogue_sha256": "2e4d3c4754c9439a9a8380652bc21a2f16e673dc487fca25ad57d830057861b1",
-        "group_memberships_sha256": "6275ab067c972a787ce46703939b75d48b158ab5d82bca4f5127222dcafa67b1",
+        "raw_trials_sha256": "dd87ef3c641a30a9514e3d932125d36d8ac8aee6e598b74fa5d58567339da1de",
+        "catalogue_sha256": "a4bf27798cffe096dac1546f2eedb86eeb2702146c17cc17f383b57348f00b7c",
+        "group_memberships_sha256": "1303d54de3e11a9e6c76da9391efbc8a0c3d1b67a4997098a9f1441207699488",
         "mesh_sha256": "56720a15e28abcf47d6705716e1033a8146c4970e212b7d3f3cd2f33ab3e64ca",
-        "model_path": "Kf4i/Kf4i.stl"
+        "model_path": "Kf4i/Kf4i.stl",
+        "run_path": "Kf4i/simulations/20261209_impulse_10000/100mm_s",
+        "workers": 24,
+        "commit": "9102114e1edab8b4304bc2148e4bb053aa6ebfa7"
       },
       "stationary": {
         "path": "Kf4i/catalogue/grouped_10000/stationary/catalogue.json",
@@ -484,23 +674,40 @@
         "mesh_sha256": "56720a15e28abcf47d6705716e1033a8146c4970e212b7d3f3cd2f33ab3e64ca",
         "model_path": "Kf4i/Kf4i.stl"
       },
-      "stationary_section_sha256": "e08ae6cd003fb7349f8f6ed64a7cc1590fb69fd5e70f9f3dd7e97d05bec5458b"
+      "stationary_section_sha256": "e08ae6cd003fb7349f8f6ed64a7cc1590fb69fd5e70f9f3dd7e97d05bec5458b",
+      "archived_impulse_100_moving": {
+        "path": "Kf4i/catalogue/impulse_100/moving/catalogue.json",
+        "trials": 100,
+        "settled": 52,
+        "unsettled": 48,
+        "poses": 23,
+        "groups": 17,
+        "grouping_model": "geometry-rounded-support-families-v1",
+        "raw_trials_sha256": "cf69fe3d91ee68bbf7f24f73f71bcce29e8440fc4ccb8e424f3c0ca67ccbb819",
+        "catalogue_sha256": "2e4d3c4754c9439a9a8380652bc21a2f16e673dc487fca25ad57d830057861b1",
+        "group_memberships_sha256": "6275ab067c972a787ce46703939b75d48b158ab5d82bca4f5127222dcafa67b1",
+        "mesh_sha256": "56720a15e28abcf47d6705716e1033a8146c4970e212b7d3f3cd2f33ab3e64ca",
+        "model_path": "Kf4i/Kf4i.stl"
+      }
     },
     {
       "workpiece": "Kk1a",
       "moving": {
-        "path": "Kk1a/catalogue/impulse_100/moving/catalogue.json",
-        "trials": 100,
-        "settled": 51,
-        "unsettled": 49,
-        "poses": 3,
-        "groups": 3,
+        "path": "Kk1a/catalogue/impulse_10000/moving/catalogue.json",
+        "trials": 10000,
+        "settled": 4953,
+        "unsettled": 5047,
+        "poses": 5,
+        "groups": 5,
         "grouping_model": "geometry-rounded-support-families-v1",
-        "raw_trials_sha256": "f40aa19db7e2b93963a88c0d31937d736ad8dc90a24d150644acefdd666e0588",
-        "catalogue_sha256": "06266cb2359a577be03d74719cc1a995cea785cca54e1767207c7ec4a762243c",
-        "group_memberships_sha256": "f9dfcd56c127c4fb5c300911068992739f97649e1bd829ddb6a251b79e67e6f4",
+        "raw_trials_sha256": "b39d312c28290ea33e19ed23337aa9fa0c006e8a5eb60dc1d93ef42e48fcf0ea",
+        "catalogue_sha256": "e9f17f062a0774930eafe90d9e86caccf606b1d844ebf0bb948b6e06c203198f",
+        "group_memberships_sha256": "32b93328c2996d1249501deb3564a5de46e849b8be90609b95821bb99bcb5e48",
         "mesh_sha256": "b8417afd1da3e03481f282abec1b30b43f3d1e7e8f4d93d07a58f8c92ef2669b",
-        "model_path": "Kk1a/Kk1a.stl"
+        "model_path": "Kk1a/Kk1a.stl",
+        "run_path": "Kk1a/simulations/20261209_impulse_10000/100mm_s",
+        "workers": 24,
+        "commit": "621e7de75776fba7fe2cc468fe1f7e6bb4f0016f"
       },
       "stationary": {
         "path": "Kk1a/catalogue/grouped_10000/stationary/catalogue.json",
@@ -522,23 +729,40 @@
         "mesh_sha256": "b8417afd1da3e03481f282abec1b30b43f3d1e7e8f4d93d07a58f8c92ef2669b",
         "model_path": "Kk1a/Kk1a.stl"
       },
-      "stationary_section_sha256": "e025d3b480a0a4621e882bc12cc8af2258c9f5dd04004f296ddc277907e07ca7"
+      "stationary_section_sha256": "e025d3b480a0a4621e882bc12cc8af2258c9f5dd04004f296ddc277907e07ca7",
+      "archived_impulse_100_moving": {
+        "path": "Kk1a/catalogue/impulse_100/moving/catalogue.json",
+        "trials": 100,
+        "settled": 51,
+        "unsettled": 49,
+        "poses": 3,
+        "groups": 3,
+        "grouping_model": "geometry-rounded-support-families-v1",
+        "raw_trials_sha256": "f40aa19db7e2b93963a88c0d31937d736ad8dc90a24d150644acefdd666e0588",
+        "catalogue_sha256": "06266cb2359a577be03d74719cc1a995cea785cca54e1767207c7ec4a762243c",
+        "group_memberships_sha256": "f9dfcd56c127c4fb5c300911068992739f97649e1bd829ddb6a251b79e67e6f4",
+        "mesh_sha256": "b8417afd1da3e03481f282abec1b30b43f3d1e7e8f4d93d07a58f8c92ef2669b",
+        "model_path": "Kk1a/Kk1a.stl"
+      }
     },
     {
       "workpiece": "Kk2i",
       "moving": {
-        "path": "Kk2i/catalogue/impulse_100/moving/catalogue.json",
-        "trials": 100,
-        "settled": 72,
-        "unsettled": 28,
-        "poses": 24,
-        "groups": 24,
+        "path": "Kk2i/catalogue/impulse_10000/moving/catalogue.json",
+        "trials": 10000,
+        "settled": 7607,
+        "unsettled": 2393,
+        "poses": 69,
+        "groups": 65,
         "grouping_model": "geometry-rounded-support-families-v1",
-        "raw_trials_sha256": "fde583fd7cac98f9e673dbc5334609403dffe337f50c2fe89cad9be97e61bf92",
-        "catalogue_sha256": "427266b1f78f82c8f85af11416e2517ca91db8881d20fe45f52cb645cf3ec4ba",
-        "group_memberships_sha256": "2aa13da7cc0677da87fa7606d6e4b84606ea9dc76fc712df2dfebd86400e097e",
+        "raw_trials_sha256": "b4c4ab361f217c5dc5116c1c254c1012558d0331bf27dfbc00096054a8e12251",
+        "catalogue_sha256": "1c3d31e0946149f75395e7ee48f4d16f3f5e0f6bc0ac1850b367d124abf76e7b",
+        "group_memberships_sha256": "0865ee414436c87cf5579157d2e59b832aa5fcb3b0521064a1d45d56631091d8",
         "mesh_sha256": "ec6ebb3923fcab8e0a02546aac25cb13f893584b551a81ced4315e1059195ef7",
-        "model_path": "Kk2i/Kk2i.stl"
+        "model_path": "Kk2i/Kk2i.stl",
+        "run_path": "Kk2i/simulations/20261209_impulse_10000/100mm_s",
+        "workers": 24,
+        "commit": "727a5d709405b5cf7c3e9e28416000b0e020faf3"
       },
       "stationary": {
         "path": "Kk2i/catalogue/grouped_10000/stationary/catalogue.json",
@@ -560,23 +784,40 @@
         "mesh_sha256": "ec6ebb3923fcab8e0a02546aac25cb13f893584b551a81ced4315e1059195ef7",
         "model_path": "Kk2i/Kk2i.stl"
       },
-      "stationary_section_sha256": "26798f210244639b6b526e171dd5cad9dd87985ea3220de4d7d85c62b60a3c82"
+      "stationary_section_sha256": "26798f210244639b6b526e171dd5cad9dd87985ea3220de4d7d85c62b60a3c82",
+      "archived_impulse_100_moving": {
+        "path": "Kk2i/catalogue/impulse_100/moving/catalogue.json",
+        "trials": 100,
+        "settled": 72,
+        "unsettled": 28,
+        "poses": 24,
+        "groups": 24,
+        "grouping_model": "geometry-rounded-support-families-v1",
+        "raw_trials_sha256": "fde583fd7cac98f9e673dbc5334609403dffe337f50c2fe89cad9be97e61bf92",
+        "catalogue_sha256": "427266b1f78f82c8f85af11416e2517ca91db8881d20fe45f52cb645cf3ec4ba",
+        "group_memberships_sha256": "2aa13da7cc0677da87fa7606d6e4b84606ea9dc76fc712df2dfebd86400e097e",
+        "mesh_sha256": "ec6ebb3923fcab8e0a02546aac25cb13f893584b551a81ced4315e1059195ef7",
+        "model_path": "Kk2i/Kk2i.stl"
+      }
     },
     {
       "workpiece": "Kk4a",
       "moving": {
-        "path": "Kk4a/catalogue/impulse_100/moving/catalogue.json",
-        "trials": 100,
-        "settled": 79,
-        "unsettled": 21,
-        "poses": 65,
+        "path": "Kk4a/catalogue/impulse_10000/moving/catalogue.json",
+        "trials": 10000,
+        "settled": 8835,
+        "unsettled": 1165,
+        "poses": 180,
         "groups": 4,
         "grouping_model": "geometry-rounded-support-families-v1",
-        "raw_trials_sha256": "3222e342c5c9f05bf92471c238336f06ec16e9d55143b9401d8ed717d4e26469",
-        "catalogue_sha256": "b4a2a43dac176f5855fd2eb8d4561c7ff32e93275c438d4b9175d956f461256e",
-        "group_memberships_sha256": "5e590d06f0e0970e9d0e61f1d56f8fc74f39bcd0b5f0d2c358fc061684315dec",
+        "raw_trials_sha256": "179b996bbbcf8f1b78e861a5cf38d8af74fa3b7b1ed5cad96f5c9eec8c6d6430",
+        "catalogue_sha256": "24000a8e258c0a6bbf8a638fa82aaeea3d911a9177407a230b7105c9ce73c35a",
+        "group_memberships_sha256": "2927a7f3a85aabb9b5e8ec575387a3879a15657ba6a19b2a2b5cbf6467fa42b7",
         "mesh_sha256": "8b9e742443c8153aca1f5afd3e68562d5cecd7ac9af010f2ede3b0162fa200c1",
-        "model_path": "Kk4a/Kk4a.stl"
+        "model_path": "Kk4a/Kk4a.stl",
+        "run_path": "Kk4a/simulations/20261209_impulse_10000/100mm_s",
+        "workers": 24,
+        "commit": "f4e674dd085b000a17d1411daee5c2729ad76009"
       },
       "stationary": {
         "path": "Kk4a/catalogue/grouped_10000/stationary/catalogue.json",
@@ -598,23 +839,40 @@
         "mesh_sha256": "8b9e742443c8153aca1f5afd3e68562d5cecd7ac9af010f2ede3b0162fa200c1",
         "model_path": "Kk4a/Kk4a.stl"
       },
-      "stationary_section_sha256": "d52661eeb6464e5aa678fc66f5497a13b8dfa5616727fba592f7da1813de4220"
+      "stationary_section_sha256": "d52661eeb6464e5aa678fc66f5497a13b8dfa5616727fba592f7da1813de4220",
+      "archived_impulse_100_moving": {
+        "path": "Kk4a/catalogue/impulse_100/moving/catalogue.json",
+        "trials": 100,
+        "settled": 79,
+        "unsettled": 21,
+        "poses": 65,
+        "groups": 4,
+        "grouping_model": "geometry-rounded-support-families-v1",
+        "raw_trials_sha256": "3222e342c5c9f05bf92471c238336f06ec16e9d55143b9401d8ed717d4e26469",
+        "catalogue_sha256": "b4a2a43dac176f5855fd2eb8d4561c7ff32e93275c438d4b9175d956f461256e",
+        "group_memberships_sha256": "5e590d06f0e0970e9d0e61f1d56f8fc74f39bcd0b5f0d2c358fc061684315dec",
+        "mesh_sha256": "8b9e742443c8153aca1f5afd3e68562d5cecd7ac9af010f2ede3b0162fa200c1",
+        "model_path": "Kk4a/Kk4a.stl"
+      }
     },
     {
       "workpiece": "Kl1i",
       "moving": {
-        "path": "Kl1i/catalogue/impulse_100/moving/catalogue.json",
-        "trials": 100,
-        "settled": 94,
-        "unsettled": 6,
-        "poses": 3,
-        "groups": 3,
+        "path": "Kl1i/catalogue/impulse_10000/moving/catalogue.json",
+        "trials": 10000,
+        "settled": 9466,
+        "unsettled": 534,
+        "poses": 5,
+        "groups": 5,
         "grouping_model": "geometry-rounded-support-families-v1",
-        "raw_trials_sha256": "09a043142aa13d08b08aaa499162bbe3a20858fc927f1dff0c6737ba591d9d89",
-        "catalogue_sha256": "e03d26aae6ca755677428adf45b5aec6804d2f5e466c1fb7e9e024246486940e",
-        "group_memberships_sha256": "246698bfe370b87af16f6198fff745b4f04dee525a34007e3209bb86ef8951f3",
+        "raw_trials_sha256": "5315153876b6dfa9db8a30eb8e625016a0b84da01b9c54ab1ddc5520e67fb1fc",
+        "catalogue_sha256": "5b2221b893f3c273238bc66e86f5dc79c04bb191efabebbb9c9aa37e10761197",
+        "group_memberships_sha256": "8849a990530ea9b64fe2b145b19a42b1d59fa58acc2e3241aab18df7dee81883",
         "mesh_sha256": "920ebed11289ff32d7dc0bab88a34e01e0fe5a57dd1fd4abc89360b83f595037",
-        "model_path": "Kl1i/Kl1i.stl"
+        "model_path": "Kl1i/Kl1i.stl",
+        "run_path": "Kl1i/simulations/20261209_impulse_10000/100mm_s",
+        "workers": 24,
+        "commit": "32eaed188a6f3d2cb3c4c9fa958c35f76057e2b4"
       },
       "stationary": {
         "path": "Kl1i/catalogue/grouped_10000/stationary/catalogue.json",
@@ -636,23 +894,40 @@
         "mesh_sha256": "920ebed11289ff32d7dc0bab88a34e01e0fe5a57dd1fd4abc89360b83f595037",
         "model_path": "Kl1i/Kl1i.stl"
       },
-      "stationary_section_sha256": "494823aca9bf59ee18caeb73218a16cd14ccf9d564c40025fbadbaf75b6a92de"
+      "stationary_section_sha256": "494823aca9bf59ee18caeb73218a16cd14ccf9d564c40025fbadbaf75b6a92de",
+      "archived_impulse_100_moving": {
+        "path": "Kl1i/catalogue/impulse_100/moving/catalogue.json",
+        "trials": 100,
+        "settled": 94,
+        "unsettled": 6,
+        "poses": 3,
+        "groups": 3,
+        "grouping_model": "geometry-rounded-support-families-v1",
+        "raw_trials_sha256": "09a043142aa13d08b08aaa499162bbe3a20858fc927f1dff0c6737ba591d9d89",
+        "catalogue_sha256": "e03d26aae6ca755677428adf45b5aec6804d2f5e466c1fb7e9e024246486940e",
+        "group_memberships_sha256": "246698bfe370b87af16f6198fff745b4f04dee525a34007e3209bb86ef8951f3",
+        "mesh_sha256": "920ebed11289ff32d7dc0bab88a34e01e0fe5a57dd1fd4abc89360b83f595037",
+        "model_path": "Kl1i/Kl1i.stl"
+      }
     },
     {
       "workpiece": "Kl2a",
       "moving": {
-        "path": "Kl2a/catalogue/impulse_100/moving/catalogue.json",
-        "trials": 100,
-        "settled": 99,
-        "unsettled": 1,
-        "poses": 20,
-        "groups": 20,
+        "path": "Kl2a/catalogue/impulse_10000/moving/catalogue.json",
+        "trials": 10000,
+        "settled": 9633,
+        "unsettled": 367,
+        "poses": 50,
+        "groups": 50,
         "grouping_model": "geometry-rounded-support-families-v1",
-        "raw_trials_sha256": "753e164e911cb32658b81b8c44ab97b068696e8daeb96b7fabc6f3d13f9f5b1f",
-        "catalogue_sha256": "85da5013b7290bca59186d5816e4dfe424f4a4f240266f3c03aabe0f6bf8b333",
-        "group_memberships_sha256": "c4a28765dc826838a1dd8bced67c66ee8c483eacfb47c37950eb1075eba315f9",
+        "raw_trials_sha256": "26b15f0706bec056133222c6ce167d94759fbead0b8206d3b7323f760f867569",
+        "catalogue_sha256": "1d94e3caee11acfe1ec8a0eb1d31f1b2c88ea368d40762fb908e850e6495cf83",
+        "group_memberships_sha256": "69fcbaa3a49fa497170b11a4c1616c8573008b364219822f376125b052281903",
         "mesh_sha256": "f874e82aea3486c1887ad267db840f2cd2899527241407e5f142bc8bcf70a5fe",
-        "model_path": "Kl2a/Kl2a.stl"
+        "model_path": "Kl2a/Kl2a.stl",
+        "run_path": "Kl2a/simulations/20261209_impulse_10000/100mm_s",
+        "workers": 24,
+        "commit": "88b87d61d029662931367bd8ec7c5a40e3ccc951"
       },
       "stationary": {
         "path": "Kl2a/catalogue/grouped_10000/stationary/catalogue.json",
@@ -674,23 +949,40 @@
         "mesh_sha256": "f874e82aea3486c1887ad267db840f2cd2899527241407e5f142bc8bcf70a5fe",
         "model_path": "Kl2a/Kl2a.stl"
       },
-      "stationary_section_sha256": "9ba6228302c6d49f5f298b9c9467f3b0a2dad074477ba7bff33bc3ed5ca709fb"
+      "stationary_section_sha256": "9ba6228302c6d49f5f298b9c9467f3b0a2dad074477ba7bff33bc3ed5ca709fb",
+      "archived_impulse_100_moving": {
+        "path": "Kl2a/catalogue/impulse_100/moving/catalogue.json",
+        "trials": 100,
+        "settled": 99,
+        "unsettled": 1,
+        "poses": 20,
+        "groups": 20,
+        "grouping_model": "geometry-rounded-support-families-v1",
+        "raw_trials_sha256": "753e164e911cb32658b81b8c44ab97b068696e8daeb96b7fabc6f3d13f9f5b1f",
+        "catalogue_sha256": "85da5013b7290bca59186d5816e4dfe424f4a4f240266f3c03aabe0f6bf8b333",
+        "group_memberships_sha256": "c4a28765dc826838a1dd8bced67c66ee8c483eacfb47c37950eb1075eba315f9",
+        "mesh_sha256": "f874e82aea3486c1887ad267db840f2cd2899527241407e5f142bc8bcf70a5fe",
+        "model_path": "Kl2a/Kl2a.stl"
+      }
     },
     {
       "workpiece": "Kl4i",
       "moving": {
-        "path": "Kl4i/catalogue/impulse_100/moving/catalogue.json",
-        "trials": 100,
-        "settled": 94,
-        "unsettled": 6,
-        "poses": 15,
-        "groups": 15,
+        "path": "Kl4i/catalogue/impulse_10000/moving/catalogue.json",
+        "trials": 10000,
+        "settled": 9643,
+        "unsettled": 357,
+        "poses": 75,
+        "groups": 75,
         "grouping_model": "geometry-rounded-support-families-v1",
-        "raw_trials_sha256": "80366096595d1a25e3d7d4c84c509c7a8baa7c822d9471e7f678cc4b67c9dde8",
-        "catalogue_sha256": "35b1137737d05c81646687e82e3a6e08f7d32f0e60befcd4f957c10f536372ea",
-        "group_memberships_sha256": "27b21c33f9dcd7c857fe322ab4e5ae822f1a3b743524a8a0ab15ff44cef3bf79",
+        "raw_trials_sha256": "f0653952cac7df6d387fec8a94b045e0f309a167313f8e997ed4a1ddb0f1851a",
+        "catalogue_sha256": "ee9651d221d9d61d5ee597cde95db0e56c9570c429101a405caf4dfa264bfb1e",
+        "group_memberships_sha256": "183b788085b92112a51c53e11340ffc46fca65f1520f41e33e5d4e441e93e47d",
         "mesh_sha256": "3b1586a009406e6108f590bbe6316004d9a6a18944d92b64d5f2e5acdff6e831",
-        "model_path": "Kl4i/Kl4i.stl"
+        "model_path": "Kl4i/Kl4i.stl",
+        "run_path": "Kl4i/simulations/20261209_impulse_10000/100mm_s",
+        "workers": 24,
+        "commit": "40f4942baabade33f0bb87b098d3a29287a0b52a"
       },
       "stationary": {
         "path": "Kl4i/catalogue/grouped_10000/stationary/catalogue.json",
@@ -712,23 +1004,40 @@
         "mesh_sha256": "3b1586a009406e6108f590bbe6316004d9a6a18944d92b64d5f2e5acdff6e831",
         "model_path": "Kl4i/Kl4i.stl"
       },
-      "stationary_section_sha256": "893f6ad099a7628f95b1a9c29ebaf7a0b0185a5bc6ff52126ced06d755b10b0b"
+      "stationary_section_sha256": "893f6ad099a7628f95b1a9c29ebaf7a0b0185a5bc6ff52126ced06d755b10b0b",
+      "archived_impulse_100_moving": {
+        "path": "Kl4i/catalogue/impulse_100/moving/catalogue.json",
+        "trials": 100,
+        "settled": 94,
+        "unsettled": 6,
+        "poses": 15,
+        "groups": 15,
+        "grouping_model": "geometry-rounded-support-families-v1",
+        "raw_trials_sha256": "80366096595d1a25e3d7d4c84c509c7a8baa7c822d9471e7f678cc4b67c9dde8",
+        "catalogue_sha256": "35b1137737d05c81646687e82e3a6e08f7d32f0e60befcd4f957c10f536372ea",
+        "group_memberships_sha256": "27b21c33f9dcd7c857fe322ab4e5ae822f1a3b743524a8a0ab15ff44cef3bf79",
+        "mesh_sha256": "3b1586a009406e6108f590bbe6316004d9a6a18944d92b64d5f2e5acdff6e831",
+        "model_path": "Kl4i/Kl4i.stl"
+      }
     },
     {
       "workpiece": "Qf1i",
       "moving": {
-        "path": "Qf1i/catalogue/impulse_100/moving/catalogue.json",
-        "trials": 100,
-        "settled": 100,
-        "unsettled": 0,
-        "poses": 4,
-        "groups": 4,
+        "path": "Qf1i/catalogue/impulse_10000/moving/catalogue.json",
+        "trials": 10000,
+        "settled": 9984,
+        "unsettled": 16,
+        "poses": 6,
+        "groups": 6,
         "grouping_model": "observed-seated-geodesic-basins-v1",
-        "raw_trials_sha256": "b8e3c459ccb16b16ded3e9a2c3539b1d84592fb09afd2b0aaa871f47fe3341ce",
-        "catalogue_sha256": "fad9adfa1c00f67954be77f957036b2b2c6c9b329805788a8a49ada8bb2e2596",
-        "group_memberships_sha256": "ed86fbbab586f4125c4b59dce47abe118e29dbda0ab729759f77df3c2199c9c2",
+        "raw_trials_sha256": "254fdeea01adf8f25584a7b51be67a782d9afa305f3fe2ca6071ac58e694d861",
+        "catalogue_sha256": "2d721bd025990b125dc1f0cf781ece42619a8b08ba0b8f57c47628f67582502c",
+        "group_memberships_sha256": "4722e04e367ddcab1d7b001231c31d3cf02eceb48ad96e7842fa8925a1b64b15",
         "mesh_sha256": "6c91ddc3f0da826cbbce9e657ee3fcc39f394adf7eaabd5bcde3419747008266",
-        "model_path": "Qf1i/Qf1i.stl"
+        "model_path": "Qf1i/Qf1i.stl",
+        "run_path": "Qf1i/simulations/20261209_impulse_10000/100mm_s",
+        "workers": 24,
+        "commit": "6b9370b506bccce049a2231737de97d1462c2923"
       },
       "stationary": {
         "path": "Qf1i/catalogue/grouped_10000/stationary/catalogue.json",
@@ -750,23 +1059,40 @@
         "mesh_sha256": "6c91ddc3f0da826cbbce9e657ee3fcc39f394adf7eaabd5bcde3419747008266",
         "model_path": "Qf1i/Qf1i.stl"
       },
-      "stationary_section_sha256": "01a204690813030726162a0ca7b78df9ab444651a30410ab99acfbc6d22d8bd0"
+      "stationary_section_sha256": "01a204690813030726162a0ca7b78df9ab444651a30410ab99acfbc6d22d8bd0",
+      "archived_impulse_100_moving": {
+        "path": "Qf1i/catalogue/impulse_100/moving/catalogue.json",
+        "trials": 100,
+        "settled": 100,
+        "unsettled": 0,
+        "poses": 4,
+        "groups": 4,
+        "grouping_model": "observed-seated-geodesic-basins-v1",
+        "raw_trials_sha256": "b8e3c459ccb16b16ded3e9a2c3539b1d84592fb09afd2b0aaa871f47fe3341ce",
+        "catalogue_sha256": "fad9adfa1c00f67954be77f957036b2b2c6c9b329805788a8a49ada8bb2e2596",
+        "group_memberships_sha256": "ed86fbbab586f4125c4b59dce47abe118e29dbda0ab729759f77df3c2199c9c2",
+        "mesh_sha256": "6c91ddc3f0da826cbbce9e657ee3fcc39f394adf7eaabd5bcde3419747008266",
+        "model_path": "Qf1i/Qf1i.stl"
+      }
     },
     {
       "workpiece": "Qf2a",
       "moving": {
-        "path": "Qf2a/catalogue/impulse_100/moving/catalogue.json",
-        "trials": 100,
-        "settled": 100,
-        "unsettled": 0,
-        "poses": 10,
-        "groups": 10,
+        "path": "Qf2a/catalogue/impulse_10000/moving/catalogue.json",
+        "trials": 10000,
+        "settled": 9988,
+        "unsettled": 12,
+        "poses": 13,
+        "groups": 13,
         "grouping_model": "observed-seated-geodesic-basins-v1",
-        "raw_trials_sha256": "a36d66c3e4a6da23e079485e677760cc601f93ed990d44685ae7ad5032bcb243",
-        "catalogue_sha256": "63e5ff20e3c4896c28ac7f0ba5d95326ca99fb7f58959835da4ea2cadd0adf0a",
-        "group_memberships_sha256": "7ce3c3889875e4167ef14de93cb01c3549de9d4a30c598be8dd7aa627ca3f3f6",
+        "raw_trials_sha256": "e2d7145b89729d5c3d15ca8bb526c3fd8fc843c7e0885ed834ab0f4916d26197",
+        "catalogue_sha256": "e03362dc86fd6f8c3f74d986074ac18b3a8e85f44837b70ec50a91232fa995f1",
+        "group_memberships_sha256": "386d4ca3f8c08a33bfb2bea32ddd45e82a849750cd5792a3bce343b23e0ad029",
         "mesh_sha256": "b1f4448b82583ddeead119df5c4df5764268f553885e474d160a26f577c30219",
-        "model_path": "Qf2a/Qf2a.stl"
+        "model_path": "Qf2a/Qf2a.stl",
+        "run_path": "Qf2a/simulations/20261209_impulse_10000/100mm_s",
+        "workers": 24,
+        "commit": "9d035990208bf6e14f35aa6a4a4953e0e6990fa8"
       },
       "stationary": {
         "path": "Qf2a/catalogue/grouped_10000/stationary/catalogue.json",
@@ -788,23 +1114,40 @@
         "mesh_sha256": "b1f4448b82583ddeead119df5c4df5764268f553885e474d160a26f577c30219",
         "model_path": "Qf2a/Qf2a.stl"
       },
-      "stationary_section_sha256": "bce6eace69d978e2dedadfbe2be2bdde9d4c70ba3ccf696a4fc52c14c42294d4"
+      "stationary_section_sha256": "bce6eace69d978e2dedadfbe2be2bdde9d4c70ba3ccf696a4fc52c14c42294d4",
+      "archived_impulse_100_moving": {
+        "path": "Qf2a/catalogue/impulse_100/moving/catalogue.json",
+        "trials": 100,
+        "settled": 100,
+        "unsettled": 0,
+        "poses": 10,
+        "groups": 10,
+        "grouping_model": "observed-seated-geodesic-basins-v1",
+        "raw_trials_sha256": "a36d66c3e4a6da23e079485e677760cc601f93ed990d44685ae7ad5032bcb243",
+        "catalogue_sha256": "63e5ff20e3c4896c28ac7f0ba5d95326ca99fb7f58959835da4ea2cadd0adf0a",
+        "group_memberships_sha256": "7ce3c3889875e4167ef14de93cb01c3549de9d4a30c598be8dd7aa627ca3f3f6",
+        "mesh_sha256": "b1f4448b82583ddeead119df5c4df5764268f553885e474d160a26f577c30219",
+        "model_path": "Qf2a/Qf2a.stl"
+      }
     },
     {
       "workpiece": "Qf4i",
       "moving": {
-        "path": "Qf4i/catalogue/impulse_100/moving/catalogue.json",
-        "trials": 100,
-        "settled": 100,
-        "unsettled": 0,
-        "poses": 16,
-        "groups": 16,
+        "path": "Qf4i/catalogue/impulse_10000/moving/catalogue.json",
+        "trials": 10000,
+        "settled": 9997,
+        "unsettled": 3,
+        "poses": 21,
+        "groups": 21,
         "grouping_model": "observed-seated-geodesic-basins-v1",
-        "raw_trials_sha256": "b14e406122c1ddc60239b735a15d856acc4f2113ce9d85388e35e24e99e0177e",
-        "catalogue_sha256": "22cc8ae4cbb0a037d209ef2b0550b0d4c3294458ad88aaad63620ab07e9e9677",
-        "group_memberships_sha256": "ccfb5209f0700c9277b75b3de8a9f0c5122f3e2499fe1d0c51e6d9fbb5d44dbd",
+        "raw_trials_sha256": "903b2d6a7d83f6462104b55dd0706f94683b11d795aaf89232ff5277cf0334b6",
+        "catalogue_sha256": "99a63d2b5ca51cca3feec5d5d0f67fab4e49f962bf588fa7e1c2aa9e3bed2658",
+        "group_memberships_sha256": "a72fed8fd79a80848aec98f19fdae22f743730d9b6bfa1394815f6c235dad899",
         "mesh_sha256": "0bd39cf417181214696cff701a76820a538e26db9131bf062df542ea143441a1",
-        "model_path": "Qf4i/Qf4i.stl"
+        "model_path": "Qf4i/Qf4i.stl",
+        "run_path": "Qf4i/simulations/20261209_impulse_10000/100mm_s",
+        "workers": 24,
+        "commit": "5ddc55c98539ca07f46d85c392401bc3e72e44e2"
       },
       "stationary": {
         "path": "Qf4i/catalogue/grouped_10000/stationary/catalogue.json",
@@ -826,23 +1169,40 @@
         "mesh_sha256": "0bd39cf417181214696cff701a76820a538e26db9131bf062df542ea143441a1",
         "model_path": "Qf4i/Qf4i.stl"
       },
-      "stationary_section_sha256": "c03e915c08c30b74872865f26ff7df88cb00de9de6bb344a99902812588e5299"
+      "stationary_section_sha256": "c03e915c08c30b74872865f26ff7df88cb00de9de6bb344a99902812588e5299",
+      "archived_impulse_100_moving": {
+        "path": "Qf4i/catalogue/impulse_100/moving/catalogue.json",
+        "trials": 100,
+        "settled": 100,
+        "unsettled": 0,
+        "poses": 16,
+        "groups": 16,
+        "grouping_model": "observed-seated-geodesic-basins-v1",
+        "raw_trials_sha256": "b14e406122c1ddc60239b735a15d856acc4f2113ce9d85388e35e24e99e0177e",
+        "catalogue_sha256": "22cc8ae4cbb0a037d209ef2b0550b0d4c3294458ad88aaad63620ab07e9e9677",
+        "group_memberships_sha256": "ccfb5209f0700c9277b75b3de8a9f0c5122f3e2499fe1d0c51e6d9fbb5d44dbd",
+        "mesh_sha256": "0bd39cf417181214696cff701a76820a538e26db9131bf062df542ea143441a1",
+        "model_path": "Qf4i/Qf4i.stl"
+      }
     },
     {
       "workpiece": "Qk1a",
       "moving": {
-        "path": "Qk1a/catalogue/impulse_100/moving/catalogue.json",
-        "trials": 100,
-        "settled": 65,
-        "unsettled": 35,
-        "poses": 11,
-        "groups": 6,
+        "path": "Qk1a/catalogue/impulse_10000/moving/catalogue.json",
+        "trials": 10000,
+        "settled": 6394,
+        "unsettled": 3606,
+        "poses": 17,
+        "groups": 7,
         "grouping_model": "observed-seated-geodesic-basins-v1",
-        "raw_trials_sha256": "034601f6c3141feed81b22d062fa1cd51f5bc5e099d9a3961ea7f482f61535fe",
-        "catalogue_sha256": "39abd9f854598d52e58be653f4607fdada7f4f483eb9e1fbcbbed956ad9ab20c",
-        "group_memberships_sha256": "512ee58d8035da7d5e812cb0157832fcc01fbf12015f75e3edb049e0b98c5159",
+        "raw_trials_sha256": "f9ae93582a2e50e97aad7dee748d277fbd2dc0d9921dd287d1c9dbf5252ae11f",
+        "catalogue_sha256": "3749162bd7167b8f0f0c3e41aef724e0abd4daf44d2235453f4e84346967d1a4",
+        "group_memberships_sha256": "4a645752075be051a4cbeb3bebaf13bbb7014057f71e1fee3d0bcdcbe1e12ff3",
         "mesh_sha256": "d9ecf28b323ede64356d933d0f7b91f69848c4f6ba34b742888bbbc1c90461f0",
-        "model_path": "Qk1a/Qk1a.stl"
+        "model_path": "Qk1a/Qk1a.stl",
+        "run_path": "Qk1a/simulations/20261209_impulse_10000/100mm_s",
+        "workers": 24,
+        "commit": "0e51fe335f68ea15177a75deb68ab09ed06d8e24"
       },
       "stationary": {
         "path": "Qk1a/catalogue/grouped_10000/stationary/catalogue.json",
@@ -864,23 +1224,40 @@
         "mesh_sha256": "d9ecf28b323ede64356d933d0f7b91f69848c4f6ba34b742888bbbc1c90461f0",
         "model_path": "Qk1a/Qk1a.stl"
       },
-      "stationary_section_sha256": "aa62c192342af50345ab8168cc4f9c86ceab0860cfa9d90650ffbb89ef47bf81"
+      "stationary_section_sha256": "aa62c192342af50345ab8168cc4f9c86ceab0860cfa9d90650ffbb89ef47bf81",
+      "archived_impulse_100_moving": {
+        "path": "Qk1a/catalogue/impulse_100/moving/catalogue.json",
+        "trials": 100,
+        "settled": 65,
+        "unsettled": 35,
+        "poses": 11,
+        "groups": 6,
+        "grouping_model": "observed-seated-geodesic-basins-v1",
+        "raw_trials_sha256": "034601f6c3141feed81b22d062fa1cd51f5bc5e099d9a3961ea7f482f61535fe",
+        "catalogue_sha256": "39abd9f854598d52e58be653f4607fdada7f4f483eb9e1fbcbbed956ad9ab20c",
+        "group_memberships_sha256": "512ee58d8035da7d5e812cb0157832fcc01fbf12015f75e3edb049e0b98c5159",
+        "mesh_sha256": "d9ecf28b323ede64356d933d0f7b91f69848c4f6ba34b742888bbbc1c90461f0",
+        "model_path": "Qk1a/Qk1a.stl"
+      }
     },
     {
       "workpiece": "Qk2i",
       "moving": {
-        "path": "Qk2i/catalogue/impulse_100/moving/catalogue.json",
-        "trials": 100,
-        "settled": 99,
-        "unsettled": 1,
-        "poses": 15,
-        "groups": 15,
+        "path": "Qk2i/catalogue/impulse_10000/moving/catalogue.json",
+        "trials": 10000,
+        "settled": 9790,
+        "unsettled": 210,
+        "poses": 19,
+        "groups": 19,
         "grouping_model": "observed-seated-geodesic-basins-v1",
-        "raw_trials_sha256": "a768b0e5dd1518f30ff5a30c313ae67326d75c3467d55aea18aee6404e38adfc",
-        "catalogue_sha256": "419f0b35e66ae4c8de8e1197bbe2c42af1817a99a9783a51d2bbee19e1619dcb",
-        "group_memberships_sha256": "74d94b8c1db047ebf51d00d51dc6d655b8c9f82324e8007f8c76bc3c4532e74f",
+        "raw_trials_sha256": "37cdd0194982e3dcc793f9f7f5ad250f9aff36b840511ae372c1d1e79500c823",
+        "catalogue_sha256": "6eefd9d0169be22485f35c08102facb83ef835981e3a8583d478153e8fe21603",
+        "group_memberships_sha256": "db8c8201f2fe2186f4bcf9ef8115d15cec9d1d95a0a598f6113003a9d5a2e084",
         "mesh_sha256": "1487c64a4824ec3e6d8fd7b49c590dec8ce4306d4761aaece9f2cd2f703891d8",
-        "model_path": "Qk2i/Qk2i.stl"
+        "model_path": "Qk2i/Qk2i.stl",
+        "run_path": "Qk2i/simulations/20261209_impulse_10000/100mm_s",
+        "workers": 24,
+        "commit": "d5bdbb3d10a752c7dd0d9f27e0c74f7e71bf6f1b"
       },
       "stationary": {
         "path": "Qk2i/catalogue/grouped_10000/stationary/catalogue.json",
@@ -902,23 +1279,40 @@
         "mesh_sha256": "1487c64a4824ec3e6d8fd7b49c590dec8ce4306d4761aaece9f2cd2f703891d8",
         "model_path": "Qk2i/Qk2i.stl"
       },
-      "stationary_section_sha256": "886c7fbf79edb2642d884a71310ac1f9be5bbd050082e3f1befb0b35a8e6d79d"
+      "stationary_section_sha256": "886c7fbf79edb2642d884a71310ac1f9be5bbd050082e3f1befb0b35a8e6d79d",
+      "archived_impulse_100_moving": {
+        "path": "Qk2i/catalogue/impulse_100/moving/catalogue.json",
+        "trials": 100,
+        "settled": 99,
+        "unsettled": 1,
+        "poses": 15,
+        "groups": 15,
+        "grouping_model": "observed-seated-geodesic-basins-v1",
+        "raw_trials_sha256": "a768b0e5dd1518f30ff5a30c313ae67326d75c3467d55aea18aee6404e38adfc",
+        "catalogue_sha256": "419f0b35e66ae4c8de8e1197bbe2c42af1817a99a9783a51d2bbee19e1619dcb",
+        "group_memberships_sha256": "74d94b8c1db047ebf51d00d51dc6d655b8c9f82324e8007f8c76bc3c4532e74f",
+        "mesh_sha256": "1487c64a4824ec3e6d8fd7b49c590dec8ce4306d4761aaece9f2cd2f703891d8",
+        "model_path": "Qk2i/Qk2i.stl"
+      }
     },
     {
       "workpiece": "Qk4a",
       "moving": {
-        "path": "Qk4a/catalogue/impulse_100/moving/catalogue.json",
-        "trials": 100,
-        "settled": 100,
-        "unsettled": 0,
-        "poses": 21,
-        "groups": 21,
+        "path": "Qk4a/catalogue/impulse_10000/moving/catalogue.json",
+        "trials": 10000,
+        "settled": 9911,
+        "unsettled": 89,
+        "poses": 27,
+        "groups": 27,
         "grouping_model": "observed-seated-geodesic-basins-v1",
-        "raw_trials_sha256": "539f939a052281976fa3cd70f7bb15d834dafde98b9ec61a5068fc128a6c3eae",
-        "catalogue_sha256": "622d83a0066460a4c8b7779d98b738e35e6985fdb6e89fa951f4c56e331bd47e",
-        "group_memberships_sha256": "f43a00db3313c3c3f2c4a299509e5549d30ef118fe3fa2bbaaaadf8b47eff779",
+        "raw_trials_sha256": "f10bb54e368fbe04da0b6e8518fbe40d82ad666718e5a893c1eda657a7fab888",
+        "catalogue_sha256": "a8ad67005f4e58e4c68eff158df3ee2131d6fae28e74a8b51b0e6f8f2eaf667b",
+        "group_memberships_sha256": "a4a59d0620acbdb2a971df1d6406b6b2bbd5691189fd4c31c99c0727ab2f4d15",
         "mesh_sha256": "c3ee67ba9661bbd25c956c3e6df148d1660d35c8134e8975088267d8f78fa686",
-        "model_path": "Qk4a/Qk4a.stl"
+        "model_path": "Qk4a/Qk4a.stl",
+        "run_path": "Qk4a/simulations/20261209_impulse_10000/100mm_s",
+        "workers": 24,
+        "commit": "1a90d947dedaff66b3818a766ba64b63db2e70be"
       },
       "stationary": {
         "path": "Qk4a/catalogue/grouped_10000/stationary/catalogue.json",
@@ -940,23 +1334,40 @@
         "mesh_sha256": "c3ee67ba9661bbd25c956c3e6df148d1660d35c8134e8975088267d8f78fa686",
         "model_path": "Qk4a/Qk4a.stl"
       },
-      "stationary_section_sha256": "6fbb325d8f9293a7fa39a627d2330bab7ee11e80b06dcf0ea3598a7f17edb6c4"
+      "stationary_section_sha256": "6fbb325d8f9293a7fa39a627d2330bab7ee11e80b06dcf0ea3598a7f17edb6c4",
+      "archived_impulse_100_moving": {
+        "path": "Qk4a/catalogue/impulse_100/moving/catalogue.json",
+        "trials": 100,
+        "settled": 100,
+        "unsettled": 0,
+        "poses": 21,
+        "groups": 21,
+        "grouping_model": "observed-seated-geodesic-basins-v1",
+        "raw_trials_sha256": "539f939a052281976fa3cd70f7bb15d834dafde98b9ec61a5068fc128a6c3eae",
+        "catalogue_sha256": "622d83a0066460a4c8b7779d98b738e35e6985fdb6e89fa951f4c56e331bd47e",
+        "group_memberships_sha256": "f43a00db3313c3c3f2c4a299509e5549d30ef118fe3fa2bbaaaadf8b47eff779",
+        "mesh_sha256": "c3ee67ba9661bbd25c956c3e6df148d1660d35c8134e8975088267d8f78fa686",
+        "model_path": "Qk4a/Qk4a.stl"
+      }
     },
     {
       "workpiece": "Ql1i",
       "moving": {
-        "path": "Ql1i/catalogue/impulse_100/moving/catalogue.json",
-        "trials": 100,
-        "settled": 100,
-        "unsettled": 0,
-        "poses": 5,
-        "groups": 5,
+        "path": "Ql1i/catalogue/impulse_10000/moving/catalogue.json",
+        "trials": 10000,
+        "settled": 9982,
+        "unsettled": 18,
+        "poses": 6,
+        "groups": 6,
         "grouping_model": "observed-seated-geodesic-basins-v1",
-        "raw_trials_sha256": "ed019edd40f9a23197c3bbb15a526e0d0ed78c906dd155c236383776e31cb0ad",
-        "catalogue_sha256": "5da4e90967d6fd72c0f544a3a8b3ef85f0e6037ff0c0b34ca6aebd3bb65068aa",
-        "group_memberships_sha256": "9ca4f40229f7e066fc9edef7a32817676e7ed79f72b4723e5f8f77ec0ce4293f",
+        "raw_trials_sha256": "cad0e52b78d4e43cedd2537d6ef4cad9fff684aa42b43d5a1e948386abd7d102",
+        "catalogue_sha256": "c7374c7bd99059414f861780cc59c4f5c825d0776048963f2d7ad364f7b898a2",
+        "group_memberships_sha256": "424fc666b897fd3ba0482425b0bf6feb3ad5cc692bfb0d568b1ff2682c61f03e",
         "mesh_sha256": "987c1187181172a4bd0b02265dd90c29c95f9ec8839a0515d2fbd5cc2245544c",
-        "model_path": "Ql1i/Ql1i.stl"
+        "model_path": "Ql1i/Ql1i.stl",
+        "run_path": "Ql1i/simulations/20261209_impulse_10000/100mm_s",
+        "workers": 24,
+        "commit": "13b5e396ac9a55bcdf00e573571fe34c243d936b"
       },
       "stationary": {
         "path": "Ql1i/catalogue/grouped_10000/stationary/catalogue.json",
@@ -978,23 +1389,40 @@
         "mesh_sha256": "987c1187181172a4bd0b02265dd90c29c95f9ec8839a0515d2fbd5cc2245544c",
         "model_path": "Ql1i/Ql1i.stl"
       },
-      "stationary_section_sha256": "3b39edc536ea43b7f08ae8c41e8e0c66e3bfa461ef0adf92feecf527125e6d11"
+      "stationary_section_sha256": "3b39edc536ea43b7f08ae8c41e8e0c66e3bfa461ef0adf92feecf527125e6d11",
+      "archived_impulse_100_moving": {
+        "path": "Ql1i/catalogue/impulse_100/moving/catalogue.json",
+        "trials": 100,
+        "settled": 100,
+        "unsettled": 0,
+        "poses": 5,
+        "groups": 5,
+        "grouping_model": "observed-seated-geodesic-basins-v1",
+        "raw_trials_sha256": "ed019edd40f9a23197c3bbb15a526e0d0ed78c906dd155c236383776e31cb0ad",
+        "catalogue_sha256": "5da4e90967d6fd72c0f544a3a8b3ef85f0e6037ff0c0b34ca6aebd3bb65068aa",
+        "group_memberships_sha256": "9ca4f40229f7e066fc9edef7a32817676e7ed79f72b4723e5f8f77ec0ce4293f",
+        "mesh_sha256": "987c1187181172a4bd0b02265dd90c29c95f9ec8839a0515d2fbd5cc2245544c",
+        "model_path": "Ql1i/Ql1i.stl"
+      }
     },
     {
       "workpiece": "Ql2a",
       "moving": {
-        "path": "Ql2a/catalogue/impulse_100/moving/catalogue.json",
-        "trials": 100,
-        "settled": 99,
-        "unsettled": 1,
-        "poses": 8,
-        "groups": 8,
+        "path": "Ql2a/catalogue/impulse_10000/moving/catalogue.json",
+        "trials": 10000,
+        "settled": 9946,
+        "unsettled": 54,
+        "poses": 14,
+        "groups": 14,
         "grouping_model": "observed-seated-geodesic-basins-v1",
-        "raw_trials_sha256": "799e6e17e870f845af35e2205e98650e2647791e7d0d5e35d4b3c7d721579019",
-        "catalogue_sha256": "229276f968a055e7f649acfe782f8b70e46c9598fb7465988a02b63537cb00e1",
-        "group_memberships_sha256": "ee0673fc03e195162ef9592e474da350a83ebb2e6fb6b0d58210052a9da0b46b",
+        "raw_trials_sha256": "4f2f955974aad0ef38799d06aaa773c2dc56bb674b74d05f02824dba253a54f8",
+        "catalogue_sha256": "0395d8659d1b69660e5c936b306299ffd048bcce199d5a8e76eb6d8f609b505e",
+        "group_memberships_sha256": "14a2766d1929fab23499b5f246c649f015daf6b4b18972f2e420819969c288fd",
         "mesh_sha256": "3b0433b3546a7c2f504684c37e04f9d5001fa445558a74228864cf17ec4725c4",
-        "model_path": "Ql2a/Ql2a.stl"
+        "model_path": "Ql2a/Ql2a.stl",
+        "run_path": "Ql2a/simulations/20261209_impulse_10000/100mm_s",
+        "workers": 24,
+        "commit": "f81846f7d8177c8f4b125e0b5cd2765311cd7556"
       },
       "stationary": {
         "path": "Ql2a/catalogue/grouped_10000/stationary/catalogue.json",
@@ -1016,23 +1444,40 @@
         "mesh_sha256": "3b0433b3546a7c2f504684c37e04f9d5001fa445558a74228864cf17ec4725c4",
         "model_path": "Ql2a/Ql2a.stl"
       },
-      "stationary_section_sha256": "e7e3ca9c79c9afee550107559ae5bcc6e0885ba1b0f2012266c163631964ef24"
+      "stationary_section_sha256": "e7e3ca9c79c9afee550107559ae5bcc6e0885ba1b0f2012266c163631964ef24",
+      "archived_impulse_100_moving": {
+        "path": "Ql2a/catalogue/impulse_100/moving/catalogue.json",
+        "trials": 100,
+        "settled": 99,
+        "unsettled": 1,
+        "poses": 8,
+        "groups": 8,
+        "grouping_model": "observed-seated-geodesic-basins-v1",
+        "raw_trials_sha256": "799e6e17e870f845af35e2205e98650e2647791e7d0d5e35d4b3c7d721579019",
+        "catalogue_sha256": "229276f968a055e7f649acfe782f8b70e46c9598fb7465988a02b63537cb00e1",
+        "group_memberships_sha256": "ee0673fc03e195162ef9592e474da350a83ebb2e6fb6b0d58210052a9da0b46b",
+        "mesh_sha256": "3b0433b3546a7c2f504684c37e04f9d5001fa445558a74228864cf17ec4725c4",
+        "model_path": "Ql2a/Ql2a.stl"
+      }
     },
     {
       "workpiece": "Ql4i",
       "moving": {
-        "path": "Ql4i/catalogue/impulse_100/moving/catalogue.json",
-        "trials": 100,
-        "settled": 100,
-        "unsettled": 0,
-        "poses": 11,
-        "groups": 11,
+        "path": "Ql4i/catalogue/impulse_10000/moving/catalogue.json",
+        "trials": 10000,
+        "settled": 9970,
+        "unsettled": 30,
+        "poses": 24,
+        "groups": 24,
         "grouping_model": "observed-seated-geodesic-basins-v1",
-        "raw_trials_sha256": "df9ff53838421cb7ee8bd95286da5b8fbddf1736330b421841b3bb0b31df07c7",
-        "catalogue_sha256": "3917141d3ba29a01d9efd18d6914a47765a70ec75b6915c95326142306514537",
-        "group_memberships_sha256": "2936d92ab2dc14b8634d99207372d062dd2429a8674db1b3e337944030ebcb75",
+        "raw_trials_sha256": "4f34e9865d417f8e25eb913f2e32f52df027b2b34b89066bb33c87779a62d856",
+        "catalogue_sha256": "ff2976999572b916e4abf19f4e7692e88a94e14b8a38251656d6faeb7038334e",
+        "group_memberships_sha256": "bfd7248045e6f1b257fd7c8bb7695159a60299182ba4a80b303bb38f05e6f2b9",
         "mesh_sha256": "56d6ffc478806601b41f53c949e98b922b4b0e8bcadb1e8b6b62deeeea417ae5",
-        "model_path": "Ql4i/Ql4i.stl"
+        "model_path": "Ql4i/Ql4i.stl",
+        "run_path": "Ql4i/simulations/20261209_impulse_10000/100mm_s",
+        "workers": 24,
+        "commit": "f28037ea74a5de19f0b046d2ce5e77d90cb6fb09"
       },
       "stationary": {
         "path": "Ql4i/catalogue/grouped_10000/stationary/catalogue.json",
@@ -1054,23 +1499,40 @@
         "mesh_sha256": "56d6ffc478806601b41f53c949e98b922b4b0e8bcadb1e8b6b62deeeea417ae5",
         "model_path": "Ql4i/Ql4i.stl"
       },
-      "stationary_section_sha256": "8905724d97173270e8d7d13b9bc6c44571876bc4ddd7a188f476cef4b0ee5492"
+      "stationary_section_sha256": "8905724d97173270e8d7d13b9bc6c44571876bc4ddd7a188f476cef4b0ee5492",
+      "archived_impulse_100_moving": {
+        "path": "Ql4i/catalogue/impulse_100/moving/catalogue.json",
+        "trials": 100,
+        "settled": 100,
+        "unsettled": 0,
+        "poses": 11,
+        "groups": 11,
+        "grouping_model": "observed-seated-geodesic-basins-v1",
+        "raw_trials_sha256": "df9ff53838421cb7ee8bd95286da5b8fbddf1736330b421841b3bb0b31df07c7",
+        "catalogue_sha256": "3917141d3ba29a01d9efd18d6914a47765a70ec75b6915c95326142306514537",
+        "group_memberships_sha256": "2936d92ab2dc14b8634d99207372d062dd2429a8674db1b3e337944030ebcb75",
+        "mesh_sha256": "56d6ffc478806601b41f53c949e98b922b4b0e8bcadb1e8b6b62deeeea417ae5",
+        "model_path": "Ql4i/Ql4i.stl"
+      }
     },
     {
       "workpiece": "Rf1a",
       "moving": {
-        "path": "Rf1a/catalogue/impulse_100/moving/catalogue.json",
-        "trials": 100,
-        "settled": 100,
-        "unsettled": 0,
-        "poses": 16,
-        "groups": 14,
+        "path": "Rf1a/catalogue/impulse_10000/moving/catalogue.json",
+        "trials": 10000,
+        "settled": 9960,
+        "unsettled": 40,
+        "poses": 20,
+        "groups": 17,
         "grouping_model": "observed-seated-geodesic-basins-v1",
-        "raw_trials_sha256": "45d5115641bfc69ebb8e666cd22e44e6883a7dfc152e0cf5f9104f1552c9cd65",
-        "catalogue_sha256": "8bd016d6c6f63c0d8175379d06902c9276e86049f70f5e0805e51f2fe51cd273",
-        "group_memberships_sha256": "c58ef014c7249b52088761fa05f29c277bb74e561d521119fc8d0e3f7f9de493",
+        "raw_trials_sha256": "225c0dd654bd7f97e2f310ec6cab62e1d5984f9c20c3a477e101fa2e0c842ee1",
+        "catalogue_sha256": "b4e6175e883c61c256fe9bff0b761831a7893f727a815736de3a1317dc697bc1",
+        "group_memberships_sha256": "621ab4615817cf7653fb1b512939c2f571190277c2d70fd8a2024df5fd675300",
         "mesh_sha256": "130bda10a9a24b2a8f263fb49c875733e7d544ed293922498c5c415fd3dfea39",
-        "model_path": "Rf1a/Rf1a.stl"
+        "model_path": "Rf1a/Rf1a.stl",
+        "run_path": "Rf1a/simulations/20261209_impulse_10000/100mm_s",
+        "workers": 24,
+        "commit": "25108c94a9e2a8b77df8c0b8210c108fbbe31a07"
       },
       "stationary": {
         "path": "Rf1a/catalogue/grouped_10000/stationary/catalogue.json",
@@ -1092,23 +1554,40 @@
         "mesh_sha256": "130bda10a9a24b2a8f263fb49c875733e7d544ed293922498c5c415fd3dfea39",
         "model_path": "Rf1a/Rf1a.stl"
       },
-      "stationary_section_sha256": "af4f089208163432fa2901f812a416250e2aeae7568e752089d2cedf02b64a9a"
+      "stationary_section_sha256": "af4f089208163432fa2901f812a416250e2aeae7568e752089d2cedf02b64a9a",
+      "archived_impulse_100_moving": {
+        "path": "Rf1a/catalogue/impulse_100/moving/catalogue.json",
+        "trials": 100,
+        "settled": 100,
+        "unsettled": 0,
+        "poses": 16,
+        "groups": 14,
+        "grouping_model": "observed-seated-geodesic-basins-v1",
+        "raw_trials_sha256": "45d5115641bfc69ebb8e666cd22e44e6883a7dfc152e0cf5f9104f1552c9cd65",
+        "catalogue_sha256": "8bd016d6c6f63c0d8175379d06902c9276e86049f70f5e0805e51f2fe51cd273",
+        "group_memberships_sha256": "c58ef014c7249b52088761fa05f29c277bb74e561d521119fc8d0e3f7f9de493",
+        "mesh_sha256": "130bda10a9a24b2a8f263fb49c875733e7d544ed293922498c5c415fd3dfea39",
+        "model_path": "Rf1a/Rf1a.stl"
+      }
     },
     {
       "workpiece": "Rf2i",
       "moving": {
-        "path": "Rf2i/catalogue/impulse_100/moving/catalogue.json",
-        "trials": 100,
-        "settled": 100,
-        "unsettled": 0,
-        "poses": 10,
-        "groups": 10,
+        "path": "Rf2i/catalogue/impulse_10000/moving/catalogue.json",
+        "trials": 10000,
+        "settled": 9955,
+        "unsettled": 45,
+        "poses": 14,
+        "groups": 14,
         "grouping_model": "observed-seated-geodesic-basins-v1",
-        "raw_trials_sha256": "e928092b56b512668db9c6545df4fd45db8ac092fee23afdba92435ab9feef84",
-        "catalogue_sha256": "dfee1739abfeafe01ccedd5a8ef189245428b81568170bdfcfb56c5b46335600",
-        "group_memberships_sha256": "ff521335dfedcc29dbf0c05cc395f1ded2f98051407ae599b7a3fe450278c868",
+        "raw_trials_sha256": "d139197a05c01d44238a84397b7df5e76b410a1f11da99da6a2d8f17b4910906",
+        "catalogue_sha256": "f24b6ea2e57491da551dee7d0f937c92d2ba924b3278dfb61d5ba40b5a4a6c99",
+        "group_memberships_sha256": "29d0b14ae221de2b26d188418a845580c9b3e1d61a6b3c3ce7959b233f148e41",
         "mesh_sha256": "6611ee5b1d11672c0e8f6c8ff459428f914cc1e24fa7c903522aeb21ce449668",
-        "model_path": "Rf2i/Rf2i.stl"
+        "model_path": "Rf2i/Rf2i.stl",
+        "run_path": "Rf2i/simulations/20261209_impulse_10000/100mm_s",
+        "workers": 24,
+        "commit": "175b35d9ee9db870ceaebad7c77592098459bbaf"
       },
       "stationary": {
         "path": "Rf2i/catalogue/grouped_10000/stationary/catalogue.json",
@@ -1130,23 +1609,40 @@
         "mesh_sha256": "6611ee5b1d11672c0e8f6c8ff459428f914cc1e24fa7c903522aeb21ce449668",
         "model_path": "Rf2i/Rf2i.stl"
       },
-      "stationary_section_sha256": "7b8e5df72b7902a2893cec2291c5558086ae60e3f2b1ab5ba1f06f711bbe79e5"
+      "stationary_section_sha256": "7b8e5df72b7902a2893cec2291c5558086ae60e3f2b1ab5ba1f06f711bbe79e5",
+      "archived_impulse_100_moving": {
+        "path": "Rf2i/catalogue/impulse_100/moving/catalogue.json",
+        "trials": 100,
+        "settled": 100,
+        "unsettled": 0,
+        "poses": 10,
+        "groups": 10,
+        "grouping_model": "observed-seated-geodesic-basins-v1",
+        "raw_trials_sha256": "e928092b56b512668db9c6545df4fd45db8ac092fee23afdba92435ab9feef84",
+        "catalogue_sha256": "dfee1739abfeafe01ccedd5a8ef189245428b81568170bdfcfb56c5b46335600",
+        "group_memberships_sha256": "ff521335dfedcc29dbf0c05cc395f1ded2f98051407ae599b7a3fe450278c868",
+        "mesh_sha256": "6611ee5b1d11672c0e8f6c8ff459428f914cc1e24fa7c903522aeb21ce449668",
+        "model_path": "Rf2i/Rf2i.stl"
+      }
     },
     {
       "workpiece": "Rf3a",
       "moving": {
-        "path": "Rf3a/catalogue/impulse_100/moving/catalogue.json",
-        "trials": 100,
-        "settled": 100,
-        "unsettled": 0,
-        "poses": 8,
-        "groups": 8,
+        "path": "Rf3a/catalogue/impulse_10000/moving/catalogue.json",
+        "trials": 10000,
+        "settled": 9980,
+        "unsettled": 20,
+        "poses": 16,
+        "groups": 14,
         "grouping_model": "observed-seated-geodesic-basins-v1",
-        "raw_trials_sha256": "417a64f7ae79c945d1f6746545682d5e987a78b2b723e37d9bac7acc14ca2289",
-        "catalogue_sha256": "9102ad985890d6f7d500fb8458467c0aa593fcf565eb867f86e5210284221bc3",
-        "group_memberships_sha256": "fd9029a4bbd6d7f03233a456af95efedd07bfb071b0e39dc4e0dde9527fa9145",
+        "raw_trials_sha256": "a3d2983ec2ee563b719237758e82f6a2075c3b1927abeb364f1ca862517e0bd9",
+        "catalogue_sha256": "0580bb85e3b3ecde69b263f1564f241a77b15ed72977f9a53c78c482e0d3567e",
+        "group_memberships_sha256": "6237b0324647483d3abd80b16e2b7e3577dbe87a8929c87d0bc8a9191f39eae1",
         "mesh_sha256": "f1d0c3e35966ce3f2ab6a00848e0672eead5c3faed6ac3c2c71599e04328de18",
-        "model_path": "Rf3a/Rf3a.stl"
+        "model_path": "Rf3a/Rf3a.stl",
+        "run_path": "Rf3a/simulations/20261209_impulse_10000/100mm_s",
+        "workers": 24,
+        "commit": "d488e05cda20790f761761a69fd749bff2a49784"
       },
       "stationary": {
         "path": "Rf3a/catalogue/grouped_10000/stationary/catalogue.json",
@@ -1168,23 +1664,40 @@
         "mesh_sha256": "f1d0c3e35966ce3f2ab6a00848e0672eead5c3faed6ac3c2c71599e04328de18",
         "model_path": "Rf3a/Rf3a.stl"
       },
-      "stationary_section_sha256": "47f2a37c9243c0aaf49dd9acfcd035d17221add15b721357fb8a1881c97682e1"
+      "stationary_section_sha256": "47f2a37c9243c0aaf49dd9acfcd035d17221add15b721357fb8a1881c97682e1",
+      "archived_impulse_100_moving": {
+        "path": "Rf3a/catalogue/impulse_100/moving/catalogue.json",
+        "trials": 100,
+        "settled": 100,
+        "unsettled": 0,
+        "poses": 8,
+        "groups": 8,
+        "grouping_model": "observed-seated-geodesic-basins-v1",
+        "raw_trials_sha256": "417a64f7ae79c945d1f6746545682d5e987a78b2b723e37d9bac7acc14ca2289",
+        "catalogue_sha256": "9102ad985890d6f7d500fb8458467c0aa593fcf565eb867f86e5210284221bc3",
+        "group_memberships_sha256": "fd9029a4bbd6d7f03233a456af95efedd07bfb071b0e39dc4e0dde9527fa9145",
+        "mesh_sha256": "f1d0c3e35966ce3f2ab6a00848e0672eead5c3faed6ac3c2c71599e04328de18",
+        "model_path": "Rf3a/Rf3a.stl"
+      }
     },
     {
       "workpiece": "Rf4i",
       "moving": {
-        "path": "Rf4i/catalogue/impulse_100/moving/catalogue.json",
-        "trials": 100,
-        "settled": 100,
-        "unsettled": 0,
-        "poses": 16,
-        "groups": 16,
+        "path": "Rf4i/catalogue/impulse_10000/moving/catalogue.json",
+        "trials": 10000,
+        "settled": 9994,
+        "unsettled": 6,
+        "poses": 19,
+        "groups": 19,
         "grouping_model": "observed-seated-geodesic-basins-v1",
-        "raw_trials_sha256": "581806df85e72e0ac88c87f9e0d64c71ab4d3dfc23da2db1539073a38b28120b",
-        "catalogue_sha256": "d95ba425d86641e0ab066051146ef94779f7726e51a5fd12687fd68e4cf3b61b",
-        "group_memberships_sha256": "44e5bfd4ab8c4738b7fe13725bdc6f82a23c54670d02354438174fc9fb9e86a7",
+        "raw_trials_sha256": "6343cacfe273919ab9f58c0549eb5e39ed9645e3fa4ee88cc6633e88d3476281",
+        "catalogue_sha256": "5f815e6d63afa262be8fca0cae16f7b8deb4c59acd2f59fc830233f9adf1c295",
+        "group_memberships_sha256": "115439ce60f94940a8e0b4ea0353781b8d1376d928bffa78ac89290c8c85b743",
         "mesh_sha256": "32931a56610683b5008af43f249285b7020566283292fd1cde2bc0dda0fbab3d",
-        "model_path": "Rf4i/Rf4i.stl"
+        "model_path": "Rf4i/Rf4i.stl",
+        "run_path": "Rf4i/simulations/20261209_impulse_10000/100mm_s",
+        "workers": 24,
+        "commit": "1f2e554382aa26e2f3f3d2c507b429eb240c005f"
       },
       "stationary": {
         "path": "Rf4i/catalogue/grouped_10000/stationary/catalogue.json",
@@ -1206,23 +1719,40 @@
         "mesh_sha256": "32931a56610683b5008af43f249285b7020566283292fd1cde2bc0dda0fbab3d",
         "model_path": "Rf4i/Rf4i.stl"
       },
-      "stationary_section_sha256": "e3b8daee4c620c46b00d095332502496e7a6a01f72985661771415919a3843fd"
+      "stationary_section_sha256": "e3b8daee4c620c46b00d095332502496e7a6a01f72985661771415919a3843fd",
+      "archived_impulse_100_moving": {
+        "path": "Rf4i/catalogue/impulse_100/moving/catalogue.json",
+        "trials": 100,
+        "settled": 100,
+        "unsettled": 0,
+        "poses": 16,
+        "groups": 16,
+        "grouping_model": "observed-seated-geodesic-basins-v1",
+        "raw_trials_sha256": "581806df85e72e0ac88c87f9e0d64c71ab4d3dfc23da2db1539073a38b28120b",
+        "catalogue_sha256": "d95ba425d86641e0ab066051146ef94779f7726e51a5fd12687fd68e4cf3b61b",
+        "group_memberships_sha256": "44e5bfd4ab8c4738b7fe13725bdc6f82a23c54670d02354438174fc9fb9e86a7",
+        "mesh_sha256": "32931a56610683b5008af43f249285b7020566283292fd1cde2bc0dda0fbab3d",
+        "model_path": "Rf4i/Rf4i.stl"
+      }
     },
     {
       "workpiece": "Rk1a",
       "moving": {
-        "path": "Rk1a/catalogue/impulse_100/moving/catalogue.json",
-        "trials": 100,
-        "settled": 97,
-        "unsettled": 3,
-        "poses": 22,
-        "groups": 22,
+        "path": "Rk1a/catalogue/impulse_10000/moving/catalogue.json",
+        "trials": 10000,
+        "settled": 9634,
+        "unsettled": 366,
+        "poses": 39,
+        "groups": 31,
         "grouping_model": "observed-seated-geodesic-basins-v1",
-        "raw_trials_sha256": "61b26c11658c16404a33700e2ac6140d3a6cdcaf47bfb136f97f8ffb5576340d",
-        "catalogue_sha256": "189d3e26fd2b316774b559054d687060cf2168ba104e00d88f6075339b4398ce",
-        "group_memberships_sha256": "2ec63a5bffc6dcb1ffb564624bd514fbd44b2a3fbabd435d2948f716b932dafc",
+        "raw_trials_sha256": "681c566e2fffac02d5781b96b35f8d9155a25c3f7ca08c859fcdba8a3814d85c",
+        "catalogue_sha256": "18551e372d6101e0e3777b4a68598118eef43fbaed64387d1f716a3ffae5e5b8",
+        "group_memberships_sha256": "a3100d73f643ef7a9944b755f16b04b23f77a26c8a202ec8927de4b22e6c8854",
         "mesh_sha256": "f707cddf3a9c7e90a1dd8751982a4add17d0be28b4cdc8bab7eba04d9544ad0e",
-        "model_path": "Rk1a/Rk1a.stl"
+        "model_path": "Rk1a/Rk1a.stl",
+        "run_path": "Rk1a/simulations/20261209_impulse_10000/100mm_s",
+        "workers": 24,
+        "commit": "26a339e6203baf8ab9e307cf0d74afaa607a31ff"
       },
       "stationary": {
         "path": "Rk1a/catalogue/grouped_10000/stationary/catalogue.json",
@@ -1244,23 +1774,40 @@
         "mesh_sha256": "f707cddf3a9c7e90a1dd8751982a4add17d0be28b4cdc8bab7eba04d9544ad0e",
         "model_path": "Rk1a/Rk1a.stl"
       },
-      "stationary_section_sha256": "48494d8437e026dae03487dd84ee7fc35c7ad22685a2c91d1aedb4229b5498ca"
+      "stationary_section_sha256": "48494d8437e026dae03487dd84ee7fc35c7ad22685a2c91d1aedb4229b5498ca",
+      "archived_impulse_100_moving": {
+        "path": "Rk1a/catalogue/impulse_100/moving/catalogue.json",
+        "trials": 100,
+        "settled": 97,
+        "unsettled": 3,
+        "poses": 22,
+        "groups": 22,
+        "grouping_model": "observed-seated-geodesic-basins-v1",
+        "raw_trials_sha256": "61b26c11658c16404a33700e2ac6140d3a6cdcaf47bfb136f97f8ffb5576340d",
+        "catalogue_sha256": "189d3e26fd2b316774b559054d687060cf2168ba104e00d88f6075339b4398ce",
+        "group_memberships_sha256": "2ec63a5bffc6dcb1ffb564624bd514fbd44b2a3fbabd435d2948f716b932dafc",
+        "mesh_sha256": "f707cddf3a9c7e90a1dd8751982a4add17d0be28b4cdc8bab7eba04d9544ad0e",
+        "model_path": "Rk1a/Rk1a.stl"
+      }
     },
     {
       "workpiece": "Rk2i",
       "moving": {
-        "path": "Rk2i/catalogue/impulse_100/moving/catalogue.json",
-        "trials": 100,
-        "settled": 100,
-        "unsettled": 0,
+        "path": "Rk2i/catalogue/impulse_10000/moving/catalogue.json",
+        "trials": 10000,
+        "settled": 9902,
+        "unsettled": 98,
         "poses": 12,
         "groups": 12,
         "grouping_model": "observed-seated-geodesic-basins-v1",
-        "raw_trials_sha256": "c573bef068e346a687ed420b4c42cc5832899842c2fc52859e328f11b9eff1fa",
-        "catalogue_sha256": "8cf0b72410410a8ffd7c83c0022601185941a7a4c3df76026a5d5d0f5422ab4b",
-        "group_memberships_sha256": "f463934ad920f820a0a94572dbea944cd50221f076f6bdddc8b8f79e994a38a6",
+        "raw_trials_sha256": "444b387519539bcce261f520daa47e8640dd2a576f05d371b7ba1185955d2729",
+        "catalogue_sha256": "5e1729e62d4bf5dc6eb3968668bbc14c228e97333110d451744926f76cc0acb7",
+        "group_memberships_sha256": "cd54cd02d99113edd062f65633868e9191a0578be021034e9a56a2aa60030305",
         "mesh_sha256": "a345b49394e9deaf218011ad521dcef7df5f00a42d9e35f938aa4789c6a7e9e4",
-        "model_path": "Rk2i/Rk2i.stl"
+        "model_path": "Rk2i/Rk2i.stl",
+        "run_path": "Rk2i/simulations/20261209_impulse_10000/100mm_s",
+        "workers": 24,
+        "commit": "7fcdc6ede931626635a28b9f52dd377f97e73e8c"
       },
       "stationary": {
         "path": "Rk2i/catalogue/grouped_10000/stationary/catalogue.json",
@@ -1282,23 +1829,40 @@
         "mesh_sha256": "a345b49394e9deaf218011ad521dcef7df5f00a42d9e35f938aa4789c6a7e9e4",
         "model_path": "Rk2i/Rk2i.stl"
       },
-      "stationary_section_sha256": "08764b709cbe395c36cff3eb6c1401d00d32e5f3d3441f8fd42bc25027a1cbf9"
+      "stationary_section_sha256": "08764b709cbe395c36cff3eb6c1401d00d32e5f3d3441f8fd42bc25027a1cbf9",
+      "archived_impulse_100_moving": {
+        "path": "Rk2i/catalogue/impulse_100/moving/catalogue.json",
+        "trials": 100,
+        "settled": 100,
+        "unsettled": 0,
+        "poses": 12,
+        "groups": 12,
+        "grouping_model": "observed-seated-geodesic-basins-v1",
+        "raw_trials_sha256": "c573bef068e346a687ed420b4c42cc5832899842c2fc52859e328f11b9eff1fa",
+        "catalogue_sha256": "8cf0b72410410a8ffd7c83c0022601185941a7a4c3df76026a5d5d0f5422ab4b",
+        "group_memberships_sha256": "f463934ad920f820a0a94572dbea944cd50221f076f6bdddc8b8f79e994a38a6",
+        "mesh_sha256": "a345b49394e9deaf218011ad521dcef7df5f00a42d9e35f938aa4789c6a7e9e4",
+        "model_path": "Rk2i/Rk2i.stl"
+      }
     },
     {
       "workpiece": "Rk3a",
       "moving": {
-        "path": "Rk3a/catalogue/impulse_100/moving/catalogue.json",
-        "trials": 100,
-        "settled": 96,
-        "unsettled": 4,
-        "poses": 15,
-        "groups": 12,
+        "path": "Rk3a/catalogue/impulse_10000/moving/catalogue.json",
+        "trials": 10000,
+        "settled": 9650,
+        "unsettled": 350,
+        "poses": 21,
+        "groups": 17,
         "grouping_model": "observed-seated-geodesic-basins-v1",
-        "raw_trials_sha256": "aa4e8203d7325d6b60e64cfc3de1154de4951b370bf8b504e73b77f5a347ab58",
-        "catalogue_sha256": "67a39539e9428192925cd248c65c9df3fd0c5d34351088ef11829f19a53dcbc2",
-        "group_memberships_sha256": "6f0dd46330e11ea4feead2119b3258d947e58c0eabb9674d8ed128d1430b2bcb",
+        "raw_trials_sha256": "a018376493cb6b8de0989da88beca6384d8bfc8e4afc4e1329788b1654bcc2ef",
+        "catalogue_sha256": "b6da7ec2fa8e8b9bddfecb8fe4bc728c17b62992c4d49b0410298083f2aec98e",
+        "group_memberships_sha256": "102c7cc81f5b02c998f2e96f54ff97471bc7aab8bca57b963211ef12cc2a40e7",
         "mesh_sha256": "7ea84f90d1f61c9f5eb62b3422d79c39ebfbf3fe4be5856f024515fbfcf06d2a",
-        "model_path": "Rk3a/Rk3a.stl"
+        "model_path": "Rk3a/Rk3a.stl",
+        "run_path": "Rk3a/simulations/20261209_impulse_10000/100mm_s",
+        "workers": 24,
+        "commit": "8b300b5685937ac01ab145c024f6e04aebfbdd8c"
       },
       "stationary": {
         "path": "Rk3a/catalogue/grouped_10000/stationary/catalogue.json",
@@ -1320,23 +1884,40 @@
         "mesh_sha256": "7ea84f90d1f61c9f5eb62b3422d79c39ebfbf3fe4be5856f024515fbfcf06d2a",
         "model_path": "Rk3a/Rk3a.stl"
       },
-      "stationary_section_sha256": "ff9d21afedc4a579a88c4e2a7a35bfcb139a7bc9779aa236aec228afba728d86"
+      "stationary_section_sha256": "ff9d21afedc4a579a88c4e2a7a35bfcb139a7bc9779aa236aec228afba728d86",
+      "archived_impulse_100_moving": {
+        "path": "Rk3a/catalogue/impulse_100/moving/catalogue.json",
+        "trials": 100,
+        "settled": 96,
+        "unsettled": 4,
+        "poses": 15,
+        "groups": 12,
+        "grouping_model": "observed-seated-geodesic-basins-v1",
+        "raw_trials_sha256": "aa4e8203d7325d6b60e64cfc3de1154de4951b370bf8b504e73b77f5a347ab58",
+        "catalogue_sha256": "67a39539e9428192925cd248c65c9df3fd0c5d34351088ef11829f19a53dcbc2",
+        "group_memberships_sha256": "6f0dd46330e11ea4feead2119b3258d947e58c0eabb9674d8ed128d1430b2bcb",
+        "mesh_sha256": "7ea84f90d1f61c9f5eb62b3422d79c39ebfbf3fe4be5856f024515fbfcf06d2a",
+        "model_path": "Rk3a/Rk3a.stl"
+      }
     },
     {
       "workpiece": "Rk4i",
       "moving": {
-        "path": "Rk4i/catalogue/impulse_100/moving/catalogue.json",
-        "trials": 100,
-        "settled": 100,
-        "unsettled": 0,
-        "poses": 19,
-        "groups": 19,
+        "path": "Rk4i/catalogue/impulse_10000/moving/catalogue.json",
+        "trials": 10000,
+        "settled": 9946,
+        "unsettled": 54,
+        "poses": 24,
+        "groups": 24,
         "grouping_model": "observed-seated-geodesic-basins-v1",
-        "raw_trials_sha256": "ec0d5dc61a8105beb14273f6eba950b437e1f1c9e0526b1fdbd00b16c2970fbf",
-        "catalogue_sha256": "8c8c86eaf79f3ac4f6f4089e39e9d4233924861b204bb21fe23081ead1ba6714",
-        "group_memberships_sha256": "a2e1c1910b876089e51c0c620efa78877a7d9dfc2e67d5e668417685daa388d4",
+        "raw_trials_sha256": "f4e9ffcb1a58c7a974f8dafe445d1ae4cad5a2f3677fc27de4fe4b4924e5afe6",
+        "catalogue_sha256": "bc2074f17b4ade66475a1576868cb0965bcf472fd4586229ba42479851375361",
+        "group_memberships_sha256": "f420a5ddb6a9418bd00e061276641132e655175a581f7979223553ffc34e7869",
         "mesh_sha256": "fc3c92557fa2d2f186ac63153a578dd4ce7ad1778c7feef4dd7d5c4340371c48",
-        "model_path": "Rk4i/Rk4i.stl"
+        "model_path": "Rk4i/Rk4i.stl",
+        "run_path": "Rk4i/simulations/20261209_impulse_10000/100mm_s",
+        "workers": 24,
+        "commit": "b802bbd387ff7efbb21e8ef830cdba6bba9afb8f"
       },
       "stationary": {
         "path": "Rk4i/catalogue/grouped_10000/stationary/catalogue.json",
@@ -1358,23 +1939,40 @@
         "mesh_sha256": "fc3c92557fa2d2f186ac63153a578dd4ce7ad1778c7feef4dd7d5c4340371c48",
         "model_path": "Rk4i/Rk4i.stl"
       },
-      "stationary_section_sha256": "57d7bcb9c3cf4b55627717ea00a19f6ce11b6f9f26d3b5a490bc15a3f951ce09"
+      "stationary_section_sha256": "57d7bcb9c3cf4b55627717ea00a19f6ce11b6f9f26d3b5a490bc15a3f951ce09",
+      "archived_impulse_100_moving": {
+        "path": "Rk4i/catalogue/impulse_100/moving/catalogue.json",
+        "trials": 100,
+        "settled": 100,
+        "unsettled": 0,
+        "poses": 19,
+        "groups": 19,
+        "grouping_model": "observed-seated-geodesic-basins-v1",
+        "raw_trials_sha256": "ec0d5dc61a8105beb14273f6eba950b437e1f1c9e0526b1fdbd00b16c2970fbf",
+        "catalogue_sha256": "8c8c86eaf79f3ac4f6f4089e39e9d4233924861b204bb21fe23081ead1ba6714",
+        "group_memberships_sha256": "a2e1c1910b876089e51c0c620efa78877a7d9dfc2e67d5e668417685daa388d4",
+        "mesh_sha256": "fc3c92557fa2d2f186ac63153a578dd4ce7ad1778c7feef4dd7d5c4340371c48",
+        "model_path": "Rk4i/Rk4i.stl"
+      }
     },
     {
       "workpiece": "Rl1a",
       "moving": {
-        "path": "Rl1a/catalogue/impulse_100/moving/catalogue.json",
-        "trials": 100,
-        "settled": 95,
-        "unsettled": 5,
-        "poses": 5,
-        "groups": 5,
+        "path": "Rl1a/catalogue/impulse_10000/moving/catalogue.json",
+        "trials": 10000,
+        "settled": 9316,
+        "unsettled": 684,
+        "poses": 15,
+        "groups": 15,
         "grouping_model": "geometry-rounded-support-families-v1",
-        "raw_trials_sha256": "b408fbeac90f75d1f99a2848f5fec8e436b5d452ff8d4685a5c92416ccf11ee9",
-        "catalogue_sha256": "6379b4912e225cd76a26f6917dcb4887fc56a947cedcd4e803ec9f31212c9a52",
-        "group_memberships_sha256": "53ba825c20070b954f40c55d122bffbbd49eb1a4eb55d9baafdf8f56cc01b9ab",
+        "raw_trials_sha256": "86206e1dac2f3fe4125816624c686e2b4dc6514f1cda2b1dfa4ce1f298e1d371",
+        "catalogue_sha256": "22120db5d728ea35a99e16ddc4af90e9aedf32a20e565dfd45150c698c41488c",
+        "group_memberships_sha256": "bf8a6012e7945a7ed84bca00ca62ffd2025e464d5de06eca2d40c40f4bc29e78",
         "mesh_sha256": "c1c451567811fd06e5ff20ff1d1636c5c9e6edf195ed7188dfda97a20023b99b",
-        "model_path": "Rl1a/Rl1a.stl"
+        "model_path": "Rl1a/Rl1a.stl",
+        "run_path": "Rl1a/simulations/20261209_impulse_10000/100mm_s",
+        "workers": 24,
+        "commit": "4c7d9e7bc01348094e255ad5fd80e99beec2c783"
       },
       "stationary": {
         "path": "Rl1a/catalogue/grouped_10000/stationary/catalogue.json",
@@ -1396,23 +1994,40 @@
         "mesh_sha256": "c1c451567811fd06e5ff20ff1d1636c5c9e6edf195ed7188dfda97a20023b99b",
         "model_path": "Rl1a/Rl1a.stl"
       },
-      "stationary_section_sha256": "3f1695d2091f21453f5b0d63c048fff1ffca868b091d062b07439f3ab9e195c3"
+      "stationary_section_sha256": "3f1695d2091f21453f5b0d63c048fff1ffca868b091d062b07439f3ab9e195c3",
+      "archived_impulse_100_moving": {
+        "path": "Rl1a/catalogue/impulse_100/moving/catalogue.json",
+        "trials": 100,
+        "settled": 95,
+        "unsettled": 5,
+        "poses": 5,
+        "groups": 5,
+        "grouping_model": "geometry-rounded-support-families-v1",
+        "raw_trials_sha256": "b408fbeac90f75d1f99a2848f5fec8e436b5d452ff8d4685a5c92416ccf11ee9",
+        "catalogue_sha256": "6379b4912e225cd76a26f6917dcb4887fc56a947cedcd4e803ec9f31212c9a52",
+        "group_memberships_sha256": "53ba825c20070b954f40c55d122bffbbd49eb1a4eb55d9baafdf8f56cc01b9ab",
+        "mesh_sha256": "c1c451567811fd06e5ff20ff1d1636c5c9e6edf195ed7188dfda97a20023b99b",
+        "model_path": "Rl1a/Rl1a.stl"
+      }
     },
     {
       "workpiece": "Rl2i",
       "moving": {
-        "path": "Rl2i/catalogue/impulse_100/moving/catalogue.json",
-        "trials": 100,
-        "settled": 99,
-        "unsettled": 1,
-        "poses": 9,
-        "groups": 9,
+        "path": "Rl2i/catalogue/impulse_10000/moving/catalogue.json",
+        "trials": 10000,
+        "settled": 9984,
+        "unsettled": 16,
+        "poses": 12,
+        "groups": 12,
         "grouping_model": "observed-seated-geodesic-basins-v1",
-        "raw_trials_sha256": "7ec6fad5f1d57499c63f3b1bc1ab7cb795c027b459d74037d348486a6d35e0a6",
-        "catalogue_sha256": "ae04eccf162d8df921f5a18559de1c25fda4ee426acd16ebce6334c936aadf60",
-        "group_memberships_sha256": "9a8609448e625664727ffd6acb90423742b4b96065e28bad3876d39d49bbd478",
+        "raw_trials_sha256": "2c4516d324871dd6e23821519b8882618f51a3b9dcc2f900787f63e2724d6bca",
+        "catalogue_sha256": "fc7c45c7826c8272090b653b1e7c0e5ca0896fd27ee01dffbe9ecaebd7023bb9",
+        "group_memberships_sha256": "4c9702c8a9ef04a42b3b32004f5fc0b6bfeee75d9fe602d0e6cb23874ef8b98c",
         "mesh_sha256": "3d54a53a22845fa6f361763dbe039032f99677e0cd3ee3213c42473f04eb0027",
-        "model_path": "Rl2i/Rl2i.stl"
+        "model_path": "Rl2i/Rl2i.stl",
+        "run_path": "Rl2i/simulations/20261209_impulse_10000/100mm_s",
+        "workers": 24,
+        "commit": "57343d447b5cb685955be0daeac702dfcc566a2e"
       },
       "stationary": {
         "path": "Rl2i/catalogue/grouped_10000/stationary/catalogue.json",
@@ -1434,23 +2049,40 @@
         "mesh_sha256": "3d54a53a22845fa6f361763dbe039032f99677e0cd3ee3213c42473f04eb0027",
         "model_path": "Rl2i/Rl2i.stl"
       },
-      "stationary_section_sha256": "aa6fd1725b4799ecfda55852de7ed7fc78d24d5b24e3ca1e3c21c8e21181851e"
+      "stationary_section_sha256": "aa6fd1725b4799ecfda55852de7ed7fc78d24d5b24e3ca1e3c21c8e21181851e",
+      "archived_impulse_100_moving": {
+        "path": "Rl2i/catalogue/impulse_100/moving/catalogue.json",
+        "trials": 100,
+        "settled": 99,
+        "unsettled": 1,
+        "poses": 9,
+        "groups": 9,
+        "grouping_model": "observed-seated-geodesic-basins-v1",
+        "raw_trials_sha256": "7ec6fad5f1d57499c63f3b1bc1ab7cb795c027b459d74037d348486a6d35e0a6",
+        "catalogue_sha256": "ae04eccf162d8df921f5a18559de1c25fda4ee426acd16ebce6334c936aadf60",
+        "group_memberships_sha256": "9a8609448e625664727ffd6acb90423742b4b96065e28bad3876d39d49bbd478",
+        "mesh_sha256": "3d54a53a22845fa6f361763dbe039032f99677e0cd3ee3213c42473f04eb0027",
+        "model_path": "Rl2i/Rl2i.stl"
+      }
     },
     {
       "workpiece": "Rl3a",
       "moving": {
-        "path": "Rl3a/catalogue/impulse_100/moving/catalogue.json",
-        "trials": 100,
-        "settled": 100,
-        "unsettled": 0,
-        "poses": 9,
-        "groups": 9,
+        "path": "Rl3a/catalogue/impulse_10000/moving/catalogue.json",
+        "trials": 10000,
+        "settled": 9924,
+        "unsettled": 76,
+        "poses": 16,
+        "groups": 14,
         "grouping_model": "observed-seated-geodesic-basins-v1",
-        "raw_trials_sha256": "d64a78e5b9e8f4a80ad0ed3b4f0068f8b1995af07fd76fb3515f9e022e393086",
-        "catalogue_sha256": "c289db5277a6d0a120782a1c317a0a7080ceae86e0b3f287f7453c3e0d595961",
-        "group_memberships_sha256": "131205390232daedfdf2d43392de16e1bf73f06fbd549ffff2073a13c7cd853e",
+        "raw_trials_sha256": "e3ecfd6e212313ad91991eba6237b1f1bddb7247f32f16cb96c0d097c5c4a676",
+        "catalogue_sha256": "9c27385260600853be9154e2b1ab0295673294431e85737445cf528ea7f4dbc6",
+        "group_memberships_sha256": "3ec24e1bc152e0d878cc957128f684b836a89e92afa9220ee2641ae43075c98c",
         "mesh_sha256": "cfc3d8844e367f6562947b8a0d61f2ab13522a5aebcaa64a8fbefe031ab18e99",
-        "model_path": "Rl3a/Rl3a.stl"
+        "model_path": "Rl3a/Rl3a.stl",
+        "run_path": "Rl3a/simulations/20261209_impulse_10000/100mm_s",
+        "workers": 24,
+        "commit": "bfdf069c9959f6f4da0e503ed36a2b3d4898c633"
       },
       "stationary": {
         "path": "Rl3a/catalogue/grouped_10000/stationary/catalogue.json",
@@ -1472,23 +2104,40 @@
         "mesh_sha256": "cfc3d8844e367f6562947b8a0d61f2ab13522a5aebcaa64a8fbefe031ab18e99",
         "model_path": "Rl3a/Rl3a.stl"
       },
-      "stationary_section_sha256": "bea90d943de5b17f100ef80c9e44aab803ee55ea1833b5a4090b17eb8b997cfa"
-    },
-    {
-      "workpiece": "Rl4i",
-      "moving": {
-        "path": "Rl4i/catalogue/impulse_100/moving/catalogue.json",
+      "stationary_section_sha256": "bea90d943de5b17f100ef80c9e44aab803ee55ea1833b5a4090b17eb8b997cfa",
+      "archived_impulse_100_moving": {
+        "path": "Rl3a/catalogue/impulse_100/moving/catalogue.json",
         "trials": 100,
         "settled": 100,
         "unsettled": 0,
         "poses": 9,
         "groups": 9,
         "grouping_model": "observed-seated-geodesic-basins-v1",
-        "raw_trials_sha256": "67f28cfa5bb2b4aa9c8fb5f9a7de9376050e7a67142f027a330ba011a743836a",
-        "catalogue_sha256": "099e79257e87d51a233d2abd5bbb5076eb33f15537bfd3cc3de2e65994fd4439",
-        "group_memberships_sha256": "adc438318855d10700fade10e2f2ef6782e913fd153df625de7d971e4f138cc9",
+        "raw_trials_sha256": "d64a78e5b9e8f4a80ad0ed3b4f0068f8b1995af07fd76fb3515f9e022e393086",
+        "catalogue_sha256": "c289db5277a6d0a120782a1c317a0a7080ceae86e0b3f287f7453c3e0d595961",
+        "group_memberships_sha256": "131205390232daedfdf2d43392de16e1bf73f06fbd549ffff2073a13c7cd853e",
+        "mesh_sha256": "cfc3d8844e367f6562947b8a0d61f2ab13522a5aebcaa64a8fbefe031ab18e99",
+        "model_path": "Rl3a/Rl3a.stl"
+      }
+    },
+    {
+      "workpiece": "Rl4i",
+      "moving": {
+        "path": "Rl4i/catalogue/impulse_10000/moving/catalogue.json",
+        "trials": 10000,
+        "settled": 9983,
+        "unsettled": 17,
+        "poses": 22,
+        "groups": 21,
+        "grouping_model": "observed-seated-geodesic-basins-v1",
+        "raw_trials_sha256": "0d8853d13353d52e191c12ec3b87943860be860a1f214dd040b091ba088196c4",
+        "catalogue_sha256": "a516f6c835bc1b9c02cb068185fcee4eb7a590b7fb70e11df1e75e702071ec11",
+        "group_memberships_sha256": "3f8c906dacd443e426b649e3c570912fe003bbcb6f6c4107809971117e0aba88",
         "mesh_sha256": "977b2c33073387038aab03ffdba82772b574768a9e50e6df26fa90f3c40124a8",
-        "model_path": "Rl4i/Rl4i.stl"
+        "model_path": "Rl4i/Rl4i.stl",
+        "run_path": "Rl4i/simulations/20261209_impulse_10000/100mm_s",
+        "workers": 24,
+        "commit": "ed928a7fe6164171638d846c08d9941cfdd76e2d"
       },
       "stationary": {
         "path": "Rl4i/catalogue/grouped_10000/stationary/catalogue.json",
@@ -1510,10 +2159,24 @@
         "mesh_sha256": "977b2c33073387038aab03ffdba82772b574768a9e50e6df26fa90f3c40124a8",
         "model_path": "Rl4i/Rl4i.stl"
       },
-      "stationary_section_sha256": "918a98a88217cf99503eaff32a7bc291bb6b334febb9be858681561143aa40e4"
+      "stationary_section_sha256": "918a98a88217cf99503eaff32a7bc291bb6b334febb9be858681561143aa40e4",
+      "archived_impulse_100_moving": {
+        "path": "Rl4i/catalogue/impulse_100/moving/catalogue.json",
+        "trials": 100,
+        "settled": 100,
+        "unsettled": 0,
+        "poses": 9,
+        "groups": 9,
+        "grouping_model": "observed-seated-geodesic-basins-v1",
+        "raw_trials_sha256": "67f28cfa5bb2b4aa9c8fb5f9a7de9376050e7a67142f027a330ba011a743836a",
+        "catalogue_sha256": "099e79257e87d51a233d2abd5bbb5076eb33f15537bfd3cc3de2e65994fd4439",
+        "group_memberships_sha256": "adc438318855d10700fade10e2f2ef6782e913fd153df625de7d971e4f138cc9",
+        "mesh_sha256": "977b2c33073387038aab03ffdba82772b574768a9e50e6df26fa90f3c40124a8",
+        "model_path": "Rl4i/Rl4i.stl"
+      }
     }
   ],
-  "additional_drop_trials": 0,
+  "additional_drop_trials": 390000,
   "additional_disturbance_trials": 0,
   "model_path_note": "Each condition records its matching STL. Legacy root pose_registry.json files remain historical recognition records; active catalogue paths are explicit."
 }

@@ -1,0 +1,723 @@
+{
+  "simulator_revision": "01de1c6b63fc62aba4897d75af6a07da26d5af8e",
+  "reference_revision": "37258791c28013ef76321456770de902edf7ae43",
+  "trials_per_workpiece": 10000,
+  "total_trials": 390000,
+  "workpieces": [
+    {
+      "workpiece": "Df1a",
+      "trials": 10000,
+      "status_counts": {
+        "settled": 9975,
+        "unsettled": 25
+      },
+      "settled": 9975,
+      "published_first_100_comparison": {
+        "cohort_trials": 100,
+        "matching_status": 100,
+        "matching_final_orientation": 100,
+        "matching_catalogue_pose": 100
+      },
+      "simulation_seconds": 885.62,
+      "archive_sha256": "dc8bd965b3019c2826126de0cdf5547f1096df946e31ffbc1ddb81bdd9502afd",
+      "archive_bytes": 111140736
+    },
+    {
+      "workpiece": "Df2i",
+      "trials": 10000,
+      "status_counts": {
+        "settled": 9987,
+        "unsettled": 13
+      },
+      "settled": 9987,
+      "published_first_100_comparison": {
+        "cohort_trials": 100,
+        "matching_status": 100,
+        "matching_final_orientation": 100,
+        "matching_catalogue_pose": 100
+      },
+      "simulation_seconds": 1952.0,
+      "archive_sha256": "e9ba214b0bf3d0e464168325619b6d4e6ef9c7a90189744c3e542e62a21f462d",
+      "archive_bytes": 107261192
+    },
+    {
+      "workpiece": "Df4a",
+      "trials": 10000,
+      "status_counts": {
+        "settled": 9988,
+        "unsettled": 12
+      },
+      "settled": 9988,
+      "published_first_100_comparison": {
+        "cohort_trials": 100,
+        "matching_status": 100,
+        "matching_final_orientation": 100,
+        "matching_catalogue_pose": 100
+      },
+      "simulation_seconds": 1547.0,
+      "archive_sha256": "4b7ce0e3fcde91810da37b755618b1f452edf92db59a0dd1e4c9a21c2597e49b",
+      "archive_bytes": 110965664
+    },
+    {
+      "workpiece": "Dk1i",
+      "trials": 10000,
+      "status_counts": {
+        "settled": 9979,
+        "unsettled": 21
+      },
+      "settled": 9979,
+      "published_first_100_comparison": {
+        "cohort_trials": 100,
+        "matching_status": 100,
+        "matching_final_orientation": 100,
+        "matching_catalogue_pose": 100
+      },
+      "simulation_seconds": 1574.03,
+      "archive_sha256": "9a9f7b13700ff597f8582a5d3ff805fe22f3059b7f5845d10ae7266f8c553e18",
+      "archive_bytes": 111136508
+    },
+    {
+      "workpiece": "Dk2a",
+      "trials": 10000,
+      "status_counts": {
+        "settled": 9642,
+        "unsettled": 358
+      },
+      "settled": 9642,
+      "published_first_100_comparison": {
+        "cohort_trials": 100,
+        "matching_status": 100,
+        "matching_final_orientation": 100,
+        "matching_catalogue_pose": 100
+      },
+      "simulation_seconds": 972.98,
+      "archive_sha256": "c62a69c09082ec76e1410139c47e76568e712bf89ed722e601c60936b88ec6bb",
+      "archive_bytes": 113108828
+    },
+    {
+      "workpiece": "Dk4i",
+      "trials": 10000,
+      "status_counts": {
+        "settled": 9965,
+        "unsettled": 35
+      },
+      "settled": 9965,
+      "published_first_100_comparison": {
+        "cohort_trials": 100,
+        "matching_status": 100,
+        "matching_final_orientation": 100,
+        "matching_catalogue_pose": 100
+      },
+      "simulation_seconds": 2061.64,
+      "archive_sha256": "4562c69b05fbf799c7a7148df7e08b8c644575fc4c24ba2bad60a62fe3c94f21",
+      "archive_bytes": 112230108
+    },
+    {
+      "workpiece": "Dl1a",
+      "trials": 10000,
+      "status_counts": {
+        "settled": 9922,
+        "unsettled": 78
+      },
+      "settled": 9922,
+      "published_first_100_comparison": {
+        "cohort_trials": 100,
+        "matching_status": 100,
+        "matching_final_orientation": 100,
+        "matching_catalogue_pose": 100
+      },
+      "simulation_seconds": 2110.66,
+      "archive_sha256": "da866959513a5a6e52aa3b36dfc7afc8db90006995a614941a53b3fd6d90f215",
+      "archive_bytes": 104765280
+    },
+    {
+      "workpiece": "Dl2i",
+      "trials": 10000,
+      "status_counts": {
+        "settled": 9948,
+        "unsettled": 52
+      },
+      "settled": 9948,
+      "published_first_100_comparison": {
+        "cohort_trials": 100,
+        "matching_status": 100,
+        "matching_final_orientation": 100,
+        "matching_catalogue_pose": 100
+      },
+      "simulation_seconds": 2146.36,
+      "archive_sha256": "e158bf97493e0841de23999456ae9fe7970bcef4bfcbb1d7b7767d966e62cf09",
+      "archive_bytes": 113373212
+    },
+    {
+      "workpiece": "Dl4a",
+      "trials": 10000,
+      "status_counts": {
+        "settled": 9969,
+        "unsettled": 31
+      },
+      "settled": 9969,
+      "published_first_100_comparison": {
+        "cohort_trials": 100,
+        "matching_status": 100,
+        "matching_final_orientation": 100,
+        "matching_catalogue_pose": 100
+      },
+      "simulation_seconds": 2426.62,
+      "archive_sha256": "2a537bdf2d2ced293d404d989f3b894ef1d385293f6b041c6bb742614105ab37",
+      "archive_bytes": 113324816
+    },
+    {
+      "workpiece": "Kf1i",
+      "trials": 10000,
+      "status_counts": {
+        "unsettled": 9477,
+        "settled": 523
+      },
+      "settled": 523,
+      "published_first_100_comparison": {
+        "cohort_trials": 100,
+        "matching_status": 100,
+        "matching_final_orientation": 100,
+        "matching_catalogue_pose": 100
+      },
+      "simulation_seconds": 4988.91,
+      "archive_sha256": "32cab1c0c5628dfb71598b7878f93ae7010c4e47945f0277adef04a79efe6a30",
+      "archive_bytes": 106854124
+    },
+    {
+      "workpiece": "Kf2a",
+      "trials": 10000,
+      "status_counts": {
+        "settled": 7269,
+        "unsettled": 2731
+      },
+      "settled": 7269,
+      "published_first_100_comparison": {
+        "cohort_trials": 100,
+        "matching_status": 100,
+        "matching_final_orientation": 100,
+        "matching_catalogue_pose": 100
+      },
+      "simulation_seconds": 5540.55,
+      "archive_sha256": "529077bbbd394884377ed5f5d7f1953336cd00353fdf87c899868bc100611df8",
+      "archive_bytes": 101880388
+    },
+    {
+      "workpiece": "Kf4i",
+      "trials": 10000,
+      "status_counts": {
+        "settled": 5714,
+        "unsettled": 4285,
+        "stalled": 1
+      },
+      "settled": 5714,
+      "published_first_100_comparison": {
+        "cohort_trials": 100,
+        "matching_status": 100,
+        "matching_final_orientation": 100,
+        "matching_catalogue_pose": 100
+      },
+      "simulation_seconds": 3143.14,
+      "archive_sha256": "529d1f05587700eb7200cdb5e266e2d30fb1fb04a4ca4f734adaa90a8101f177",
+      "archive_bytes": 103422692
+    },
+    {
+      "workpiece": "Kk1a",
+      "trials": 10000,
+      "status_counts": {
+        "unsettled": 5047,
+        "settled": 4953
+      },
+      "settled": 4953,
+      "published_first_100_comparison": {
+        "cohort_trials": 100,
+        "matching_status": 100,
+        "matching_final_orientation": 100,
+        "matching_catalogue_pose": 100
+      },
+      "simulation_seconds": 2184.02,
+      "archive_sha256": "7cd60c588288382db7d2ef802711eb78bbbada321161ba407ab6b1d1c8e302f4",
+      "archive_bytes": 109334412
+    },
+    {
+      "workpiece": "Kk2i",
+      "trials": 10000,
+      "status_counts": {
+        "settled": 7607,
+        "unsettled": 2393
+      },
+      "settled": 7607,
+      "published_first_100_comparison": {
+        "cohort_trials": 100,
+        "matching_status": 100,
+        "matching_final_orientation": 100,
+        "matching_catalogue_pose": 100
+      },
+      "simulation_seconds": 2288.03,
+      "archive_sha256": "1ff10c6e46e2eb2b4d6681a719ac2b9592fb3f02f6ed4e3377b76c7f64996985",
+      "archive_bytes": 111753636
+    },
+    {
+      "workpiece": "Kk4a",
+      "trials": 10000,
+      "status_counts": {
+        "settled": 8835,
+        "unsettled": 1165
+      },
+      "settled": 8835,
+      "published_first_100_comparison": {
+        "cohort_trials": 100,
+        "matching_status": 100,
+        "matching_final_orientation": 100,
+        "matching_catalogue_pose": 100
+      },
+      "simulation_seconds": 809.2,
+      "archive_sha256": "a773911f3bc11671bde67cb36fb45f720ed6e321cc752c9982056672b95679a3",
+      "archive_bytes": 111030972
+    },
+    {
+      "workpiece": "Kl1i",
+      "trials": 10000,
+      "status_counts": {
+        "settled": 9466,
+        "unsettled": 534
+      },
+      "settled": 9466,
+      "published_first_100_comparison": {
+        "cohort_trials": 100,
+        "matching_status": 100,
+        "matching_final_orientation": 100,
+        "matching_catalogue_pose": 100
+      },
+      "simulation_seconds": 833.34,
+      "archive_sha256": "379df34031348e67ccaeeecfccd0658f39010c8c9fb97aa752581f573a15c0f8",
+      "archive_bytes": 107055504
+    },
+    {
+      "workpiece": "Kl2a",
+      "trials": 10000,
+      "status_counts": {
+        "settled": 9633,
+        "unsettled": 367
+      },
+      "settled": 9633,
+      "published_first_100_comparison": {
+        "cohort_trials": 100,
+        "matching_status": 100,
+        "matching_final_orientation": 100,
+        "matching_catalogue_pose": 100
+      },
+      "simulation_seconds": 834.16,
+      "archive_sha256": "2e613362f369c1217103bafd4651812615f9111a594215955261d46735ffd9b1",
+      "archive_bytes": 110166456
+    },
+    {
+      "workpiece": "Kl4i",
+      "trials": 10000,
+      "status_counts": {
+        "settled": 9643,
+        "unsettled": 357
+      },
+      "settled": 9643,
+      "published_first_100_comparison": {
+        "cohort_trials": 100,
+        "matching_status": 100,
+        "matching_final_orientation": 100,
+        "matching_catalogue_pose": 100
+      },
+      "simulation_seconds": 800.52,
+      "archive_sha256": "7c4b0676e12535030aba6a509ffa850047cd1d61389da85490888c782b872b06",
+      "archive_bytes": 103965100
+    },
+    {
+      "workpiece": "Qf1i",
+      "trials": 10000,
+      "status_counts": {
+        "settled": 9984,
+        "unsettled": 16
+      },
+      "settled": 9984,
+      "published_first_100_comparison": {
+        "cohort_trials": 100,
+        "matching_status": 100,
+        "matching_final_orientation": 100,
+        "matching_catalogue_pose": 100
+      },
+      "simulation_seconds": 1371.56,
+      "archive_sha256": "089ae33dd2e8d1e742fb56d891c389834aac07c23f1b1b065ee47f5697a17432",
+      "archive_bytes": 101997640
+    },
+    {
+      "workpiece": "Qf2a",
+      "trials": 10000,
+      "status_counts": {
+        "settled": 9988,
+        "unsettled": 11,
+        "stalled": 1
+      },
+      "settled": 9988,
+      "published_first_100_comparison": {
+        "cohort_trials": 100,
+        "matching_status": 100,
+        "matching_final_orientation": 100,
+        "matching_catalogue_pose": 100
+      },
+      "simulation_seconds": 865.17,
+      "archive_sha256": "0622dd524e869df2b4bdf33420dd09c2294c51081f72d61e55e28f29ff56d0c0",
+      "archive_bytes": 102639840
+    },
+    {
+      "workpiece": "Qf4i",
+      "trials": 10000,
+      "status_counts": {
+        "settled": 9997,
+        "unsettled": 3
+      },
+      "settled": 9997,
+      "published_first_100_comparison": {
+        "cohort_trials": 100,
+        "matching_status": 100,
+        "matching_final_orientation": 100,
+        "matching_catalogue_pose": 100
+      },
+      "simulation_seconds": 2214.61,
+      "archive_sha256": "daf51dc3a3bed922e0c14ff6b29ebf9b2136cf36b680cf2210b520b9aa893ff0",
+      "archive_bytes": 99773460
+    },
+    {
+      "workpiece": "Qk1a",
+      "trials": 10000,
+      "status_counts": {
+        "settled": 6394,
+        "unsettled": 3606
+      },
+      "settled": 6394,
+      "published_first_100_comparison": {
+        "cohort_trials": 100,
+        "matching_status": 100,
+        "matching_final_orientation": 100,
+        "matching_catalogue_pose": 100
+      },
+      "simulation_seconds": 786.7,
+      "archive_sha256": "4bbdd78273371db82a54f4dcc6d14881a0228b8c3a7e9fc09c0baa6e4a6f959c",
+      "archive_bytes": 109240872
+    },
+    {
+      "workpiece": "Qk2i",
+      "trials": 10000,
+      "status_counts": {
+        "settled": 9790,
+        "unsettled": 210
+      },
+      "settled": 9790,
+      "published_first_100_comparison": {
+        "cohort_trials": 100,
+        "matching_status": 100,
+        "matching_final_orientation": 100,
+        "matching_catalogue_pose": 100
+      },
+      "simulation_seconds": 797.17,
+      "archive_sha256": "75966f2b09f8dfd4272f40602d439f543db39851b906db05604d2613ec36ac63",
+      "archive_bytes": 109483480
+    },
+    {
+      "workpiece": "Qk4a",
+      "trials": 10000,
+      "status_counts": {
+        "settled": 9911,
+        "unsettled": 89
+      },
+      "settled": 9911,
+      "published_first_100_comparison": {
+        "cohort_trials": 100,
+        "matching_status": 100,
+        "matching_final_orientation": 100,
+        "matching_catalogue_pose": 100
+      },
+      "simulation_seconds": 899.28,
+      "archive_sha256": "9f4d42d5a4ac7db319d0ad1b825ff9550e195bff494f0df73459a64b75f1c3cf",
+      "archive_bytes": 109069876
+    },
+    {
+      "workpiece": "Ql1i",
+      "trials": 10000,
+      "status_counts": {
+        "settled": 9982,
+        "unsettled": 18
+      },
+      "settled": 9982,
+      "published_first_100_comparison": {
+        "cohort_trials": 100,
+        "matching_status": 100,
+        "matching_final_orientation": 100,
+        "matching_catalogue_pose": 100
+      },
+      "simulation_seconds": 1772.44,
+      "archive_sha256": "d1d15351a7281cb6a427823f6901d5a3a4ad136026b4d7181c2fa234398e4298",
+      "archive_bytes": 103918536
+    },
+    {
+      "workpiece": "Ql2a",
+      "trials": 10000,
+      "status_counts": {
+        "settled": 9946,
+        "unsettled": 54
+      },
+      "settled": 9946,
+      "published_first_100_comparison": {
+        "cohort_trials": 100,
+        "matching_status": 100,
+        "matching_final_orientation": 100,
+        "matching_catalogue_pose": 100
+      },
+      "simulation_seconds": 1018.67,
+      "archive_sha256": "59178e7d4cff8010964e811842240cd8522b3d06ed488075574b795978c9676f",
+      "archive_bytes": 110599500
+    },
+    {
+      "workpiece": "Ql4i",
+      "trials": 10000,
+      "status_counts": {
+        "settled": 9970,
+        "unsettled": 30
+      },
+      "settled": 9970,
+      "published_first_100_comparison": {
+        "cohort_trials": 100,
+        "matching_status": 100,
+        "matching_final_orientation": 100,
+        "matching_catalogue_pose": 100
+      },
+      "simulation_seconds": 917.38,
+      "archive_sha256": "0949820cec0e7783f49902475a39713a6374ff43c7b0ef164101c3b6efa8b84b",
+      "archive_bytes": 106946228
+    },
+    {
+      "workpiece": "Rf1a",
+      "trials": 10000,
+      "status_counts": {
+        "settled": 9960,
+        "unsettled": 40
+      },
+      "settled": 9960,
+      "published_first_100_comparison": {
+        "cohort_trials": 100,
+        "matching_status": 100,
+        "matching_final_orientation": 100,
+        "matching_catalogue_pose": 100
+      },
+      "simulation_seconds": 790.62,
+      "archive_sha256": "a5d02d523fcbb01187ab39d2556367be1945cf760f4095026043b531a131b715",
+      "archive_bytes": 107481716
+    },
+    {
+      "workpiece": "Rf2i",
+      "trials": 10000,
+      "status_counts": {
+        "settled": 9955,
+        "unsettled": 45
+      },
+      "settled": 9955,
+      "published_first_100_comparison": {
+        "cohort_trials": 100,
+        "matching_status": 100,
+        "matching_belt_point_count": 100,
+        "matching_final_orientation": 100,
+        "matching_catalogue_pose": 100
+      },
+      "simulation_seconds": 4361.52,
+      "archive_sha256": "a5d4153616faf753f815a8dfe4bb8d01020b98443e832574c9ea0378d8fd37c1",
+      "archive_bytes": 103184152
+    },
+    {
+      "workpiece": "Rf3a",
+      "trials": 10000,
+      "status_counts": {
+        "settled": 9980,
+        "unsettled": 20
+      },
+      "settled": 9980,
+      "published_first_100_comparison": {
+        "cohort_trials": 100,
+        "matching_status": 100,
+        "matching_belt_point_count": 100,
+        "matching_final_orientation": 100,
+        "matching_catalogue_pose": 100
+      },
+      "simulation_seconds": 2126.7,
+      "archive_sha256": "09934d38c78cef41c87c5f0e35d0849708d902f7ddc90e4ed8e8dd5b715bb074",
+      "archive_bytes": 103647636
+    },
+    {
+      "workpiece": "Rf4i",
+      "trials": 10000,
+      "status_counts": {
+        "settled": 9994,
+        "unsettled": 6
+      },
+      "settled": 9994,
+      "published_first_100_comparison": {
+        "cohort_trials": 100,
+        "matching_status": 100,
+        "matching_belt_point_count": 100,
+        "matching_final_orientation": 100,
+        "matching_catalogue_pose": 100
+      },
+      "simulation_seconds": 1264.92,
+      "archive_sha256": "f275f51f73feac535c2bafe84ca611a8390efe07f959dbadea020796c581f747",
+      "archive_bytes": 105020500
+    },
+    {
+      "workpiece": "Rk1a",
+      "trials": 10000,
+      "status_counts": {
+        "settled": 9634,
+        "unsettled": 366
+      },
+      "settled": 9634,
+      "published_first_100_comparison": {
+        "cohort_trials": 100,
+        "matching_status": 100,
+        "matching_belt_point_count": 100,
+        "matching_final_orientation": 100,
+        "matching_catalogue_pose": 100
+      },
+      "simulation_seconds": 939.55,
+      "archive_sha256": "0309b0f10d1d2e2dc7a904517f4f09b711000c4166c3ba518efb79fe15bb669e",
+      "archive_bytes": 107765280
+    },
+    {
+      "workpiece": "Rk2i",
+      "trials": 10000,
+      "status_counts": {
+        "settled": 9902,
+        "unsettled": 98
+      },
+      "settled": 9902,
+      "published_first_100_comparison": {
+        "cohort_trials": 100,
+        "matching_status": 100,
+        "matching_belt_point_count": 100,
+        "matching_final_orientation": 100,
+        "matching_catalogue_pose": 100
+      },
+      "simulation_seconds": 1097.44,
+      "archive_sha256": "abaeaa8a0733d94b39931a8dc994010d44713bde64d0124b000707707487f362",
+      "archive_bytes": 110621340
+    },
+    {
+      "workpiece": "Rk3a",
+      "trials": 10000,
+      "status_counts": {
+        "settled": 9650,
+        "unsettled": 350
+      },
+      "settled": 9650,
+      "published_first_100_comparison": {
+        "cohort_trials": 100,
+        "matching_status": 100,
+        "matching_belt_point_count": 100,
+        "matching_final_orientation": 100,
+        "matching_catalogue_pose": 100
+      },
+      "simulation_seconds": 776.38,
+      "archive_sha256": "e5ec500c567fbb760e6e8150f8aee02d4ff1ade7221dc077df3f61547c86c0a5",
+      "archive_bytes": 109668140
+    },
+    {
+      "workpiece": "Rk4i",
+      "trials": 10000,
+      "status_counts": {
+        "settled": 9946,
+        "unsettled": 54
+      },
+      "settled": 9946,
+      "published_first_100_comparison": {
+        "cohort_trials": 100,
+        "matching_status": 100,
+        "matching_belt_point_count": 100,
+        "matching_final_orientation": 100,
+        "matching_catalogue_pose": 100
+      },
+      "simulation_seconds": 1440.33,
+      "archive_sha256": "e72155c8618f95450e98659991cabfbfda249e4b6f6fa44cd047c219616f2a1d",
+      "archive_bytes": 106869560
+    },
+    {
+      "workpiece": "Rl1a",
+      "trials": 10000,
+      "status_counts": {
+        "settled": 9316,
+        "unsettled": 684
+      },
+      "settled": 9316,
+      "published_first_100_comparison": {
+        "cohort_trials": 100,
+        "matching_status": 100,
+        "matching_belt_point_count": 100,
+        "matching_final_orientation": 100,
+        "matching_catalogue_pose": 100
+      },
+      "simulation_seconds": 1082.08,
+      "archive_sha256": "4f2299de647057cb9614f3b2175e679353f3b16d0764253acfa3544846700fd4",
+      "archive_bytes": 108827128
+    },
+    {
+      "workpiece": "Rl2i",
+      "trials": 10000,
+      "status_counts": {
+        "settled": 9984,
+        "unsettled": 16
+      },
+      "settled": 9984,
+      "published_first_100_comparison": {
+        "cohort_trials": 100,
+        "matching_status": 100,
+        "matching_belt_point_count": 100,
+        "matching_final_orientation": 100,
+        "matching_catalogue_pose": 100
+      },
+      "simulation_seconds": 1286.38,
+      "archive_sha256": "358192072b26f6c9e6f0e115f09cba9bf39b4c4a09dbc3d0ccd03fedeb3cc46d",
+      "archive_bytes": 105590232
+    },
+    {
+      "workpiece": "Rl3a",
+      "trials": 10000,
+      "status_counts": {
+        "settled": 9924,
+        "unsettled": 76
+      },
+      "settled": 9924,
+      "published_first_100_comparison": {
+        "cohort_trials": 100,
+        "matching_status": 100,
+        "matching_belt_point_count": 100,
+        "matching_final_orientation": 100,
+        "matching_catalogue_pose": 100
+      },
+      "simulation_seconds": 1229.16,
+      "archive_sha256": "d71c65d8872749c5ad6adc6975ded98f44235b4a2d7b23daa4d969214dba4b6c",
+      "archive_bytes": 110184092
+    },
+    {
+      "workpiece": "Rl4i",
+      "trials": 10000,
+      "status_counts": {
+        "settled": 9983,
+        "unsettled": 17
+      },
+      "settled": 9983,
+      "published_first_100_comparison": {
+        "cohort_trials": 100,
+        "matching_status": 100,
+        "matching_belt_point_count": 100,
+        "matching_final_orientation": 100,
+        "matching_catalogue_pose": 100
+      },
+      "simulation_seconds": 1688.28,
+      "archive_sha256": "474bce52e50a77078fd74ba6c825efa411c39b7d5c427c657e2fc4c806e42be9",
+      "archive_bytes": 109468672
+    }
+  ]
+}

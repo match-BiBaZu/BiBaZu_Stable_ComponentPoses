@@ -2,23 +2,23 @@
 
 [Workpiece index](../README.md#workpieces)
 
-The current moving-belt catalogue uses **100 drops** with 55% longitudinal impulses throughout transport. Moving outcomes are measured at the virtual exit while the belt runs. The stationary catalogue retains its original **10,000-drop** run with a 10 s stopped-from-release observation.
+The current moving-belt catalogue uses **10,000 drops** with 55% longitudinal impulses throughout transport. Moving outcomes are measured at the virtual exit while the belt runs. The stationary catalogue retains its original **10,000-drop** run with a 10 s stopped-from-release observation.
 
 Each condition has its own pose ranks (`P000` first) and group IDs (`G0` first), ordered by descending incidence. Every observed source pose remains visible, with its original quaternion and trial membership. Incidence uses all trials in the condition; group totals repeat on each member row.
 
 ## Moving belt
 
-94 of 100 trials settled. The catalogue contains 3 poses in 3 groups. Group assignments were calculated from the saved orientations using the simulator's current geometric procedure; no new drop or disturbance trials were performed for this catalogue update.
+9,466 of 10,000 trials settled. The catalogue contains 5 poses in 5 groups.
 
 | Pose | Group | Preview | Pose drops | Pose incidence | Group drops | Group incidence |
 | --- | --- | --- | ---: | ---: | ---: | ---: |
-| P000<br><code>Kl1i_0003</code> | G0 | [<img src="catalogue/impulse_100/moving/images/P000_Kl1i_0003.png" width="180" alt="P000">](catalogue/impulse_100/moving/images/P000_Kl1i_0003.png) | 47 | 47.00% | 47 | 47.00% |
-| P001<br><code>Kl1i_0001</code> | G1 | [<img src="catalogue/impulse_100/moving/images/P001_Kl1i_0001.png" width="180" alt="P001">](catalogue/impulse_100/moving/images/P001_Kl1i_0001.png) | 45 | 45.00% | 45 | 45.00% |
-| P002<br><code>Kl1i_0002</code> | G2 | [<img src="catalogue/impulse_100/moving/images/P002_Kl1i_0002.png" width="180" alt="P002">](catalogue/impulse_100/moving/images/P002_Kl1i_0002.png) | 2 | 2.00% | 2 | 2.00% |
+| P000<br><code>Kl1i_0001</code> | G0 | [<img src="catalogue/impulse_10000/moving/images/P000_Kl1i_0001.png" width="180" alt="P000">](catalogue/impulse_10000/moving/images/P000_Kl1i_0001.png) | 4,681 | 46.81% | 4,681 | 46.81% |
+| P001<br><code>Kl1i_0003</code> | G1 | [<img src="catalogue/impulse_10000/moving/images/P001_Kl1i_0003.png" width="180" alt="P001">](catalogue/impulse_10000/moving/images/P001_Kl1i_0003.png) | 4,528 | 45.28% | 4,528 | 45.28% |
+| P002<br><code>Kl1i_0004</code> | G2 | [<img src="catalogue/impulse_10000/moving/images/P002_Kl1i_0004.png" width="180" alt="P002">](catalogue/impulse_10000/moving/images/P002_Kl1i_0004.png) | 163 | 1.63% | 163 | 1.63% |
+| P003<br><code>Kl1i_0002</code> | G3 | [<img src="catalogue/impulse_10000/moving/images/P003_Kl1i_0002.png" width="180" alt="P003">](catalogue/impulse_10000/moving/images/P003_Kl1i_0002.png) | 92 | 0.92% | 92 | 0.92% |
+| P004<br><code>Kl1i_0005</code> | G4 | [<img src="catalogue/impulse_10000/moving/images/P004_Kl1i_0005.png" width="180" alt="P004">](catalogue/impulse_10000/moving/images/P004_Kl1i_0005.png) | 2 | 0.02% | 2 | 0.02% |
 
-Outcomes from the new moving run: settled 94, unsettled 6.
-
-[Active moving catalogue](catalogue/impulse_100/moving/catalogue.json) · [Group memberships](catalogue/impulse_100/moving/group_memberships.csv) · [Grouping evidence](catalogue/impulse_100/moving/grouping-evidence.json) · [Verified source results](../ImpulseTest/Kl1i/README.md)
+[Active moving catalogue](catalogue/impulse_10000/moving/README.md) · [Verified 10,000-drop run](simulations/20261209_impulse_10000/100mm_s/README.md) · [Previous 100-drop run](../ImpulseTest/Kl1i/README.md)
 
 [Previous 10,000-drop moving catalogue](catalogue/grouped_10000/moving/catalogue.json) · [Previous moving pose page](https://github.com/match-BiBaZu/BiBaZu_Stable_ComponentPoses/blob/b045887db591ff969b182d4a4ab1e9e14f11ab30/Kl1i/README.md#moving-belt) · [Original moving source run](simulations/20261107_10000/100mm_s/README.md)
 
