@@ -1,6 +1,6 @@
 # BiBaZu Stable Component Poses
 
-This branch contains **420,000 moving-belt drops across 42 workpieces**. The three industrial parts follow their recorded industrial profile. [Industrial component results](#industrial-components) · [Industrial pose browser](IndustrialComponents/index.html)
+This branch contains **420,000 moving-belt drops across 42 workpieces**. The three industrial parts follow their recorded industrial profile. [Industrial component results](#industrial-components) · [Archived industrial pose browser](https://github.com/match-BiBaZu/BiBaZu_Stable_ComponentPoses/blob/86ef6980cc54d744d253bf69919d24dd94ea3796/IndustrialComponents/index.html)
 
 The current moving-belt catalogue covers **39 workpieces with 10,000 drops each**. Of the **390,000 trials**, **357,208 settled** and **32,792 remained unsettled**. The catalogue contains **1,052 individual pose classes in 752 geometric groups**. The conveyor runs at **100 ±3 mm/s** with **55% longitudinal impulses throughout transport**.
 
@@ -103,7 +103,7 @@ Each linked workpiece page shows pose and group membership with 3D thumbnails. T
 | [MetalBracket](MetalBracket/README.md) | 10,000 | 9,989 | 12 | 12 |
 | [WagoConnector](WagoConnector/README.md) | 10,000 | 10,000 | 21 | 21 |
 
-The industrial series applies 49.05 mm/s equivalent impulses during the first second. The belt runs at 100 ±3 mm/s. [Industrial catalogue folder](IndustrialComponents/README.md)
+The industrial series applies 49.05 mm/s equivalent impulses during the first second. The belt runs at 100 ±3 mm/s. [Archived industrial catalogue overview](https://github.com/match-BiBaZu/BiBaZu_Stable_ComponentPoses/blob/86ef6980cc54d744d253bf69919d24dd94ea3796/IndustrialComponents/README.md)
 
 ## Catalogue grouping
 
